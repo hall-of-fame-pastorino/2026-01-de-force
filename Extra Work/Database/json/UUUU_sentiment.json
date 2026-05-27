@@ -1,0 +1,1922 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Azarias Capital Trims Stake in Energy Fuels Inc.",
+            "url": "https://nationaltoday.com/us/ut/white-mesa/news/2026/04/11/azarias-capital-trims-stake-in-energy-fuels/",
+            "time_published": "20260411T121003",
+            "authors": [],
+            "summary": "Azarias Capital Management L.P. decreased its holdings in Energy Fuels Inc. by 29.7% in Q4 2025, selling 176,955 shares. The investment firm now owns 419,028 shares valued at approximately $6.09 million, representing about 0.18% of Energy Fuels' outstanding shares. This adjustment by a significant institutional investor could indicate shifting market sentiment within the uranium mining sector.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69da01c437493.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.908463"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.834124"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.721634"
+                }
+            ],
+            "overall_sentiment_score": -0.276045,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.294370",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Azarias Capital Management L.P. Has $6.09 Million Stake in Energy Fuels Inc $UUUU",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-azarias-capital-management-lp-has-609-million-stake-in-energy-fuels-inc-uuuu-2026-04-11/",
+            "time_published": "20260411T080942",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Azarias Capital Management L.P. significantly reduced its stake in Energy Fuels Inc. (UUUU) by 29.7% in the fourth quarter of the previous year, now holding 419,028 shares valued at $6.09 million. Despite this, brokerages like Goldman Sachs have issued \"Buy\" ratings for Energy Fuels, with an average price target of $24.94, suggesting a moderate buy consensus. Company insiders have recently sold shares worth over $1 million, while institutional investors still own a substantial portion of the stock.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.png?v=20240923144837",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.934177"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.842481"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.734868"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.600803"
+                }
+            ],
+            "overall_sentiment_score": 0.209688,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.204001",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Reports 20% Uranium Output Beat, First US Heavy Rare Earth Production in Decades, & Proposed ASM Acquisition Targeting Mine-to-Alloy Integration",
+            "url": "https://www.cruxinvestor.com/posts/energy-fuels-inc-building-a-us-anchored-critical-materials-supply-chain",
+            "time_published": "20260410T124026",
+            "authors": [
+                "Imogen Minall"
+            ],
+            "summary": "Energy Fuels exceeded its 2025 uranium guidance by 20%, producing 1.72 million contained pounds, and achieved the first US primary production of high-purity terbium oxide in decades. The company is advancing a proposed acquisition of Australian Strategic Materials (ASM) to integrate mine-to-alloy rare earth production and targets a significant revenue increase from rare earth activities by 2029. These developments strategically position Energy Fuels across the rare earth value chain, adding metal conversion margins to its existing oxide revenue base.",
+            "banner_image": "https://cdn.prod.website-files.com/64523461a75e4b406281bdba/656673c031000cc7b3b9639d_energyfuels.png",
+            "source": "Crux Investor",
+            "category_within_source": "General",
+            "source_domain": "Crux Investor",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927078"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.939697"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.709857"
+                }
+            ],
+            "overall_sentiment_score": 0.78039,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "0.994216",
+                    "ticker_sentiment_score": "0.801992",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "269,940 Shares in Energy Fuels Inc $UUUU Bought by Tudor Investment Corp ET AL",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-269940-shares-in-energy-fuels-inc-uuuu-bought-by-tudor-investment-corp-et-al-2026-04-10/",
+            "time_published": "20260410T084026",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Tudor Investment Corp ET AL acquired 269,940 shares of Energy Fuels Inc. (UUUU) in Q3, valued at approximately $4.14 million, representing 0.11% of the company. Despite positive analyst ratings and a \"Moderate Buy\" consensus, the company reported negative EPS and margins, with a negative P/E ratio. Insider activity showed recent sales of 54,000 shares by company executives, reducing insider ownership to 1.77%.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.png?v=20240923144837",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.940272"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.807329"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.639069"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.930983"
+                }
+            ],
+            "overall_sentiment_score": 0.115391,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.141557",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Goldman Sachs initiates coverage of Energy Fuels (UUUU) with buy recommendation",
+            "url": "http://www.msn.com/en-us/money/topstocks/goldman-sachs-initiates-coverage-of-energy-fuels-uuuu-with-buy-recommendation/ar-AA1WaTnF?ocid=finance-verthp-feeds&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1",
+            "time_published": "20260409T084029",
+            "authors": [],
+            "summary": "Goldman Sachs has initiated coverage of Energy Fuels (UUUU) with a \"Buy\" recommendation, indicating a positive outlook for the company. This initiation suggests that Goldman Sachs sees potential for growth or undervaluation in Energy Fuels' stock.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.933739"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.738559"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.647725"
+                }
+            ],
+            "overall_sentiment_score": 0.501935,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.538833",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (TSX:EFR) Is Up 8.4% After First High-Purity Terbium Oxide Output Milestone – What's Changed",
+            "url": "https://simplywall.st/stocks/ca/energy/tsx-efr/energy-fuels-shares/news/energy-fuels-tsxefr-is-up-84-after-first-high-purity-terbium",
+            "time_published": "20260407T053919",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "Energy Fuels (TSX:EFR) recently achieved a significant milestone by producing its first kilogram of 99.9% pure terbium oxide, strengthening its position as a U.S. source for high-purity heavy rare earths crucial for EVs and defense. This achievement follows the company's March 2026 announcement to expand heavy rare earth production at its White Mesa Mill. The company's future success hinges on securing sufficient monazite feedstock, obtaining regulatory approvals, and successfully funding and permitting its Phase 2 expansion.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/2zXqBK9eFqVJCGTQWhQWFX/c3400470ed0819d8056c9b1de6e897a0/Sasha_Jovanovic_-_Equity_Analyst.jpg?fit=thumb&w=64&h=64",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.934154"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.826667"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.726030"
+                }
+            ],
+            "overall_sentiment_score": 0.000797,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "0.327013",
+                    "ticker_sentiment_score": "0.023003",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Uranium's Strategic Resurgence Positions Energy Fuels for Growth",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/uranium-s-strategic-resurgence-positions-energy-fuels-for-growth/69069750",
+            "time_published": "20260404T041036",
+            "authors": [],
+            "summary": "Geopolitical instability, particularly the conflict involving Iran and the intense power demands of AI data centers, is driving a global nuclear renaissance, making energy security a top priority. Energy Fuels Inc. is well-positioned to capitalize on this trend, boasting strong financials, clear production targets, and strategic expansions into rare earth elements. The company is set to welcome a new CEO and anticipates significant growth through key acquisitions and operational milestones.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2544613_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.819901"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.839471"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.904424"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.735146"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": 0.481994,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.459507",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Director at Energy Fuels (NYSE: UUUU) receives 5,039-share grant",
+            "url": "https://www.stocktitan.net/sec-filings/UUUU/form-4-a-energy-fuels-inc-amended-insider-trading-activity-b09abaf316f5.html",
+            "time_published": "20260402T201034",
+            "authors": [],
+            "summary": "Energy Fuels Inc. director Jaqueline Herrera received a grant of 5,039 common shares on January 27, 2026, at a stated price of $0.00 per share. This award, detailed in an amended Form 4 filing (Form 4/A), increased her direct holdings to 65,213 common shares. The transaction is categorized as an acquisition by grant, with no insider sales reported.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.918409"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.801005"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.716498"
+                }
+            ],
+            "overall_sentiment_score": 0.02905,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.018759",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Inc $UUUU Holdings Reduced by Matauro LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-energy-fuels-inc-uuuu-holdings-reduced-by-matauro-llc-2026-04-02/",
+            "time_published": "20260402T110924",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Matauro LLC significantly reduced its stake in Energy Fuels Inc. (NYSEAMERICAN:UUUU) by 28.1% in Q4, selling over 60,000 shares but still retaining a holding worth approximately $2.23 million. Despite insider selling, analysts maintain a \"Moderate Buy\" consensus rating with a target price of $24.94, driven by multiple \"Buy\" recommendations. The company, focused on uranium and rare earth elements, reported a missed EPS in its last earnings report and has a current market capitalization of $4.26 billion.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.png?v=20240923144837",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.924146"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.829655"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.730028"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.648230"
+                }
+            ],
+            "overall_sentiment_score": 0.206052,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.295949",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "USB",
+                    "relevance_score": "0.631603",
+                    "ticker_sentiment_score": "0.109255",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wall Street Analysts Think Energy Fuels (UUUU) Is a Good Investment: Is It?",
+            "url": "https://qz.com/wall-street-analysts-think-energy-fuels-uuuu-is-a-good-investment-is-it",
+            "time_published": "20260402T081034",
+            "authors": [],
+            "summary": "The article discusses the investment recommendation for Energy Fuels (UUUU) based on Wall Street analyst ratings, which currently suggest a \"Buy.\" However, it cautions that such recommendations often have a positive bias due to brokerage firms' vested interests. The piece emphasizes the reliability of the Zacks Rank, a quantitative model based on earnings estimate revisions, as a more accurate indicator of a stock's near-term price performance, concluding that Energy Fuels currently holds a Zacks Rank #3 (Hold).",
+            "banner_image": null,
+            "source": "qz.com",
+            "category_within_source": "General",
+            "source_domain": "qz.com",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.940837"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.811231"
+                }
+            ],
+            "overall_sentiment_score": 0.030031,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.040652",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Inc (UUUU) Stock Price Up 6.99% on Mar 31",
+            "url": "https://www.gurufocus.com/news/8761932/energy-fuels-inc-uuuu-stock-price-up-699-on-mar-31?mobile=true",
+            "time_published": "20260331T161113",
+            "authors": [],
+            "summary": "Energy Fuels Inc (UUUU) saw its stock price increase by 6.99% on March 31, reaching an intraday high of $17.88 before closing at $17.61. This places the stock significantly above its 52-week low, but still below its 52-week high. Wall Street analysts forecast an average target price of $24.35, indicating an \"Outperform\" recommendation, though GuruFocus estimates a potential downside based on its GF Value.",
+            "banner_image": null,
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.944241"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.729522"
+                }
+            ],
+            "overall_sentiment_score": 0.502857,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.519810",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SG Americas Securities LLC Raises Stake in Energy Fuels Inc $UUUU",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-sg-americas-securities-llc-raises-stake-in-energy-fuels-inc-uuuu-2026-03-30/",
+            "time_published": "20260330T090908",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "SG Americas Securities LLC increased its stake in Energy Fuels Inc. (UUUU) by 11.1% in Q4, acquiring an additional 73,939 shares to hold a total of 739,355 shares valued at approximately $10.75 million. This move comes as analysts have largely maintained a \"Moderate Buy\" rating for the stock, with several brokerages raising their price targets, despite the company missing its Q4 EPS estimates and reporting a negative net margin. In contrast to institutional buying, company insiders sold 54,000 shares totaling over $1 million last quarter.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.png?v=20240923144837",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.900719"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.923196"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.701676"
+                }
+            ],
+            "overall_sentiment_score": 0.14642,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.122180",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "USB",
+                    "relevance_score": "0.608311",
+                    "ticker_sentiment_score": "0.146519",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Poised for Unprecedented Production Milestones",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/energy-fuels-poised-for-unprecedented-production-milestones/69020697",
+            "time_published": "20260329T091048",
+            "authors": [],
+            "summary": "Energy Fuels Inc. is targeting record uranium output by 2026, primarily from its high-grade Pinyon Plain Mine in Arizona, potentially making it the largest U.S. producer. The company maintains a strong financial position with $927 million in working capital and is diversifying into rare earth elements through the acquisition of Australian Strategic Materials and the development of the Bahia Project in Brazil. This strategy aims to reduce reliance on uranium and establish Energy Fuels as a key Western producer of critical rare earth metals.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2534577_1200_675.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.926550"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.849736"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.749067"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.601035"
+                }
+            ],
+            "overall_sentiment_score": 0.808227,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.830448",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (TSE:EFR) Share Price Passes Below 50 Day Moving Average - Here's What Happened",
+            "url": "https://www.marketbeat.com/instant-alerts/energy-fuels-tseefr-share-price-passes-below-50-day-moving-average-heres-what-happened-2026-03-28/",
+            "time_published": "20260328T070837",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Energy Fuels (TSE:EFR) saw its share price fall below its 50-day moving average on Friday, trading as low as C$24.00, significantly below the C$29.01 average. Despite this, analyst sentiment remains bullish with a consensus \"Strong Buy\" rating, including upgrades from Goldman Sachs and Roth MKM. The company continues to face weak fundamentals, reporting negative EPS and net margin last quarter, though analysts predict positive EPS for the current year.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.jpg?v=20240606092726",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.913528"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.809200"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.727804"
+                }
+            ],
+            "overall_sentiment_score": 0.443339,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.448304",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels produces rare earth terbium oxide at Utah mill",
+            "url": "https://resourceworld.com/energy-fuels-produces-rare-earth-terbium-oxide-at-utah-mill/",
+            "time_published": "20260327T043912",
+            "authors": [
+                "Staff Writer"
+            ],
+            "summary": "Energy Fuels Inc. has successfully produced its first kilogram of 99.9% pure terbium oxide at its White Mesa mill in Utah, using monazite ore from the United States. This achievement follows similar success with dysprosium oxide, demonstrating the company's capability to produce high-purity heavy rare-earth oxides economically in the U.S. The company plans to expand its production capacity for several heavy rare-earth elements at the mill, with commercial operations for Dy and Tb expected as early as 2027 and a further expansion with a phase 2 circuit by 2029 to meet growing demand for critical materials in various advanced technologies.",
+            "banner_image": "https://resourceworld.com/wp-content/uploads/2020/09/Energy-Fuels-1024x637.jpg",
+            "source": "Resource World Magazine",
+            "category_within_source": "General",
+            "source_domain": "Resource World Magazine",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.947036"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.800640"
+                }
+            ],
+            "overall_sentiment_score": 0.415242,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.442647",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Vanguard disaggregates holdings after realignment (UUUU) — reports 0 shares",
+            "url": "https://www.stocktitan.net/sec-filings/UUUU/schedule-13g-a-energy-fuels-inc-amended-passive-investment-disclosure-8e70a61a7ac6.html",
+            "time_published": "20260326T230953",
+            "authors": [],
+            "summary": "Vanguard has filed an amended Schedule 13G/A for Energy Fuels Inc/Canada (UUUU), reporting 0 beneficial shares owned, representing 0% of the class. This change is due to an internal realignment effective January 12, 2026, where Vanguard subsidiaries will now report beneficial ownership separately. The filing clarifies that The Vanguard Group no longer has beneficial ownership over securities held by these disaggregated subsidiaries, as per SEC Release No. 34-39538.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.945554"
+                }
+            ],
+            "overall_sentiment_score": 0.018974,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.002348",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (UUUU) stock up slightly after Jim Cramer said he wouldn’t go against it",
+            "url": "https://www.msn.com/en-us/money/markets/energy-fuels-uuuu-stock-up-slightly-after-jim-cramer-said-he-wouldn-t-go-against-it/ar-AA1Z7aSv?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1",
+            "time_published": "20260326T153900",
+            "authors": [],
+            "summary": "Energy Fuels Inc. (UUUU) saw a slight uptick in its stock price following comments from Jim Cramer, who indicated he would not bet against the company. Cramer's statement suggests a positive sentiment towards the U.S. uranium and rare earth miner, which could influence investor perception. The company is actively involved in critical mineral production.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.929439"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.720626"
+                }
+            ],
+            "overall_sentiment_score": 0.241852,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.247605",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (TSX:EFR) - Stock Analysis",
+            "url": "https://simplywall.st/stocks/ca/energy/tsx-efr/energy-fuels-shares",
+            "time_published": "20260326T033942",
+            "authors": [],
+            "summary": "This report provides a detailed stock analysis of Energy Fuels Inc. (TSX:EFR), highlighting its strong financial position, significant growth potential in uranium and rare earth production, and its undervalued stock price according to analyst estimates. The company is actively expanding its operations and is expected to benefit from global supply chain shifts, leading to increased revenue and market stability.",
+            "banner_image": "https://simplywall.st/cdn-cgi/image/format=auto,fit=cover,q=80,blur=0,metadata=none/https://images.simplywall.st/asset/logos/www.energyfuels.com?size=150",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927421"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.812085"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.715956"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.603285"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.627790"
+                }
+            ],
+            "overall_sentiment_score": 0.477359,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.458472",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "How Energy Fuels Inc (UUUU) Affects Rotational Strategy Timing",
+            "url": "https://news.stocktradersdaily.com/news_release/81/How_Energy_Fuels_Inc_UUUU_Affects_Rotational_Strategy_Timing_032526063002_1774477802.html",
+            "time_published": "20260325T183000",
+            "authors": [
+                "Quantitative Research Desk - Contributor"
+            ],
+            "summary": "The article analyzes Energy Fuels Inc (UUUU) using AI models, highlighting a positive near-term sentiment within a long-term bullish context, despite mid-term weakness. It identifies a strong risk-reward setup targeting a 23.9% gain with minimal risk and outlines three institutional trading strategies. The analysis also provides multi-timeframe signal analysis, including support and resistance levels.",
+            "banner_image": "https://news.stocktradersdaily.com/media/758811_UUUU_graph.jpg",
+            "source": "Stock Traders Daily",
+            "category_within_source": "General",
+            "source_domain": "Stock Traders Daily",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.905708"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.747240"
+                }
+            ],
+            "overall_sentiment_score": 0.532911,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.517880",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels produces terbium at White Mesa",
+            "url": "https://www.metaltechnews.com/story/2026/04/01/tech-metals/energy-fuels-produces-terbium-at-white-mesa/2698.html",
+            "time_published": "20260325T174010",
+            "authors": [
+                "Shane Lasley"
+            ],
+            "summary": "Energy Fuels Inc. has successfully produced its first kilogram of 99.9% high-purity terbium oxide at its White Mesa Mill in Utah, marking the first U.S. primary production of this heavy rare earth in decades. This achievement, following previous dysprosium production, is crucial for establishing a domestic supply of heavy rare earth elements essential for high-performance magnets used in EVs, wind turbines, and defense. The company plans to expand operations to process 10,000 metric tons of monazite annually, positioning White Mesa as a key heavy rare earth hub outside of China.",
+            "banner_image": "https://www.metaltechnews.com/IMG/k-zx17P8ixku8s945w_4UKVVDKxK5/XPATH/home/cms_data/dfault/photos/stories/id/9/8/2698/s_topXEXT1489x33308is.jpg",
+            "source": "Metal Tech News",
+            "category_within_source": "General",
+            "source_domain": "Metal Tech News",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.820789"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.733367"
+                }
+            ],
+            "overall_sentiment_score": 0.419428,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.446961",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "UUUU Stock Gets Pre-Market Boost On Rare Earth Production Breakthrough – Here’s Why It Matters",
+            "url": "https://stocktwits.com/news-articles/markets/equity/uuuu-stock-energy-fuels-rare-earth-production-terbium-china-supply-chain/cZ3YqG3RISk",
+            "time_published": "20260325T133942",
+            "authors": [
+                "Arnab Paul"
+            ],
+            "summary": "Energy Fuels Inc. (UUUU) saw a pre-market boost after successfully producing 99.9% pure terbium oxide at its White Mesa Mill in Utah, using domestically sourced ore. This achievement, following a similar breakthrough with dysprosium oxide, is significant as both elements are crucial for permanent magnets in various high-tech applications and can help reduce U.S. reliance on foreign rare earth supplies. The company aims for commercial output by 2027, bolstering a secure domestic supply chain.",
+            "banner_image": "https://news.stocktwits-cdn.com/large_Getty_Images_2241256389_jpg_227f35a9db.webp",
+            "source": "Stocktwits",
+            "category_within_source": "General",
+            "source_domain": "Stocktwits",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.906534"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.845014"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.744407"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.629050"
+                }
+            ],
+            "overall_sentiment_score": 0.46921,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.458603",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Announces First U.S. Primary Production of Critical \"Heavy\" Rare Earth Material in Decades",
+            "url": "https://www.prnewswire.com/news-releases/energy-fuels-announces-first-us-primary-production-of-critical-heavy-rare-earth-material-in-decades-302724441.html",
+            "time_published": "20260325T104010",
+            "authors": [],
+            "summary": "Energy Fuels Inc. has successfully produced its first kilogram of high-purity terbium (Tb) oxide at its White Mesa Mill in Utah, marking the first U.S. primary production of critical \"heavy\" rare earth material in decades. This achievement, following previous dysprosium oxide production, demonstrates the company's ability to process and produce these vital materials from U.S.-sourced monazite ore, securing a domestic supply chain for key commercial and defense technologies. The company plans to expand its heavy rare earth element production capabilities, contributing to reliable Western sources independent of Chinese export controls.",
+            "banner_image": null,
+            "source": "PR Newswire",
+            "category_within_source": "General",
+            "source_domain": "PR Newswire",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.932920"
+                }
+            ],
+            "overall_sentiment_score": 0.806093,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.830315",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels produces first terbium oxide in Utah facility",
+            "url": "https://www.investing.com/news/company-news/energy-fuels-produces-first-terbium-oxide-in-utah-facility-93CH-4579298",
+            "time_published": "20260325T103942",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "Energy Fuels Inc. has successfully produced its first kilogram of 99.9% pure terbium oxide at its White Mesa Mill in Utah, using monazite ore. This achievement, following a similar success with dysprosium oxide, signifies the company's capability to economically produce high-purity heavy rare earth oxides critical for permanent magnets in the U.S. The company plans to expand its heavy rare earth element production, with commercial operations for dysprosium and terbium expected by 2027 and a larger Phase 2 Circuit by 2029.",
+            "banner_image": "https://i-invdn-com.investing.com/news/LYNXNPEAAP0BV_L.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928279"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.800625"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.738136"
+                }
+            ],
+            "overall_sentiment_score": 0.421751,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.434101",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Announces First U.S. Primary Production of Critical \"Heavy\" Rare Earth Material in Decades",
+            "url": "https://investors.energyfuels.com/2026-03-25-Energy-Fuels-Announces-First-U-S-Primary-Production-of-Critical-Heavy-Rare-Earth-Material-in-Decades",
+            "time_published": "20260325T103942",
+            "authors": [],
+            "summary": "Energy Fuels Inc. has announced the successful primary production of high-purity terbium oxide in the U.S. at its White Mesa Mill, using domestically sourced monazite ore. This achievement marks the first U.S. production of critical \"heavy\" rare earth material from a primary mineral feedstock in decades, following previous success with dysprosium oxide. The company aims to establish a secure North American supply chain for these vital materials, which are crucial for high-performance magnets used in EVs and defense technologies.",
+            "banner_image": "https://mma.prnewswire.com/media/2941868/Energy_Fuels_Inc__Energy_Fuels_Announces_First_U_S__Primary_Prod.jpg",
+            "source": "Energy Fuels",
+            "category_within_source": "General",
+            "source_domain": "Energy Fuels",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.919328"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.845631"
+                }
+            ],
+            "overall_sentiment_score": 0.491472,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.492315",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Delivers First U.S. Heavy Rare Earth Terbium Oxide in Decades",
+            "url": "https://www.tipranks.com/news/company-announcements/energy-fuels-delivers-first-u-s-heavy-rare-earth-terbium-oxide-in-decades",
+            "time_published": "20260325T103942",
+            "authors": [
+                "TipRanks Canadian Auto-Generated Newsdesk"
+            ],
+            "summary": "Energy Fuels has successfully produced its first kilogram of 99.9% pure terbium oxide at its White Mesa Mill in Utah, utilizing U.S.-sourced monazite ore. This achievement marks the first primary U.S. production of this heavy rare earth material in decades, positioning the company to become a critical supplier for global rare earth permanent magnet manufacturers. Energy Fuels plans significant capacity expansions for dysprosium, terbium, and NdPr to support the Western EV and defense magnet supply chains.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2023/06/Energy-7-750x406.jpg",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.929656"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.844919"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.716503"
+                }
+            ],
+            "overall_sentiment_score": 0.260929,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "0.983543",
+                    "ticker_sentiment_score": "0.300489",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.631058",
+                    "ticker_sentiment_score": "0.203499",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GM",
+                    "relevance_score": "0.597581",
+                    "ticker_sentiment_score": "0.223825",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "F",
+                    "relevance_score": "0.562038",
+                    "ticker_sentiment_score": "0.206852",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "UUUU vs. MP: Which Critical Minerals Stock is a Better Pick Now?",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/MP/pressreleases/923232/uuuu-vs-mp-which-critical-minerals-stock-is-a-better-pick-now/",
+            "time_published": "20260324T153858",
+            "authors": [
+                "Zacks Investment Research",
+                "Inc. - Zacks Investment Research"
+            ],
+            "summary": "This article compares Energy Fuels (UUUU) and MP Materials (MP), two critical minerals stocks involved in rare earth elements and uranium, to determine which is a better investment. It analyzes their fundamentals, growth potential, and challenges, noting UUUU's diversified play in uranium and rare earths and MP's strong position in rare earth production with government backing. While both carry a Zacks Rank #3 (Hold), MP Materials is highlighted for its attractive valuation and clearer path to profitability in 2026.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/articles/main/bd/8226.jpg",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.911763"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.811486"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.924218"
+                }
+            ],
+            "overall_sentiment_score": 0.175349,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "0.982126",
+                    "ticker_sentiment_score": "0.296166",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.617011",
+                    "ticker_sentiment_score": "0.141881",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "How Energy Fuels’ 2026 Outlook Framed 2025 as a Transformational Year for the Company",
+            "url": "https://www.insidermonkey.com/blog/how-energy-fuels-2026-outlook-framed-2025-as-a-transformational-year-for-the-company-1723203/",
+            "time_published": "20260324T143857",
+            "authors": [
+                "Habib Ur Rehman"
+            ],
+            "summary": "Energy Fuels Inc. (NYSE:UUUU) reported its 2025 financial results and 2026 guidance, with uranium concentrate revenue increasing but net loss widening due to acquisition-related costs. Despite the loss, the company exceeded operational guidance for uranium production, and analysts like H.C. Wainwright maintained a Buy rating, viewing 2025 as a transformational year. Energy Fuels is a U.S.-based critical materials company focusing on various elements including uranium and rare earth elements.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/baUFCNgKcpk_50Pma5lZMfx3gtvW7Aka_4FyanVh0LU/resize:fit:480:269:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2023/10/18202838/NXE-insidermonkey-1697675316306.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.937639"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.829591"
+                }
+            ],
+            "overall_sentiment_score": 0.335013,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.318848",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Garners Strong Analyst Backing Amid Strategic Expansion",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/energy-fuels-garners-strong-analyst-backing-amid-strategic-expansion/68963722",
+            "time_published": "20260323T034008",
+            "authors": [],
+            "summary": "Energy Fuels Inc. (UUUU) is receiving strong analyst backing, with a median price target suggesting a 62% upside. This optimism is driven by the company's strategic expansion into rare earth production, with terbium oxide output starting soon, alongside its robust uranium business. Despite a recent net loss, Energy Fuels is financially well-positioned for growth, with a significant working capital and a planned acquisition to enhance its value chain.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2523034_1200_675.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.904864"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.940922"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.929642"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.849549"
+                }
+            ],
+            "overall_sentiment_score": 0.806399,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.829583",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Jim Cramer’s Hottest Nuclear Energy Stock Picks, Hits & Misses",
+            "url": "https://www.insidermonkey.com/blog/jim-cramers-hottest-nuclear-energy-stock-picks-hits-misses-1720058/3/",
+            "time_published": "20260322T101024",
+            "authors": [
+                "Ramish Cheema"
+            ],
+            "summary": "The article discusses Jim Cramer's nuclear energy stock picks, focusing on Energy Fuels Inc. (NYSE:UUUU). It details the company's performance since Cramer's remarks, including significant stock surges and dips, and outlines his continued positive sentiment towards uranium and nuclear stocks despite high share prices. The piece also lists other nuclear energy companies discussed by Cramer.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/LMjbtRC3YktvptQTrbuqsQI9tRPDwwMdDbQiXYyXzYk/resize:fill:480:270:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2025/08/05100501/laboratory-563423_1280.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.906498"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.841093"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.603514"
+                }
+            ],
+            "overall_sentiment_score": 0.204901,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.424866",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "GEV",
+                    "relevance_score": "0.647257",
+                    "ticker_sentiment_score": "0.140605",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "VST",
+                    "relevance_score": "0.622118",
+                    "ticker_sentiment_score": "0.144361",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (UUUU) Stock Up Slightly After Jim Cramer Said He Wouldn’t Go Against It",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/energy-fuels-uuuu-stock-slightly-163026176.html",
+            "time_published": "20260321T123000",
+            "authors": [
+                "Ramish Cheema"
+            ],
+            "summary": "Energy Fuels Inc. (UUUU) saw its stock rise slightly after Jim Cramer expressed his continued support for nuclear and uranium stocks, despite UUUU reaching a 52-week high. The company's shares have surged 297% over the past year, driven by investor interest in rare earth metals and an analyst upgrade. Cramer noted his long-standing positive stance on such stocks and specifically on Energy Fuels.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/EKnd5qSVcakrt4yMjzdYRA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTY3NQ--/https://media.zenfs.com/en/insidermonkey.com/883bc53bf157c1e98869643fa12bcb54",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.917465"
+                }
+            ],
+            "overall_sentiment_score": 0.331689,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.310570",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (UUUU) Stock Up Slightly After Jim Cramer Said He Wouldn’t Go Against It",
+            "url": "https://www.insidermonkey.com/blog/energy-fuels-uuuu-stock-up-slightly-after-jim-cramer-said-he-wouldnt-go-against-it-1721954/",
+            "time_published": "20260321T123000",
+            "authors": [
+                "Ramish Cheema"
+            ],
+            "summary": "Energy Fuels Inc. (UUUU) saw a slight increase in its stock price after Jim Cramer stated on Mad Money that he would not go against the nuclear energy stock, despite its high share price. The company, a uranium miner, has experienced a 297% increase in its shares over the past year and a 15% rise since Cramer's initial discussion. Cramer remains bullish on uranium and nuclear stocks, reaffirming his long-standing support for Energy Fuels.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/SWn-TtvPzlJsajh_aS9ootT5MilpiYTw0y283Ji-RgE/resize:fit:480:337:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2015/11/26063114/shutterstock_84546091.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.922393"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.837673"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.615393"
+                }
+            ],
+            "overall_sentiment_score": 0.340525,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.305337",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (UUUU) VP sells 25,000 shares in March 2026 trade",
+            "url": "https://www.stocktitan.net/sec-filings/UUUU/form-4-energy-fuels-inc-insider-trading-activity-f983ffae0ef4.html",
+            "time_published": "20260320T163927",
+            "authors": [],
+            "summary": "Energy Fuels Inc.'s VP Technical Services, Daniel Kapostasy, sold 25,000 common shares in an open-market transaction on March 18, 2026, at $18.84 per share. Following this sale, Kapostasy directly owns 38,286 common shares. This transaction was reported via SEC Form 4 and is categorized as having a moderate impact and negative sentiment.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.933710"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.836667"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.749186"
+                }
+            ],
+            "overall_sentiment_score": -0.42553,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.408263",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Insider Sold Shares Worth $471,000, According to a Recent SEC Filing",
+            "url": "https://www.marketscreener.com/news/energy-fuels-insider-sold-shares-worth-471-000-according-to-a-recent-sec-filing-ce7e5edfdf80f222",
+            "time_published": "20260320T163927",
+            "authors": [
+                "MT Newswires"
+            ],
+            "summary": "An insider at Energy Fuels (EFR) recently sold shares valued at $471,000, as detailed in a new SEC filing. The company, a critical minerals firm focused on uranium and rare earth elements, also saw another insider transaction of $280,800 earlier in the month and announced changes to its board and CEO effective April 15, 2026. This news follows their Q4 2025 earnings report released in late February.",
+            "banner_image": null,
+            "source": "www.marketscreener.com",
+            "category_within_source": "General",
+            "source_domain": "www.marketscreener.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.916332"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.821161"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.733375"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.612038"
+                }
+            ],
+            "overall_sentiment_score": -0.232094,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.246297",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (NYSE: UUUU) revises ASM deal consideration mix",
+            "url": "https://www.stocktitan.net/sec-filings/UUUU/8-k-energy-fuels-inc-reports-material-event-97a879c9a2b6.html",
+            "time_published": "20260318T213942",
+            "authors": [],
+            "summary": "Energy Fuels Inc. has revised the consideration mix for its acquisition of Australian Strategic Materials (ASM). The amendment introduces a cash payment of A$0.13 per ASM share, directly from Energy Fuels, replacing ASM's previously planned special dividend. The core economics of the deal, including the share exchange ratio, remain unchanged, but the source of the cash component has shifted.",
+            "banner_image": "https://static.stocktitan.net/company-logo/uuuu.png",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.817322"
+                }
+            ],
+            "overall_sentiment_score": 0.049481,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.031898",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Inc (UUUU) Trading Down 4.24% on Mar 18",
+            "url": "https://www.gurufocus.com/news/8723305/energy-fuels-inc-uuuu-trading-down-424-on-mar-18?utm_source=marketwatch&utm_medium=syndication&utm_campaign=headlines&r=4bf001661e6fdd88d0cd7a5659ff9748&mod=mw_quote_news",
+            "time_published": "20260318T203942",
+            "authors": [
+                "GuruFocus News"
+            ],
+            "summary": "Energy Fuels Inc (UUUU) experienced a 4.24% drop in stock price on March 18, reaching an intraday low of $18.46 before closing at $18.50. This places the stock significantly below its 52-week high but well above its 52-week low. Wall Street analysts maintain an \"Outperform\" rating with an average price target of $22.95, while GuruFocus estimates a GF Value of $10.98, suggesting a potential downside.",
+            "banner_image": "https://userupload.gurufocus.com/2034301819374706688.png",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.929374"
+                }
+            ],
+            "overall_sentiment_score": -0.242305,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.235787",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels' Rare Earth Strategy: A Potential Growth Driver?",
+            "url": "https://www.tradingview.com/news/zacks:220cd96bd094b:0-energy-fuels-rare-earth-strategy-a-potential-growth-driver/",
+            "time_published": "20260318T163942",
+            "authors": [],
+            "summary": "Energy Fuels (UUUU) is developing a second growth initiative focused on rare earth elements, utilizing its White Mesa Mill for separated rare earth product production and targeting magnet-related markets. While near-term milestones are set for 2026-2027, a larger scale expansion (Phase 2) is planned for 2028-2029, contingent on approvals and potentially impacted by coordination and permitting complexities. The company's strong liquidity position, including $927 million in working capital at year-end 2025 and recent convertible note proceeds, is expected to fund these long-term development efforts.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.940056"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.846488"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.735583"
+                }
+            ],
+            "overall_sentiment_score": 0.015356,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "0.335805",
+                    "ticker_sentiment_score": "0.045198",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "What Could Lift Energy Fuels' Uranium Margins in 2026?",
+            "url": "https://www.tradingview.com/news/zacks:b62a87fe7094b:0-what-could-lift-energy-fuels-uranium-margins-in-2026/",
+            "time_published": "20260318T153942",
+            "authors": [
+                "Zacks"
+            ],
+            "summary": "Energy Fuels (UUUU) is expected to see improved uranium unit economics and stronger operating leverage in 2026 due to higher mill utilization, better cost absorption, and lower-cost feed. While operational progress is anticipated, reported revenue timing may lag as the company balances contract deliveries, inventory decisions, and opportunistic spot sales. Despite potential short-term revenue fluctuations, long-term contracts and increased processing capacity set a positive outlook for the company's margins and growth.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.918035"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.833337"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.719251"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.611705"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.602471"
+                }
+            ],
+            "overall_sentiment_score": 0.015257,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "0.343817",
+                    "ticker_sentiment_score": "0.023528",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Is Energy Fuels Inc. (UUUU) One of the Best Rare Earth Stocks to Buy with High Upside?",
+            "url": "https://www.insidermonkey.com/blog/is-energy-fuels-inc-uuuu-one-of-the-best-rare-earth-stocks-to-buy-with-high-upside-1719269/",
+            "time_published": "20260318T092900",
+            "authors": [
+                "Abdul Rahman"
+            ],
+            "summary": "Energy Fuels Inc. (UUUU) is presented as a promising rare earth stock with a 25% upside potential, according to H.C. Wainwright, who reiterated a Buy rating and raised the price target to $27.25. The company showed a transformational year in 2025, generating $65.9 million in revenue, despite a net loss, and maintaining strong working capital. Energy Fuels is also undergoing a leadership transition with CEO Mark Chalmers retiring and Ross Bhappu stepping in, while Chalmers will remain as a consultant.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/R69ZDGVFo3W7bioiF3RzhYU4sSWjnHxe7ZpyvsE7c7o/resize:fit:480:384:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2016/04/27024938/uranium-63095_1280.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.945134"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.800413"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.915632"
+                }
+            ],
+            "overall_sentiment_score": 0.543717,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.516803",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Inc (UUUU) is Drawing Interest from Investors: Key Information You Need to Know",
+            "url": "https://www.bitget.com/amp/news/detail/12560605268419",
+            "time_published": "20260316T140300",
+            "authors": [
+                "101 finance"
+            ],
+            "summary": "Energy Fuels Inc. (UUUU) has seen increased investor interest despite a recent 9.9% share decline over the past month. The company's short-term outlook is driven by fundamental factors like earnings and revenue projections, with Zacks analysts emphasizing the importance of earnings estimate revisions for stock valuation. Although current quarter EPS is expected to improve, the stock holds a Zacks Rank #3 (Hold), indicating it may perform in line with the broader market.",
+            "banner_image": "https://img.bgstatic.com/spider-data/1329375a756b733fc4ff9b7cb2c0fbcf1773669838286.png",
+            "source": "Bitget",
+            "category_within_source": "General",
+            "source_domain": "Bitget",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.919556"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.842068"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.718552"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.627391"
+                }
+            ],
+            "overall_sentiment_score": -0.14091,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.100416",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Brevan Howard Capital Management LP Invests $13.32 Million in Energy Fuels Inc $UUUU",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-brevan-howard-capital-management-lp-invests-1332-million-in-energy-fuels-inc-uuuu-2026-03-15/",
+            "time_published": "20260315T105156",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Brevan Howard Capital Management LP has invested $13.32 million in Energy Fuels Inc, acquiring 836,768 shares during Q3. Despite insider selling activity, analysts generally maintain a positive outlook on the stock with an average price target of $24.94. Energy Fuels, a U.S.-based mineral resources company, focuses on the production and processing of uranium and rare earth elements.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.png?v=20240923144837",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.932575"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.843275"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.736667"
+                }
+            ],
+            "overall_sentiment_score": 0.096441,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.050099",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PNC",
+                    "relevance_score": "0.610605",
+                    "ticker_sentiment_score": "0.134220",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.558531",
+                    "ticker_sentiment_score": "0.104563",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "ARP Global Capital Ltd Buys Shares of 68,722 Energy Fuels Inc $UUUU",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-arp-global-capital-ltd-buys-shares-of-68722-energy-fuels-inc-uuuu-2026-03-15/",
+            "time_published": "20260315T085156",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "ARP Global Capital Ltd acquired 68,722 shares of Energy Fuels Inc. (NYSEAMERICAN:UUUU) in the fourth quarter, a new position valued at approximately $999,000. This makes Energy Fuels its 27th largest holding, comprising about 0.3% of the firm's portfolio. Other institutional investors like Vanguard Group Inc. and Van ECK Associates Corp also significantly increased their holdings in Energy Fuels.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.png?v=20240923144837",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.944997"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.837472"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.603003"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.735130"
+                }
+            ],
+            "overall_sentiment_score": 0.158846,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.340912",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "V",
+                    "relevance_score": "0.617614",
+                    "ticker_sentiment_score": "0.110862",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.631331",
+                    "ticker_sentiment_score": "0.139826",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.601486",
+                    "ticker_sentiment_score": "0.115732",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.627658",
+                    "ticker_sentiment_score": "0.102490",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Carvana, Warner Bros, Axon, Energy Fuels, Sarepta Insider Shakeup",
+            "url": "https://www.tipranks.com/news/weekend-updates/carvana-warner-bros-axon-energy-fuels-sarepta-insider-shakeup",
+            "time_published": "20260314T125125",
+            "authors": [
+                "TipRanks Weekend Auto-Generated Newsdesk"
+            ],
+            "summary": "This article details recent insider trading activities across five companies: Carvana (CVNA), Warner Bros (WBD), Axon Enterprise (AXON), Energy Fuels (UUUU), and Sarepta Therapeutics (SRPT). Insiders at these companies have sold significant amounts of shares, signaling potential concerns about valuation or profit-taking. Noteworthy sales include J Danforth Quayle selling Carvana shares, Priya Aiyar and Bruce Campbell selling Warner Bros stock, Joshua Isner cashing out a large sum from Axon, and directors at Energy Fuels and Sarepta Therapeutics also reducing their stakes.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2025/06/44fb8a3052b6c0a8d8b92ff908ed7d7b-750x406.png",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.909608"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.838050"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.736483"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.604598"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.636509"
+                }
+            ],
+            "overall_sentiment_score": 0.034398,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "0.306715",
+                    "ticker_sentiment_score": "0.033137",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Capital Research Global Investors Buys New Position in Energy Fuels Inc",
+            "url": "https://nationaltoday.com/us/ut/white-mesa/news/2026/03/13/capital-research-global-investors-buys-new-position-in-energy-fuels-inc/",
+            "time_published": "20260313T115222",
+            "authors": [],
+            "summary": "Capital Research Global Investors has acquired a new stake of 1,485,310 shares in Energy Fuels Inc. valued at approximately $22.8 million during Q3 2025. This investment signifies confidence in Energy Fuels as a leading U.S. producer of uranium and rare earth elements, highlighting its strategic importance in the market. The company operates the only conventional uranium mill currently running in the United States.",
+            "banner_image": null,
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.901860"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.805259"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.740525"
+                }
+            ],
+            "overall_sentiment_score": 0.380979,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.493940",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AIG",
+                    "relevance_score": "0.600702",
+                    "ticker_sentiment_score": "0.319684",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (UUUU) Stock Moves -1.40%: What You Should Know",
+            "url": "https://au.finance.yahoo.com/news/energy-fuels-uuuu-stock-moves-214505492.html",
+            "time_published": "20260312T214500",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Energy Fuels (UUUU) stock recently decreased by 1.40%, underperforming the broader market indices. Analysts predict a significant increase in the company's earnings and revenue for the upcoming quarter and the full year, with the Zacks Consensus EPS estimate showing a 58.54% rise in the last month. The company currently holds a Zacks Rank of #3 (Hold) and is positioned within the top 36% of industries.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/mdo0FkKCe2lVhJG3TyXpNw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTY0MQ--/https://media.zenfs.com/en/zacks.com/bdc2850a48a0f40806db817a9e24f36f",
+            "source": "Yahoo Finance Australia",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance Australia",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.939567"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.849948"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.630098"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.714794"
+                }
+            ],
+            "overall_sentiment_score": 0.222147,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.203107",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (UUUU) director sells 5,000 shares, holds 160,261",
+            "url": "https://www.stocktitan.net/sec-filings/UUUU/form-4-energy-fuels-inc-insider-trading-activity-36ff04e6f6b4.html",
+            "time_published": "20260312T145125",
+            "authors": [],
+            "summary": "Energy Fuels Inc. director Barbara Appelin Filas reported an open-market sale of 5,000 common shares at a price of $19.5101 per share. Following this transaction, she directly holds 160,261 common shares. The sale was disclosed in a Form 4 SEC filing on March 11, 2026.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.912878"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.722486"
+                }
+            ],
+            "overall_sentiment_score": -0.291772,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.265198",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels (TSE:EFR) Stock Price Crosses Below 50-Day Moving Average - What's Next?",
+            "url": "https://www.marketbeat.com/instant-alerts/energy-fuels-tseefr-stock-price-crosses-below-50-day-moving-average-whats-next-2026-03-12/",
+            "time_published": "20260312T085140",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Energy Fuels (TSE:EFR) stock price recently crossed below its 50-day moving average, trading as low as C$26.97. Despite this, analysts have issued a consensus \"Strong Buy\" rating for the company, with some upgrading their outlook. The company reported a quarterly loss but analysts expect positive earnings per share for the current fiscal year.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.jpg?v=20240606092726",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.946178"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.843527"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.729226"
+                }
+            ],
+            "overall_sentiment_score": 0.022535,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.040451",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Rowena Smith and Mark Chalmers Discuss the ASM and Energy Fuels Partnership at PDAC 2026",
+            "url": "https://investornews.com/critical-minerals-rare-earths/rowena-smith-and-mark-chalmers-discuss-the-asm-and-energy-fuels-partnership-at-pdac-2026/",
+            "time_published": "20260311T135140",
+            "authors": [],
+            "summary": "Rowena Smith (Australian Strategic Materials Ltd.) and Mark Chalmers (Energy Fuels Inc.) discussed their companies' proposed partnership at PDAC 2026, highlighting the urgent need for vertically integrated solutions in the critical minerals sector. Both executives emphasized the strong synergies between their businesses, with ASM focusing on an alloy supply chain and Energy Fuels looking to expand into metals and alloys. The partnership aims to complete regulatory approvals and a shareholder vote around June, with both companies actively progressing their respective development works.",
+            "banner_image": null,
+            "source": "InvestorNews",
+            "category_within_source": "General",
+            "source_domain": "InvestorNews",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.945632"
+                }
+            ],
+            "overall_sentiment_score": 0.47827,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.459684",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Energy Fuels Inc $UUUU Shares Acquired by Van ECK Associates Corp",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-energy-fuels-inc-uuuu-shares-acquired-by-van-eck-associates-corp-2026-03-11/",
+            "time_published": "20260311T122952",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Van ECK Associates Corp significantly increased its stake in Energy Fuels Inc (NYSEAMERICAN:UUUU) by 35.4% during the third quarter, acquiring an additional 2,664,735 shares. Other institutional investors also bought and sold shares of Energy Fuels, contributing to institutional ownership of 48.24%. The article also details the company's financial performance, insider transactions, and recent analyst ratings.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.png?v=20240923144837",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.923405"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.841659"
+                }
+            ],
+            "overall_sentiment_score": 0.224094,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.204530",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "USB",
+                    "relevance_score": "0.617729",
+                    "ticker_sentiment_score": "0.121591",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.604000",
+                    "ticker_sentiment_score": "0.215242",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.603147",
+                    "ticker_sentiment_score": "0.248709",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Will Energy Fuels’ New CEO Shift the TSX:EFR Story Toward Uranium, Rare Earths, or Both?",
+            "url": "https://simplywall.st/stocks/ca/energy/tsx-efr/energy-fuels-shares/news/will-energy-fuels-new-ceo-shift-the-tsxefr-story-toward-uran",
+            "time_published": "20260310T085208",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "Energy Fuels Inc. has announced Ross Bhappu as its new President and CEO, effective April 15, 2026, as current CEO Mark Chalmers retires. Investors are eager to see how Bhappu's background in technical, financial, and rare earths sectors will influence the company's future strategies in uranium mining and rare earth processing. The transition is seen as orderly, with 2026 uranium production guidance setting the initial operational benchmark for the new leadership.",
+            "banner_image": null,
+            "source": "Simply Wall St",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall St",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.908578"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.805850"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.736677"
+                }
+            ],
+            "overall_sentiment_score": 0.283161,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.292790",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "68,668 Shares in Energy Fuels Inc $UUUU Acquired by Cresset Asset Management LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-68668-shares-in-energy-fuels-inc-uuuu-acquired-by-cresset-asset-management-llc-2026-03-10/",
+            "time_published": "20260310T085207",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Cresset Asset Management LLC has acquired a new stake of 68,668 shares in Energy Fuels Inc (NYSEAMERICAN:UUUU) during the third quarter, valued at approximately $1,054,000. Other institutional investors have also adjusted their holdings in the company. Energy Fuels currently holds a \"Moderate Buy\" rating from analysts with a consensus target price of $24.94.",
+            "banner_image": "https://www.marketbeat.com/logos/energy-fuels-inc-logo-1200x675.png?v=20240923144837",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.908840"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.812633"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.738167"
+                }
+            ],
+            "overall_sentiment_score": 0.40671,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UUUU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.424825",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        }
+    ]
+}

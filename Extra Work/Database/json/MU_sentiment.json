@@ -1,0 +1,2731 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Micron Technology (MU) Continues to Reinvent Memory Market",
+            "url": "https://www.insidermonkey.com/blog/micron-technology-mu-continues-to-reinvent-memory-market-1736567/",
+            "time_published": "20260412T182213",
+            "authors": [
+                "Neha Gupta"
+            ],
+            "summary": "Micron Technology (MU) is reinventing the memory market through new long-term supply agreements with hyperscalers that include pricing floors and upfront payments for capacity. KeyBanc Capital Markets analyst John Vinh reiterated an Overweight rating and a $600 price target, citing improved earnings visibility and expected strong DRAM and NAND pricing surges in Q2 2026 due to tight supply and AI server demand. Micron also recently executed cash tender offers to buy back $5.4 billion in senior notes, further optimizing its financial structure.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/ZlLMmPIFKA4_jc1ikCFT6X70ZfG33q6yHfbkwwZStys/resize:fit:480:320:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2026/01/31113158/pexels-sejio402-6636463semiconductor.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.903368"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.840665"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.707527"
+                }
+            ],
+            "overall_sentiment_score": 0.459952,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.485552",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Plug Power (PLUG) Surges 25% After Earnings Beat — Can the Momentum Continue?",
+            "url": "https://blockonomi.com/plug-power-plug-surges-25-after-earnings-beat-can-the-momentum-continue/",
+            "time_published": "20260412T134030",
+            "authors": [
+                "Trader Edge"
+            ],
+            "summary": "Plug Power (PLUG) shares surged 25% year-to-date in 2026 after reporting better-than-expected quarterly results, including a narrower EPS loss and higher revenues than analyst forecasts. Despite the strong performance, Wall Street analysts maintain a \"Hold\" rating with a modest mean price target, reflecting skepticism about the long-term economic viability of hydrogen fuel cells. The company is exploring opportunities in the AI data center market, but challenges like high production costs and competition from alternative power sources persist.",
+            "banner_image": "https://blockonomi.com/wp-content/uploads/2026/04/plug-power-stock-1-1-1200x675-1-1.webp",
+            "source": "Blockonomi",
+            "category_within_source": "General",
+            "source_domain": "Blockonomi",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.912187"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.824968"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.716023"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.649297"
+                }
+            ],
+            "overall_sentiment_score": 0.142076,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PLUG",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.065425",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.573832",
+                    "ticker_sentiment_score": "0.279707",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.560252",
+                    "ticker_sentiment_score": "0.299754",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IVZ",
+                    "relevance_score": "0.611936",
+                    "ticker_sentiment_score": "0.107715",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Direxion Daily MU Bull 2X Shares declares quarterly distribution of $0.6767",
+            "url": "http://www.msn.com/en-us/money/topstocks/direxion-daily-mu-bull-2x-shares-declares-quarterly-distribution-of-06767/ar-AA1Zo78H?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1",
+            "time_published": "20260412T133917",
+            "authors": [],
+            "summary": "Direxion Daily MU Bull 2X Shares has announced a quarterly distribution of $0.6767 per share. This declaration provides investors with details on the upcoming payout.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.934034"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.707846"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.623208"
+                }
+            ],
+            "overall_sentiment_score": 0.169096,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MUU",
+                    "relevance_score": "0.307611",
+                    "ticker_sentiment_score": "0.035201",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.800687",
+                    "ticker_sentiment_score": "0.290325",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "KG&L Capital Reduces Micron Technology Stake",
+            "url": "https://nationaltoday.com/us/id/boise/news/2026/04/12/kg-l-capital-reduces-micron-technology-stake/",
+            "time_published": "20260412T130812",
+            "authors": [],
+            "summary": "KG&L Capital Management LLC decreased its stake in Micron Technology (NASDAQ:MU) by 19.6% in the fourth quarter of 2025, selling 1,341 shares and reducing its total holdings to 5,509 shares valued at approximately $1.57 million. This move by the hedge fund provides insight into market sentiment and potential shifts in the semiconductor industry, though it does not necessarily indicate broader trends for Micron's performance.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69db86cf4f46b.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.927159"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.832625"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.736142"
+                }
+            ],
+            "overall_sentiment_score": -0.191901,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.222414",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Astera Labs Stock 2026: Buy or Sell? AI Connectivity Leader Eyes 30-50% Gains Amid Explosive Demand",
+            "url": "https://www.ibtimes.com.au/astera-labs-stock-2026-buy-sell-ai-connectivity-leader-eyes-30-50-gains-amid-explosive-demand-1866238",
+            "time_published": "20260412T102552",
+            "authors": [
+                "Mike Clair or NULL"
+            ],
+            "summary": "Astera Labs (NASDAQ: ALAB) is positioned as a key beneficiary of surging AI infrastructure spending, with analysts projecting 30-50% upside for its stock in 2026. The company provides essential high-speed connectivity solutions for AI data centers and reported strong 2025 revenue growth and optimistic 2026 guidance. While the stock trades at high multiples and faces competition, the consensus among analysts is a \"buy\" given its crucial role in the expanding AI ecosystem, though investors should be mindful of potential volatility and execution risks.",
+            "banner_image": "https://d.ibtimes.com.au/en/full/1893589/astera-labs-stock-surges-10-ai-connectivity-demand-fuels.jpg?w=736&f=318b49e1aa5f085b242dafaf716e31d0",
+            "source": "International Business Times Australia",
+            "category_within_source": "General",
+            "source_domain": "International Business Times Australia",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.905627"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.844651"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.644620"
+                }
+            ],
+            "overall_sentiment_score": 0.358072,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ALAB",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.643358",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.620741",
+                    "ticker_sentiment_score": "0.226079",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.616721",
+                    "ticker_sentiment_score": "0.221752",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Western Digital Corporation $WDC Shares Purchased by Ritholtz Wealth Management",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-western-digital-corporation-wdc-shares-purchased-by-ritholtz-wealth-management-2026-04-12/",
+            "time_published": "20260412T100946",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Ritholtz Wealth Management significantly increased its holdings in Western Digital Corporation (NASDAQ:WDC) by 369.1% in Q4, now owning over 29,916 shares valued at approximately $5.15 million. While institutional ownership is high, company insiders have reduced their stakes. The company recently exceeded earnings expectations and received several bullish analyst price targets, yet concerns about its valuation after a significant price surge could lead to increased volatility.",
+            "banner_image": "https://www.marketbeat.com/logos/western-digital-corporation-logo-1200x675.png?v=20251215150912",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.933225"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.824283"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.723565"
+                }
+            ],
+            "overall_sentiment_score": 0.09904,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WDCVV",
+                    "relevance_score": "0.301293",
+                    "ticker_sentiment_score": "0.018528",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.074574",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "STX",
+                    "relevance_score": "0.646205",
+                    "ticker_sentiment_score": "0.115383",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.565679",
+                    "ticker_sentiment_score": "0.204049",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Micron Technology, Inc. Trade Ideas — TURQUOISE:MUN",
+            "url": "https://www.tradingview.com/symbols/TURQUOISE-MUN/ideas//page-4/",
+            "time_published": "20260412T100804",
+            "authors": [
+                "roberto600",
+                "TradingShot",
+                "Azeeez",
+                "SwingTraderPhil",
+                "DEXWireNews",
+                "redwingcoach",
+                "Swing_Trader_Saan",
+                "SteadyGainsCA",
+                "AlexeyWolf",
+                "TradeThePool",
+                "themoneyman80",
+                "quantsignals",
+                "IMRAN_96",
+                "The-Thief",
+                "SRNceo",
+                "SomeOne-LikeYou",
+                "MoxGo_Analytics"
+            ],
+            "summary": "This article compiles various trade ideas and analyses for Micron Technology (MU) from multiple contributors on TradingView. The perspectives range from immediate short-term bullish and bearish calls based on technical indicators and market events like earnings, to longer-term strategic analyses. Several analysts highlight Micron's pivot towards AI-centric memory (HBM) and enterprise solutions, leveraging the CHIPS Act and benefiting from Federal Reserve rate cuts, though some warn of potential overbought conditions and a significant long-term sell-off.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/micron-technology--big.svg",
+            "source": "TradingView — Track All Markets",
+            "category_within_source": "General",
+            "source_domain": "TradingView — Track All Markets",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.939917"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.824187"
+                }
+            ],
+            "overall_sentiment_score": 0.105308,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.094680",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.762439",
+                    "ticker_sentiment_score": "-0.316485",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.710662",
+                    "ticker_sentiment_score": "0.310740",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.632556",
+                    "ticker_sentiment_score": "0.306791",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.522908",
+                    "ticker_sentiment_score": "0.139002",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Global X DAX Germany ETF: Bewertung am Limit",
+            "url": "https://www.boerse-global.de/global-x-dax-germany-etf-bewertung-am-limit/776974",
+            "time_published": "20260412T070951",
+            "authors": [
+                "Felix Baarz"
+            ],
+            "summary": "The Global X DAX Germany ETF faces challenges due to a high valuation (P/E ratio of 21), geopolitical risks like potential US tariffs, and weak economic growth forecasts for 2026 (0.6-1.0% GDP growth). Despite these fundamental concerns, the ETF is technically oversold with an RSI of 21.3 and offers cost efficiency with a total expense ratio of 0.20%. Investors are advised to consider the current analysis dated April 12th for guidance on buying or selling.",
+            "banner_image": "https://www-boerse-global-de.b-cdn.net/wp-content/uploads/ai-imgs/US37954Y4917-2026-04-12-09-01-11.png",
+            "source": "Börse Global",
+            "category_within_source": "General",
+            "source_domain": "Börse Global",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.916870"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.843018"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.736978"
+                }
+            ],
+            "overall_sentiment_score": 0.175201,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DAX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.237402",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.622115",
+                    "ticker_sentiment_score": "0.505553",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.628632",
+                    "ticker_sentiment_score": "0.117647",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Micron Technology, Inc. Trade Ideas — BSESOF:MTE",
+            "url": "https://www.tradingview.com/symbols/BSESOF-MTE/ideas/page-2/",
+            "time_published": "20260412T063809",
+            "authors": [],
+            "summary": "This article compiles various trade ideas and analyses for Micron Technology (MTE / NASDAQ:MU), highlighting both bullish and bearish perspectives. Analysts discuss Micron's strong performance, driven by AI demand and HBM capacity being sold out through 2026, alongside technical evaluations pointing to potential consolidation, breakouts, or corrections. The contributions include fundamental analysis, technical charting, options strategies, and risk management considerations from multiple trading experts.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/micron-technology--big.svg",
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.836959"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.842728"
+                }
+            ],
+            "overall_sentiment_score": 0.297863,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.985604",
+                    "ticker_sentiment_score": "0.312408",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SMCI",
+                    "relevance_score": "0.579000",
+                    "ticker_sentiment_score": "0.285496",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.607403",
+                    "ticker_sentiment_score": "0.301883",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.624814",
+                    "ticker_sentiment_score": "0.321928",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.646015",
+                    "ticker_sentiment_score": "0.295401",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Cadence (CDNS), Nvidia (NVDA) Expand Agentic AI Collaboration",
+            "url": "https://www.insidermonkey.com/blog/cadence-cdns-nvidia-nvda-expand-agentic-ai-collaboration-1736294/",
+            "time_published": "20260411T174213",
+            "authors": [
+                "Maham Fatima"
+            ],
+            "summary": "Cadence Design Systems Inc. announced an expanded collaboration with Nvidia to launch a portfolio of agentic AI and physical AI-accelerated solutions. These new tools are designed to automate complex workflows and optimize for Nvidia Grace CPUs and Blackwell GPUs, offering significantly increased throughput and lower power consumption. Industry leaders like Honda and Micron are already utilizing these solutions to overcome design limitations and enhance efficiency in silicon and system development.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/-XKbjTG7pzw68NFnHoWc9h49yPNXfnWB4l6te-obw9E/resize:fit:480:319:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2017/01/17055741/40274083_m.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.924211"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.811454"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.634190"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.604465"
+                }
+            ],
+            "overall_sentiment_score": 0.303769,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CDNS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.429522",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.838454",
+                    "ticker_sentiment_score": "0.320601",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.626320",
+                    "ticker_sentiment_score": "0.219726",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Micron Technology, Inc. Trade Ideas — BSESOF:MTE",
+            "url": "https://www.tradingview.com/symbols/BSESOF-MTE/ideas/page-13/",
+            "time_published": "20260411T160803",
+            "authors": [
+                "themoneyman80",
+                "elka_graph",
+                "Nathan_The_Finance_Hydra",
+                "mike_volk",
+                "Mike_Trading_",
+                "paper_Trader1775",
+                "ArturoL",
+                "PaperBozz",
+                "trader06510",
+                "Esmail_from_Kuwait",
+                "BullishCanadianInvestor",
+                "KhanhC.Hoang",
+                "Equity_Research_Analyst-02",
+                "iBonZe0",
+                "Yusuke_Trading",
+                "AdvancedPlays"
+            ],
+            "summary": "This article compiles various trade ideas and technical analyses for Micron Technology (NASDAQ: MU, BSESOF: MTE) from multiple traders. Many analysts identify potential bullish reversal patterns such as double bottoms and hammer patterns, often citing upcoming earnings reports or key support levels as catalysts. Conversely, some maintain a bearish outlook, pointing to a death cross, trend breakdowns, or head and shoulders patterns, while others advise caution due to volatility or suggest waiting for confirmed breakouts.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.920161"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.837400"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.744666"
+                }
+            ],
+            "overall_sentiment_score": 0.098252,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.974104",
+                    "ticker_sentiment_score": "0.208232",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.601434",
+                    "ticker_sentiment_score": "0.129276",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.640185",
+                    "ticker_sentiment_score": "0.130788",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.622957",
+                    "ticker_sentiment_score": "-0.112559",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.626764",
+                    "ticker_sentiment_score": "0.124510",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Micron Technology Inc (NASDAQ:MU) Exemplifies High-Growth Stock Criteria from \"The Little Book That Makes You Rich\"",
+            "url": "https://www.chartmill.com/news/MU/Chartmill-45242-Micron-Technology-Inc-NASDAQMU-Exemplifies-High-Growth-Stock-Criteria-from-The-Little-Book-That-Makes-You-Rich",
+            "time_published": "20260411T091112",
+            "authors": [
+                "Mill Chart"
+            ],
+            "summary": "Micron Technology Inc (NASDAQ:MU) aligns with the high-growth stock criteria outlined in Louis Navellier's \"The Little Book That Makes You Rich,\" demonstrating strong earnings momentum, rapid sales growth, increasing profitability, and a sound financial condition. The company has shown significant positive earnings revisions and surprises, outstanding sales and EPS increases, widening operating margins, and robust free cash flow growth. With a high return on equity and a favorable fundamental report, Micron is presented as a compelling example for growth-oriented investors, especially given its role in areas like AI and data centers.",
+            "banner_image": "https://www.chartmill.com/images/uploads/thumbnail_article_navellier_3be8c6e05a.webp",
+            "source": "ChartMill",
+            "category_within_source": "General",
+            "source_domain": "ChartMill",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.918027"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.817083"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.726128"
+                }
+            ],
+            "overall_sentiment_score": 0.837554,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.831292",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Bartlett & CO. Wealth Management LLC Lowers Holdings in ASML Holding N.V. $ASML",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-bartlett-co-wealth-management-llc-lowers-holdings-in-asml-holding-nv-asml-2026-04-11/",
+            "time_published": "20260411T074008",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Bartlett & CO. Wealth Management LLC reduced its stake in ASML Holding N.V. by 3.6% in the fourth quarter, selling 2,276 shares and retaining 61,568 shares valued at approximately $65.87 million. ASML recently increased its quarterly dividend to $3.1771 per share, with an annualized yield of around 0.9%. The stock maintains a \"Moderate Buy\" rating from analysts with an average target price of $1,482.50.",
+            "banner_image": "https://www.marketbeat.com/logos/asml-holding-nv-logo-1200x675.png?v=20191022182407",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.931010"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.848813"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.728510"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.626358"
+                }
+            ],
+            "overall_sentiment_score": 0.336368,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ASML",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.284942",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "0.625289",
+                    "ticker_sentiment_score": "0.300553",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "0.604940",
+                    "ticker_sentiment_score": "0.334342",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "KLAC",
+                    "relevance_score": "0.642547",
+                    "ticker_sentiment_score": "0.316039",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.596034",
+                    "ticker_sentiment_score": "0.332210",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "ALOT|AstroNova Inc|Price:11.570|Chg%:-0.01",
+            "url": "https://www.tradingkey.com/markets/stocks/nasdaq-alot",
+            "time_published": "20260411T061044",
+            "authors": [],
+            "summary": "AstroNova Inc. (ALOT) stock is currently trading at $11.570, down 0.09% as of April 10th. The company's fundamentals are considered healthy with high growth potential, and its valuation is fairly valued within the Computers, Phones & Household Electronics industry. Despite a turn to loss in its latest annual performance and recent institutional selling, the stock has performed strongly over the past month and is suitable for range-bound swing trading according to TradingKey's analysis.",
+            "banner_image": null,
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.844628"
+                }
+            ],
+            "overall_sentiment_score": 0.159027,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ALOT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.131673",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.612784",
+                    "ticker_sentiment_score": "0.188673",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.600376",
+                    "ticker_sentiment_score": "0.160723",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Does Micron Technology Stock Have More Upside?",
+            "url": "https://www.trefis.com/stock/mu/articles2/596417/does-micron-technology-stock-have-more-upside-3/2026-04-11",
+            "time_published": "20260411T060815",
+            "authors": [
+                "Trefis Team"
+            ],
+            "summary": "Micron Technology (MU) stock is positioned for significant upside due to the strong demand for High-Bandwidth Memory (HBM) driven by AI infrastructure. The company is experiencing unprecedented pricing power, leading to expanding margins and sold-out HBM chips for 2026. While some bears predict a supply glut in 2027, the current fundamentals suggest continued strong performance and profitability for Micron.",
+            "banner_image": "https://cdn.trefis.com/env/prd/logos/MU.png",
+            "source": "Trefis",
+            "category_within_source": "General",
+            "source_domain": "Trefis",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.934935"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.832341"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.723965"
+                }
+            ],
+            "overall_sentiment_score": 0.048515,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.312070",
+                    "ticker_sentiment_score": "0.049621",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Micron Technology, Inc. (MU) shares fall as massive expenditure plans overshadow solid AI-driven earnings",
+            "url": "https://www.msn.com/en-us/money/other/micron-technology-inc-mu-shares-fall-as-massive-expenditure-plans-overshadow-solid-ai-driven-earnings/ar-AA1ZPWgn?ocid=BingNewsVerp&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1",
+            "time_published": "20260411T053810",
+            "authors": [],
+            "summary": "This article analyzes why Micron Technology (MU) shares fell despite strong, AI-driven earnings. The decline is attributed to the company's substantial capital expenditure plans, which include a $125 billion investment over 20 years to build a memory chip factory in New York. While these investments indicate future growth potential in the AI sector, they also raise concerns about short-term profitability and dilution, leading to a negative market reaction.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.901107"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.805733"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.709498"
+                }
+            ],
+            "overall_sentiment_score": -0.216584,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.229686",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Seagate and Sandisk Stocks Popped on Ceasefire News. Should You Buy the Memory Stocks Now?",
+            "url": "https://www.barchart.com/story/news/1248306/seagate-and-sandisk-stocks-popped-on-ceasefire-news-should-you-buy-the-memory-stocks-now",
+            "time_published": "20260410T200905",
+            "authors": [
+                "Subhasree Kar"
+            ],
+            "summary": "Memory and storage stocks, including Seagate Technology (STX) and SanDisk Corporation (SNDK), rallied after a two-week ceasefire between the U.S. and Iran was announced, easing geopolitical concerns and restoring investor confidence in the semiconductor market. The article analyzes whether these stocks are currently good buys given their strong performance, driven by AI-led demand, and positive analyst outlooks, despite high valuations for Seagate and significant gains for SanDisk. Both companies reported robust Q2 fiscal 2026 results and provided strong guidance, suggesting continued growth in the AI-driven storage and memory sector.",
+            "banner_image": "https://media.barchart.com/contributors-admin/common-images/images/Stocks%2C%20Markets%2C%20%26%20Global%20Economy/Buy%2C%20Sell/Buy%20Sell%20cards%20by%20Kelly%20Sikkema%20via%20Unsplash.jpg",
+            "source": "Barchart.com",
+            "category_within_source": "General",
+            "source_domain": "Barchart.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.934075"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.920462"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.639916"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.921250"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.724968"
+                }
+            ],
+            "overall_sentiment_score": 0.301068,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNDKV",
+                    "relevance_score": "0.302848",
+                    "ticker_sentiment_score": "0.019339",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "STX",
+                    "relevance_score": "0.995686",
+                    "ticker_sentiment_score": "0.713043",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "0.627980",
+                    "ticker_sentiment_score": "0.111465",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.563717",
+                    "ticker_sentiment_score": "0.326219",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Fabrinet Stock (FN) Moved Up by 8.99% on Apr 10: A Full Analysis",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261771968-market-movers-fn-20260410",
+            "time_published": "20260410T194007",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Fabrinet (FN) stock surged by 8.99% on April 10, 2026, driven by strong Q2 2026 results that surpassed estimates, significant revenue growth, and an optimistic outlook supported by new ventures like the Amazon Web Services deal in high-performance computing. Analysts maintain a positive \"Buy\" consensus rating for the company. Despite some technical indicators suggesting potential caution, the overall sentiment remains positive due to strategic positioning and capacity expansion plans.",
+            "banner_image": "https://resource.tradingkey.com/ai/wkrepot/c530a723-6d12-4e32-bf96-562ff5e97526_1775848507.png",
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.920965"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.831808"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.648868"
+                }
+            ],
+            "overall_sentiment_score": 0.342627,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FN",
+                    "relevance_score": "0.955674",
+                    "ticker_sentiment_score": "0.744183",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.637466",
+                    "ticker_sentiment_score": "0.337450",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.556638",
+                    "ticker_sentiment_score": "-0.123587",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.552505",
+                    "ticker_sentiment_score": "0.324377",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "MU (NASDAQ: MU) affiliate notifies sale of 24,000 performance shares",
+            "url": "https://www.stocktitan.net/sec-filings/MU/144-micron-technology-inc-sec-filing-c796115a3b46.html",
+            "time_published": "20260410T193805",
+            "authors": [],
+            "summary": "An affiliate of Micron Technology Inc. (MU) has filed a Form 144 to notify the proposed sale of 24,000 performance shares. The filing also reports a prior sale of 25,000 shares by Sumit Sadana on February 2, 2026, which generated proceeds of $10,747,250.00. The performance shares are dated October 13, 2024, and the securities are to be sold on NASDAQ.",
+            "banner_image": "https://static.stocktitan.net/company-logo/mu.png?v=cc8f60cf2f",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.938820"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.734717"
+                }
+            ],
+            "overall_sentiment_score": 0.040064,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.027588",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "SanDisk Stock Is Exploding Higher—Is SNDK a Buy Before April 30 Earnings?",
+            "url": "https://www.barchart.com/story/news/1244208/sandisk-stock-is-exploding-higheris-sndk-a-buy-before-april-30-earnings",
+            "time_published": "20260410T153916",
+            "authors": [
+                "Amit Singh"
+            ],
+            "summary": "SanDisk stock (SNDK) has seen significant gains, rising 259% year-to-date and over 629% in the past six months, driven by strong demand for NAND flash memory in AI-focused data centers and favorable supply dynamics improving pricing power. The company is poised for robust third-quarter fiscal 2026 earnings on April 30, with anticipated revenue between $4.4 billion and $4.8 billion and adjusted EPS of $12 to $14, supported by higher pricing and expanding margins. Analysts maintain a \"Strong Buy\" rating, expecting substantial EPS growth in fiscal 2026 and 2027, making SNDK appear attractive from a valuation perspective.",
+            "banner_image": "https://media.barchart.com/contributors-admin/common-images/images/Stocks%2C%20Markets%2C%20%26%20Global%20Economy/Charts%2C%20tickers%2C%20traders/Bullish%20-%20green%20stock%20market%20chart%20with%20arrow%20up%20day%20trade%20by%20Quality%20Stock%20Arts%20via%20Shutterstock.jpg",
+            "source": "Barchart.com",
+            "category_within_source": "General",
+            "source_domain": "Barchart.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.915474"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.807585"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.709297"
+                }
+            ],
+            "overall_sentiment_score": 0.383417,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNDK",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.631547",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.611754",
+                    "ticker_sentiment_score": "0.206251",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.621167",
+                    "ticker_sentiment_score": "0.201236",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.626267",
+                    "ticker_sentiment_score": "0.442200",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Analog Devices Inc. stock (US0326541051): Is industrial and automotive strength enough to drive sustained U.S. investor gains?",
+            "url": "https://www.ad-hoc-news.de/boerse/ueberblick/analog-devices-inc-stock-us0326541051-is-industrial-and-automotive/69118990",
+            "time_published": "20260410T153658",
+            "authors": [
+                "Elena Vasquez"
+            ],
+            "summary": "Analog Devices Inc. specializes in analog, mixed-signal, and signal processing integrated circuits crucial for AI, EVs, and industrial automation. The company's focus on high-performance analog solutions supports U.S. manufacturing resurgence, particularly in the automotive and industrial sectors, making it a relevant investment given current economic policies and tech trends. Analysts view Analog Devices favorably due to its diversified markets, robust balance sheet, and leadership in areas like AI edge computing and electrification within the growing U.S. semiconductor industry.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405023_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.931099"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.818851"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.706471"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.715766"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.648400"
+                }
+            ],
+            "overall_sentiment_score": 0.319403,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ADI",
+                    "relevance_score": "0.959317",
+                    "ticker_sentiment_score": "0.479600",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TXN",
+                    "relevance_score": "0.648254",
+                    "ticker_sentiment_score": "0.268369",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "QCOM",
+                    "relevance_score": "0.598285",
+                    "ticker_sentiment_score": "0.246558",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.558773",
+                    "ticker_sentiment_score": "0.232694",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AMAT's DRAM Offerings Gain Traction: How Long Will it Sustain?",
+            "url": "https://www.tradingview.com/news/zacks:8c55c8c4f094b:0-amat-s-dram-offerings-gain-traction-how-long-will-it-sustain/",
+            "time_published": "20260410T143711",
+            "authors": [],
+            "summary": "Applied Materials (AMAT) is seeing significant growth in its DRAM business, contributing 34% to its Semiconductor Systems revenues, driven by AI and transitions to advanced nodes like 6F2. The company is collaborating with SK hynix and Micron Technology to advance next-generation memory solutions. While competitors like Lam Research and ASML Holding also show strength in the semiconductor sector, AMAT's broad range of wafer fabrication equipment positions it uniquely.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.948046"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.822958"
+                }
+            ],
+            "overall_sentiment_score": 0.362423,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.478838",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "0.840936",
+                    "ticker_sentiment_score": "0.283027",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.645025",
+                    "ticker_sentiment_score": "0.334906",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Advanced Micro Devices Inc Stock (AMD) Moved Up by 4.29% on Apr 10: Drivers Behind the Movement",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261771134-market-movers-amd-20260410",
+            "time_published": "20260410T141903",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Advanced Micro Devices Inc (AMD) saw its stock rise by 4.29% on April 10, driven by surging demand for AI and data center semiconductors, positive analyst sentiment, and strategic product developments. Industry forecasts predict significant growth in AI semiconductors, benefiting AMD's MI450 chip series and leadership in the UALink standard. The company's new Ryzen processors and a general market rally also contributed to the upward movement, despite some concerns about its premium valuation and competitive pressure.",
+            "banner_image": null,
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.920688"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.944361"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.749112"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.609716"
+                }
+            ],
+            "overall_sentiment_score": 0.190273,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.425882",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.731695",
+                    "ticker_sentiment_score": "0.332945",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.600423",
+                    "ticker_sentiment_score": "0.138720",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.620900",
+                    "ticker_sentiment_score": "-0.112161",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "UBS Says Memory Prices Could Still Gain 40%. Does That Make Western Digital Stock a Buy Here?",
+            "url": "https://www.barchart.com/story/news/1243039/ubs-says-memory-prices-could-still-gain-40-does-that-make-western-digital-stock-a-buy-here",
+            "time_published": "20260410T141450",
+            "authors": [
+                "Anushka Dutta"
+            ],
+            "summary": "UBS analysts predict substantial increases in memory prices, with DDR up 37% and NAND up 40%, driven by demand from AI infrastructure. Western Digital (WDC) stands to benefit significantly from this trend, given its focus on storage solutions for AI-driven workloads. Despite a high forward P/E ratio, strong Q2 earnings and overwhelmingly positive analyst ratings suggest Western Digital could be a compelling investment.",
+            "banner_image": "https://media.barchart.com/contributors-admin/common-images/images/S%26P%20500%20Companies/Technology%20(names%20J%20-%20Z)/Western%20Digital%20Corp_%20logo%20on%20sign-by%20360b%20via%20Shutterstock.jpg",
+            "source": "Barchart.com",
+            "category_within_source": "General",
+            "source_domain": "Barchart.com",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.926438"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.826899"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.726242"
+                }
+            ],
+            "overall_sentiment_score": 0.397371,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.511865",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.607556",
+                    "ticker_sentiment_score": "0.293619",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "MKS Instruments stock reaches all-time high at 270.24 USD By Investing.com",
+            "url": "https://au.investing.com/news/company-news/mks-instruments-stock-reaches-alltime-high-at-27024-usd-93CH-4356747",
+            "time_published": "20260410T133932",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "MKS Instruments Inc. (NASDAQ: MKSI) stock has hit an all-time high of $270.24, reflecting robust growth with a nearly 65% year-to-date return and a 118% six-month gain. Despite being identified as overvalued by InvestingPro analysis with a P/E ratio of 61, the company's strong Q4 earnings, positive revenue guidance, and maintained \"Overweight\" ratings from analysts like KeyBanc, Cantor Fitzgerald, and Needham, highlight continued investor confidence in its semiconductor industry role. The stock's performance indicates successful strategic navigation in a competitive market.",
+            "banner_image": "https://i-invdn-com.investing.com/news/LYNXNPEB660A4_L.jpg",
+            "source": "Investing.com Australia",
+            "category_within_source": "General",
+            "source_domain": "Investing.com Australia",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.946116"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.608015"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.810890"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.726858"
+                }
+            ],
+            "overall_sentiment_score": 0.352786,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MKSI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.541425",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.717718",
+                    "ticker_sentiment_score": "0.329919",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "QCOM",
+                    "relevance_score": "0.639250",
+                    "ticker_sentiment_score": "0.333879",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.613115",
+                    "ticker_sentiment_score": "0.324124",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "0.617093",
+                    "ticker_sentiment_score": "0.308659",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Element Solutions Inc stock hits all-time high at 37.75 USD",
+            "url": "https://www.investing.com/news/company-news/element-solutions-inc-stock-hits-alltime-high-at-3775-usd-93CH-4608055",
+            "time_published": "20260410T133929",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "Element Solutions Inc (ESI) stock has reached an all-time high of $37.75, reflecting strong investor confidence and a 105.37% increase over the past year. Despite an InvestingPro analysis suggesting the stock is overvalued, the company recently reported 13% organic growth, particularly in electronics and semiconductors, and issued an optimistic 2026 outlook. Analysts from Mizuho, BMO Capital, and KeyBanc have raised their price targets, indicating continued confidence in ESI's performance and growth trajectory.",
+            "banner_image": "https://i-invdn-com.investing.com/news/LYNXMPEB0E0CQ_L.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.932270"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.934539"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.620311"
+                }
+            ],
+            "overall_sentiment_score": 0.344289,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ESI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.504262",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.643495",
+                    "ticker_sentiment_score": "0.317418",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.618403",
+                    "ticker_sentiment_score": "0.328989",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.626473",
+                    "ticker_sentiment_score": "0.324341",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.605433",
+                    "ticker_sentiment_score": "0.320902",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Arm Holdings PLC Stock (ARM) Opened Up by 3.54% on Apr 10: A Full Analysis",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261770940-market-movers-arm-20260410",
+            "time_published": "20260410T133854",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Arm Holdings PLC (ARM) experienced a 3.54% increase in its share price due to advancements in AI and data center initiatives, including a strategic collaboration with SK Telecom and Rebellions to develop advanced AI inference infrastructure. The company's recent unveiling of its AGI CPU, designed for AI data centers, marks a significant shift from its traditional licensing model to proprietary silicon products. This positive movement was further strengthened by favorable analyst adjustments, though potential risks such as competition, high R&D costs, and ongoing litigation with Qualcomm remain.",
+            "banner_image": null,
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.943040"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.841618"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.632381"
+                }
+            ],
+            "overall_sentiment_score": 0.208532,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ARM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.459993",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.636896",
+                    "ticker_sentiment_score": "0.320399",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.622732",
+                    "ticker_sentiment_score": "0.253495",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "QCOM",
+                    "relevance_score": "0.748630",
+                    "ticker_sentiment_score": "-0.223259",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Analyst’s $1,250 Call Makes Sandisk the AI Boom’s Pure-Play NAND Winner",
+            "url": "https://247wallst.com/investing/2026/04/10/analysts-1250-call-makes-sandisk-the-ai-booms-pure-play-nand-winner/",
+            "time_published": "20260410T123916",
+            "authors": [
+                "Rich Duprey"
+            ],
+            "summary": "Bernstein and Cantor Fitzgerald analysts have significantly raised their price targets for Sandisk, citing stronger-than-expected NAND flash pricing driven by AI data center demand. Sandisk's pure-play focus on NAND storage gives it a strong edge over diversified competitors like Micron Technology, allowing it to leverage rising prices more directly. While memory cycles can be volatile, analysts believe Sandisk's current earnings momentum is robust, offering potential upside for investors.",
+            "banner_image": "https://247wallst.com/wp-content/uploads/2025/06/Quantum-Computing-Chip-scaled.jpg",
+            "source": "24/7 Wall St.",
+            "category_within_source": "General",
+            "source_domain": "24/7 Wall St.",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.908497"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.837577"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.806775"
+                }
+            ],
+            "overall_sentiment_score": 0.488525,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNDK",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.894850",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.848768",
+                    "ticker_sentiment_score": "0.262740",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.639708",
+                    "ticker_sentiment_score": "0.301945",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Wolfe Research raises Applied Materials stock price target on DRAM strength",
+            "url": "https://m.investing.com/news/analyst-ratings/wolfe-research-raises-applied-materials-stock-price-target-on-dram-strength-93CH-4607437?ampMode=1",
+            "time_published": "20260410T103702",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "Wolfe Research has increased its price target for Applied Materials (NASDAQ:AMAT) to $500 from $450, maintaining an Outperform rating, due to the company's strong position in the DRAM segment. Applied Materials anticipates DRAM to be its fastest-growing segment in 2026, with Wolfe Research projecting a 34% increase in DRAM revenue for 2027. Despite the positive outlook and recent announcements of new chipmaking systems and a dividend increase, InvestingPro analysis suggests the stock might be overvalued relative to its Fair Value.",
+            "banner_image": "https://i-invdn-com.investing.com/msite/img/install_apps/mobile-icon-banner.svg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.918135"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.827744"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.825489"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.614484"
+                }
+            ],
+            "overall_sentiment_score": 0.31531,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "0.983918",
+                    "ticker_sentiment_score": "0.468312",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "UPS",
+                    "relevance_score": "0.640420",
+                    "ticker_sentiment_score": "0.140246",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.625707",
+                    "ticker_sentiment_score": "0.263288",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.580003",
+                    "ticker_sentiment_score": "0.335943",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "0.596867",
+                    "ticker_sentiment_score": "0.340834",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AMAT's DRAM Offerings Gain Traction: How Long Will it Sustain?",
+            "url": "https://qz.com/amat-s-dram-offerings-gain-traction-how-long-will-it-sustain",
+            "time_published": "20260410T100704",
+            "authors": [],
+            "summary": "Applied Materials (AMAT) is experiencing significant growth in its DRAM business, driven by AI demand and strategic partnerships with companies like SK hynix and Micron Technology, focusing on advanced memory solutions. While its DRAM offerings, particularly 6F2 nodes and HBM, are gaining traction, competitors like Lam Research (LRCX) and ASML Holding (ASML) are also making strides in critical etch and EUV lithography technologies for DRAM. Despite strong stock performance and a Zacks Rank #2 (Buy), AMAT faces potential challenges from rising competition and recent downward revisions in fiscal 2026 and 2027 earnings estimates.",
+            "banner_image": null,
+            "source": "qz.com",
+            "category_within_source": "General",
+            "source_domain": "qz.com",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.902645"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.822514"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.723432"
+                }
+            ],
+            "overall_sentiment_score": 0.211542,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.425900",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.716795",
+                    "ticker_sentiment_score": "0.301005",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "0.718191",
+                    "ticker_sentiment_score": "0.149572",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.616355",
+                    "ticker_sentiment_score": "-0.137780",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Global semiconductor revenue set to hit 20-year high",
+            "url": "https://www.itpro.com/infrastructure/global-semiconductor-revenue-set-to-hit-20-year-high",
+            "time_published": "20260410T092155",
+            "authors": [
+                "Nicole Kobie"
+            ],
+            "summary": "Gartner forecasts that global semiconductor revenue will reach over $1.3 trillion this year, marking the highest growth in two decades. This surge is primarily driven by the increasing demand from AI applications and data centers. The report also highlights memory shortages and memflation as significant contributing factors, with prices for DRAM and NAND flash expected to continue climbing.",
+            "banner_image": "https://cdn.mos.cms.futurecdn.net/Bhkuofd9LWaGzyt5VwymKH.jpg",
+            "source": "IT Pro",
+            "category_within_source": "General",
+            "source_domain": "IT Pro",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.906861"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.832032"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.729038"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.633885"
+                }
+            ],
+            "overall_sentiment_score": 0.389719,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.343043",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "0.802123",
+                    "ticker_sentiment_score": "0.442713",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.728821",
+                    "ticker_sentiment_score": "0.428626",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.728226",
+                    "ticker_sentiment_score": "0.436158",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.702380",
+                    "ticker_sentiment_score": "0.426589",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Amkor Technology seeks LPG priority for semiconductor plant",
+            "url": "https://vir.com.vn/amkor-technology-seeks-lpg-priority-for-semiconductor-plant-150301.html",
+            "time_published": "20260410T044028",
+            "authors": [
+                "Nguyen Kim"
+            ],
+            "summary": "Amkor Technology Vietnam has requested that the northern province of Bac Ninh prioritize liquefied petroleum gas (LPG) for its semiconductor factory as a critical contingency fuel to prevent production shutdowns. The company also sought 3 percent capital investment support for semiconductors and assistance in talent training and retention. Bac Ninh authorities have committed to addressing these requests, either directly or by escalating them to the government.",
+            "banner_image": "https://vir.com.vn/stores/news_dataimages/2026/042026/09/17/in_article/amkor20260409171055.jpg?rt=20260409171236",
+            "source": "Vietnam Investment Review - VIR",
+            "category_within_source": "General",
+            "source_domain": "Vietnam Investment Review - VIR",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.949527"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.849186"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.625731"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.619441"
+                }
+            ],
+            "overall_sentiment_score": 0.398009,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMKR",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.896731",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "0.605938",
+                    "ticker_sentiment_score": "0.332182",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "ADI",
+                    "relevance_score": "0.569845",
+                    "ticker_sentiment_score": "0.290166",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.589913",
+                    "ticker_sentiment_score": "0.275292",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.578722",
+                    "ticker_sentiment_score": "0.256819",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Micron Rallies 123% in Six Months: Should You Still Buy the Stock?",
+            "url": "https://www.tradingview.com/news/zacks:a1378f93c094b:0-micron-rallies-123-in-six-months-should-you-still-buy-the-stock/",
+            "time_published": "20260410T023805",
+            "authors": [],
+            "summary": "Micron Technology Inc. has seen a significant 122.9% gain in the last six months, driven by strong demand for its memory chips in the AI sector, outperforming major competitors. The company is strategically positioned within transformative tech trends like AI and high-performance computing, diversifying its revenue streams. Despite this robust rally, the stock is considered reasonably priced with a low forward P/E multiple compared to the sector and competitors, suggesting it remains an attractive investment.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.932783"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.817706"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.707217"
+                }
+            ],
+            "overall_sentiment_score": 0.286663,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.497600",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.722868",
+                    "ticker_sentiment_score": "0.230435",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TXN",
+                    "relevance_score": "0.603580",
+                    "ticker_sentiment_score": "0.166735",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.644960",
+                    "ticker_sentiment_score": "0.309681",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Applied Materials Inc Stock (AMAT) Closed Up by 3.07% on Apr 9: A Full Analysis",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261767851-market-movers-amat-20260409",
+            "time_published": "20260409T201703",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Applied Materials Inc. (AMAT) stock closed up by 3.07% on April 9, driven by a raised price target from Susquehanna to $500, new advanced chipmaking system announcements, and strong financial performance. The company anticipates over 20% growth in its semiconductor equipment business for calendar year 2026, benefiting from rising AI investments and memory demand. Despite a positive outlook, InvestingPro analysis suggests the stock might be overvalued, and the company faces risks from U.S. export restrictions and geopolitical tensions.",
+            "banner_image": null,
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.947871"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.841946"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.716939"
+                }
+            ],
+            "overall_sentiment_score": 0.406438,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.638220",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.717033",
+                    "ticker_sentiment_score": "0.316153",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.643760",
+                    "ticker_sentiment_score": "0.304694",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.596685",
+                    "ticker_sentiment_score": "0.435962",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Spectrum Brands stock hits 52-week high at 80.42 USD",
+            "url": "https://www.investing.com/news/company-news/spectrum-brands-stock-hits-52week-high-at-8042-usd-93CH-4606476",
+            "time_published": "20260409T201058",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "Spectrum Brands Holdings Inc. (SPB) has reached a 52-week high of $80.42, marking a 55% return over the past six months and a 31% increase over the last year. Despite this surge, InvestingPro analysis suggests the stock remains undervalued. The company also reported strong Q1 fiscal 2026 results, surpassing analyst expectations with EPS of $1.40 and revenue of $677 million, leading to raised price targets from Canaccord Genuity and Oppenheimer.",
+            "banner_image": "https://i-invdn-com.investing.com/news/LYNXNPEC0D0AP_L.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928628"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.843962"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.647496"
+                }
+            ],
+            "overall_sentiment_score": 0.352786,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SPB",
+                    "relevance_score": "0.986642",
+                    "ticker_sentiment_score": "0.787089",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "STZ",
+                    "relevance_score": "0.623822",
+                    "ticker_sentiment_score": "0.284006",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.575014",
+                    "ticker_sentiment_score": "0.232458",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CARR",
+                    "relevance_score": "0.558300",
+                    "ticker_sentiment_score": "0.235021",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "0.571504",
+                    "ticker_sentiment_score": "0.248009",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "KLA Corp Stock (KLAC) Moved Up by 3.62% on Apr 9: Key Drivers Unveiled",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261767600-market-movers-klac-20260409",
+            "time_published": "20260409T181955",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "KLA Corp (KLAC) stock rose by 3.62% today, driven by strong growth in the semiconductor equipment market, strategic company actions such as a $7 billion share repurchase and a 21% dividend increase, and positive analyst sentiment. The company's optimistic outlook for 2026 and 2030, along with its dominant market share in process control, further contributed to investor confidence despite some valuation concerns. Technical indicators show a buy signal with a MACD of 13.05, while its P/E ratio of 44.35 suggests potential overvaluation.",
+            "banner_image": "https://resource.tradingkey.com/ai/wkrepot/e692d30c-a2cc-4a89-8df9-4322e6a2ea5e_1775758507.png",
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.922315"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.930176"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.838863"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.644687"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.609101"
+                }
+            ],
+            "overall_sentiment_score": 0.416827,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "KLAC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.603738",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.644815",
+                    "ticker_sentiment_score": "0.338548",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.608349",
+                    "ticker_sentiment_score": "0.338707",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.621304",
+                    "ticker_sentiment_score": "0.437382",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AXT Stock Surges 12.4% - Should Investors Buy?",
+            "url": "https://nationaltoday.com/us/ca/fremont/news/2026/04/09/axt-stock-surges-12-4-should-investors-buy/",
+            "time_published": "20260409T181009",
+            "authors": [],
+            "summary": "Shares of semiconductor materials supplier AXT Inc. (NASDAQ: AXTI) surged 12.4% on Thursday, closing at $59.79. This increase reflects growing investor interest in the semiconductor materials sector, driven by demand for advanced electronic devices. Analysts have offered mixed ratings, with price targets ranging from $20 to $28, indicating cautious optimism regarding the stock's future performance.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69d7def8a3c2f.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.921359"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.809723"
+                }
+            ],
+            "overall_sentiment_score": 0.275718,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AXTI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.489557",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "0.659703",
+                    "ticker_sentiment_score": "0.254541",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.596858",
+                    "ticker_sentiment_score": "0.137692",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Texas Instruments Inc Stock (TXN) Moved Up by 3.07% on Apr 9: What Signal Does It Send?",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261767171-market-movers-txn-20260409",
+            "time_published": "20260409T162034",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Texas Instruments (TXN) stock rose 3.07% on April 9th, driven by Stifel's upgrade to \"Buy\" and a raised price target due to the company's strong position in the analog semiconductor cycle. The upgrade highlights Texas Instruments' potential to gain market share, supported by strategic acquisitions, growth in AI data centers, and internal 300mm wafer manufacturing. The positive outlook is further bolstered by optimistic industry forecasts for semiconductor revenue growth, especially in AI processing and data center networking, and increased institutional investment.",
+            "banner_image": "https://resource.tradingkey.com/uploads/20251024/68658377675a42e2bbed98144a729ddatradingkeylogo-ed79a44cf96240a287ca1bb541f06bff.png",
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.836982"
+                }
+            ],
+            "overall_sentiment_score": 0.344882,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TXN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.464944",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.620228",
+                    "ticker_sentiment_score": "0.279900",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.606596",
+                    "ticker_sentiment_score": "0.278969",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.636270",
+                    "ticker_sentiment_score": "0.342502",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "S&P Global Inc Stock (SPGI) Moved Down by 3.56% on Apr 9: Facts Behind the Movement",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261767168-market-movers-spgi-20260409",
+            "time_published": "20260409T160829",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "S&P Global Inc (SPGI) stock declined by 3.56% on April 9th, primarily due to the company's lowered adjusted EPS guidance for 2026 falling below analyst expectations, and a slight miss on Q4 earnings per share. This led analysts to reduce price targets, with additional pressures from uncertainty surrounding the Mobility division spin-off, broader market \"risk-off\" sentiment, and concerns about AI disruption in the information services sector. Technical and fundamental analyses are presented, alongside company-specific risks such as potential impacts of AI on subscription models and issues with sovereign risk reports.",
+            "banner_image": null,
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.912474"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.815603"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.734810"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.619084"
+                }
+            ],
+            "overall_sentiment_score": 0.148002,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SPGI",
+                    "relevance_score": "0.968684",
+                    "ticker_sentiment_score": "-0.431983",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "PYPL",
+                    "relevance_score": "0.557905",
+                    "ticker_sentiment_score": "-0.210235",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.573598",
+                    "ticker_sentiment_score": "0.448835",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.578876",
+                    "ticker_sentiment_score": "0.448264",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.553153",
+                    "ticker_sentiment_score": "0.438403",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Corning Inc Stock (GLW) Moved Up by 3.87% on Apr 9: Drivers Behind the Movement",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261766698-market-movers-glw-20260409",
+            "time_published": "20260409T143736",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Corning Inc. (GLW) stock rose by 3.87% on April 9th, primarily driven by its strong position in the AI infrastructure market. The company secured a significant $6 billion agreement with Meta Platforms for optical cable solutions for AI data centers and is innovating with new AI-focused optical technologies. This positive movement is further supported by strong financial results, an optimistic outlook, and positive analyst sentiment from multiple research firms.",
+            "banner_image": null,
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.921037"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.814685"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.849244"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.634397"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.628321"
+                }
+            ],
+            "overall_sentiment_score": 0.227173,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GLW",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.504598",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.851059",
+                    "ticker_sentiment_score": "0.309804",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.637190",
+                    "ticker_sentiment_score": "0.234290",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.562646",
+                    "ticker_sentiment_score": "-0.219321",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.540666",
+                    "ticker_sentiment_score": "0.251296",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Lam Research Corp Stock (LRCX) Moved Up by 3.33% on Apr 9: A Full Analysis",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261766701-market-movers-lrcx-20260409",
+            "time_published": "20260409T142003",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Lam Research Corp (LRCX) stock advanced by 3.33% on April 9th, driven by strong semiconductor sector dynamics, favorable company results, and robust demand from AI applications. Despite a positive analyst outlook and multiple \"Buy\" ratings, the stock exhibited intraday volatility due to concerns regarding potential margin pressures, reliance on the Chinese market, and recent insider selling. Investors are keenly awaiting the upcoming fiscal third-quarter earnings report for further clarity on these factors.",
+            "banner_image": "https://resource.tradingkey.com/uploads/20251024/68658377675a42e2bbed98144a729ddatradingkeylogo-ed79a44cf96240a287ca1bb541f06bff.png",
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.931790"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.878061"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.832671"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.604784"
+                }
+            ],
+            "overall_sentiment_score": 0.380413,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.267435",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.621043",
+                    "ticker_sentiment_score": "0.526972",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.610899",
+                    "ticker_sentiment_score": "0.340058",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Coherent Has Surged 400% in a Year but Our $201.63 Target Says Sell Now",
+            "url": "https://247wallst.com/investing/2026/04/09/coherent-has-surged-400-in-a-year-but-our-201-63-target-says-sell-now/",
+            "time_published": "20260409T141452",
+            "authors": [
+                "Austin Smith"
+            ],
+            "summary": "Coherent Corp (NYSE: COHR) has seen its stock surge by over 400% in the past year, driven by strong fundamentals like accelerating AI datacenter optical interconnect demand and consecutive earnings beats. However, 24/7 Wall St.'s model sets a price target of $201.63, significantly below its current trading price of $253.22, leading to a \"SELL\" recommendation due to the substantial gap between trailing and forward P/E ratios and potential risks associated with high valuation and debt. Despite a strong bull case fueled by AI datacenter growth and analyst consensus, the model suggests a significant downside, prompting caution for investors.",
+            "banner_image": "https://247wallst.com/wp-content/uploads/2026/04/coherent-corp-cohr-stock-price-prediction-featured-1775572421593.webp",
+            "source": "24/7 Wall St.",
+            "category_within_source": "General",
+            "source_domain": "24/7 Wall St.",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.846527"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.948028"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.926320"
+                }
+            ],
+            "overall_sentiment_score": 0.054476,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IIVI",
+                    "relevance_score": "0.310989",
+                    "ticker_sentiment_score": "0.004165",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.568260",
+                    "ticker_sentiment_score": "0.148092",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Micron Rallies 123% in Six Months: Should You Still Buy the Stock?",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/MU/pressreleases/1222806/micron-rallies-123-in-six-months-should-you-still-buy-the-stock/",
+            "time_published": "20260409T140807",
+            "authors": [
+                "Zacks Investment Research"
+            ],
+            "summary": "Micron Technology (MU) has seen a staggering 123% increase in its stock price over the past six months, significantly outperforming its peers and the broader tech sector, primarily driven by strong demand for its memory chips in the AI sector. The company's strategic focus on AI, high-performance computing, and resilient verticals like automotive, along with its strong financial performance and relatively low valuation, make it a compelling investment despite its recent rally. Analysts anticipate continued revenue and EPS growth for Micron in fiscal years 2026 and 2027, further supporting its \"Strong Buy\" Zacks Rank.",
+            "banner_image": "https://barchart-news-media-prod.aws.barchart.com/SYNDSRC/6d038b00635080c27d2d253ec3cacee4/155179.jpg%3Fv%3D859001284",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.905398"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.846631"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.804552"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.602828"
+                }
+            ],
+            "overall_sentiment_score": 0.352162,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.493944",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.624066",
+                    "ticker_sentiment_score": "0.243472",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TXN",
+                    "relevance_score": "0.649475",
+                    "ticker_sentiment_score": "0.256505",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.609981",
+                    "ticker_sentiment_score": "0.431614",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Lyle Stein's Top Picks: Altagas, Micron & Sprott Physical Gold Trust",
+            "url": "https://www.bnnbloomberg.ca/video/shows/market-call/2026/04/09/lyle-steins-top-picks-altagas-micron-sprott-physical-gold-trust/",
+            "time_published": "20260409T140200",
+            "authors": [],
+            "summary": "Lyle Stein, president of Forvest Global Wealth Management, has shared his top stock picks, which include Altagas, Micron, and Sprott Physical Gold Trust. This article highlights Stein's selections, providing investors with insights into potential market opportunities based on his expertise. The content also features links to related videos on his market outlook and other experts' picks.",
+            "banner_image": "https://www.bnnbloomberg.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F04-09-2026%2Ft_f22988894524408b87e3d796df457add_name_LyleStein3.PNG?smart=true&auth=6919f9dc137a0acd3b670de92d0b26d658f90c67b2dad6f1198fa6313d818ab9&width=274",
+            "source": "BNN Bloomberg",
+            "category_within_source": "General",
+            "source_domain": "BNN Bloomberg",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.936225"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.619474"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.643206"
+                }
+            ],
+            "overall_sentiment_score": -0.096371,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PHYS",
+                    "relevance_score": "0.321644",
+                    "ticker_sentiment_score": "0.014346",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.827928",
+                    "ticker_sentiment_score": "-0.148110",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BKNG",
+                    "relevance_score": "0.668635",
+                    "ticker_sentiment_score": "-0.072635",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GEV",
+                    "relevance_score": "0.632697",
+                    "ticker_sentiment_score": "-0.104029",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "HEICO acquires 90% stake in Southwest Antennas",
+            "url": "https://www.investing.com/news/company-news/heico-acquires-90-stake-in-southwest-antennas-93CH-4605558",
+            "time_published": "20260409T131004",
+            "authors": [
+                "Investing.com",
+                "Company News"
+            ],
+            "summary": "HEICO Corporation announced the acquisition of a 90% stake in Southwest Antennas, a designer and manufacturer of rugged antennas for defense and law enforcement, for an undisclosed cash amount. The acquisition is expected to be accretive to HEICO's earnings within the next year. This move follows HEICO's recent acquisition of Sherwood Avionics and Accessories and reflects its ongoing strategic growth and strong financial performance.",
+            "banner_image": "https://i-invdn-com.investing.com/news/fa8a2f803ea2ddf92359d55091dcde0a_L.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.923944"
+                }
+            ],
+            "overall_sentiment_score": 0.029609,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HEI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.290656",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CARR",
+                    "relevance_score": "0.623785",
+                    "ticker_sentiment_score": "0.148889",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.635136",
+                    "ticker_sentiment_score": "-0.100886",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ADSK",
+                    "relevance_score": "0.609441",
+                    "ticker_sentiment_score": "-0.212915",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "STAAR Surgical soars after company reported preliminary sales that crushed expectations",
+            "url": "https://sherwood.news/markets/staar-surgical-soars-after-company-reported-preliminary-sales-that-crushed/",
+            "time_published": "20260409T101028",
+            "authors": [
+                "J. Edward Moreno"
+            ],
+            "summary": "STAAR Surgical saw its shares rise more than 20% in premarket trading after it announced preliminary Q1 sales figures that significantly surpassed Wall Street expectations. The company attributed this strong performance to booming sales in China and the Americas, with expected revenues exceeding $90 million compared to analyst estimates of $73 million. However, sales in the Middle East were negatively impacted by geopolitical and macroeconomic challenges.",
+            "banner_image": null,
+            "source": "Sherwood News",
+            "category_within_source": "General",
+            "source_domain": "Sherwood News",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.910571"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.840105"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.719197"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.601313"
+                }
+            ],
+            "overall_sentiment_score": 0.342777,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "STAA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.521134",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "0.613805",
+                    "ticker_sentiment_score": "0.308890",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.645965",
+                    "ticker_sentiment_score": "0.333637",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.708855",
+                    "ticker_sentiment_score": "0.333612",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.604529",
+                    "ticker_sentiment_score": "0.320792",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Semiconductor Packaging Market to Reach USD 144.18 Billion",
+            "url": "https://www.openpr.com/news/4461996/semiconductor-packaging-market-to-reach-usd-144-18-billion",
+            "time_published": "20260409T100921",
+            "authors": [],
+            "summary": "The global semiconductor packaging market is projected to grow from USD 76.86 billion in 2025 to USD 144.18 billion by 2033, exhibiting a CAGR of 7.6%. This growth is driven by increasing demand for advanced semiconductor devices, particularly for 5G, AI, and IoT technologies, and the adoption of advanced packaging solutions like SiP, flip-chip, and 3D packaging. Asia Pacific currently leads the market with a 74% share, propelled by its strong semiconductor assembly ecosystem.",
+            "banner_image": "https://cdn.open-pr.com/L/4/L409894030_g.jpg",
+            "source": "openPR.com",
+            "category_within_source": "General",
+            "source_domain": "openPR.com",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.823939"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.725735"
+                }
+            ],
+            "overall_sentiment_score": 0.281587,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ASX",
+                    "relevance_score": "0.306115",
+                    "ticker_sentiment_score": "0.019940",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "0.620453",
+                    "ticker_sentiment_score": "0.348502",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.645046",
+                    "ticker_sentiment_score": "0.322140",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.627409",
+                    "ticker_sentiment_score": "0.303881",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "QCOM",
+                    "relevance_score": "0.613446",
+                    "ticker_sentiment_score": "0.321134",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "The AI Storage Supercycle: A Deep-Dive Research Report on Western Digital (WDC)",
+            "url": "https://markets.financialcontent.com/stocks/article/finterra-2026-4-9-the-ai-storage-supercycle-a-deep-dive-research-report-on-western-digital-wdc",
+            "time_published": "20260409T095400",
+            "authors": [
+                "Finterra"
+            ],
+            "summary": "This report details Western Digital's transformation into a leader in mass-capacity storage, driven by the AI era's demand for data. Following its Flash business spin-off, the company focuses on high-margin enterprise solutions for hyperscalers, experiencing significant stock performance and financial growth. It highlights WDC's strategic leadership, product innovations like HAMR technology, and market dominance in a tight HDD triopoly, despite geopolitical and technological challenges.",
+            "banner_image": "https://news.finterra.ai/wp-content/uploads/2026/04/584eb06d-ac5e-487c-ba40-0bdd3b543e54-1024x683.png",
+            "source": "FinancialContent",
+            "category_within_source": "General",
+            "source_domain": "FinancialContent",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.916527"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.805450"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.742380"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.620503"
+                }
+            ],
+            "overall_sentiment_score": 0.357919,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WDCVV",
+                    "relevance_score": "0.343106",
+                    "ticker_sentiment_score": "0.007323",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.886519",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "STX",
+                    "relevance_score": "0.823349",
+                    "ticker_sentiment_score": "0.347740",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.568227",
+                    "ticker_sentiment_score": "0.117832",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "10 Best Performing Blue Chip Stocks to Buy",
+            "url": "https://www.insidermonkey.com/blog/10-best-performing-blue-chip-stocks-to-buy-1734347/2",
+            "time_published": "20260409T075300",
+            "authors": [
+                "Ali Ahmed"
+            ],
+            "summary": "This article from Insider Monkey highlights ATI Inc. (NYSE:ATI) as one of the best-performing blue chip stocks, based on its 6-month performance of 75.25%. Analysts from Wells Fargo and KeyBanc have initiated or assumed coverage with Overweight ratings, citing increasing market share, stronger pricing from long-term contracts, and a valuation discount compared to peers. ATI Inc. specializes in high-performance materials for aerospace, defense, and specialty energy sectors.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/dJ64TC0vqrZhHHIAxM_5uem9MHcSTCzFx16W84tYP34/resize:fill:480:270:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2015/07/JP-Morgan-Chase-JPM-Office.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.939519"
+                }
+            ],
+            "overall_sentiment_score": 0.221814,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ATI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.461661",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "GLW",
+                    "relevance_score": "0.626792",
+                    "ticker_sentiment_score": "0.126529",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.601075",
+                    "ticker_sentiment_score": "0.128725",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "0.588288",
+                    "ticker_sentiment_score": "0.131496",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Pearson Cancels 535,225 Shares in Ongoing £350 Million Buyback",
+            "url": "https://www.tipranks.com/news/company-announcements/pearson-cancels-535225-shares-in-ongoing-350-million-buyback",
+            "time_published": "20260409T064025",
+            "authors": [
+                "TipRanks UK Auto-Generated Newsdesk"
+            ],
+            "summary": "Pearson has repurchased and cancelled 535,225 ordinary shares at an average price of 1,021.80 pence per share as part of its £350 million share buyback program. This action, part of the second £175 million tranche, aims to reduce the share count, support earnings per share accretion, and bolster the company's valuation. An AI analyst from TipRanks, Spark, rates PSON as Neutral, citing steady fundamentals, but also noting low growth, rising leverage, and softer 2025 free cash flow, alongside technical headwinds.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2023/06/Communication-Services-1-750x406.jpg",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.937769"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.819550"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.717202"
+                }
+            ],
+            "overall_sentiment_score": 0.200302,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PSO",
+                    "relevance_score": "0.332075",
+                    "ticker_sentiment_score": "0.016657",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.553517",
+                    "ticker_sentiment_score": "0.320820",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.561235",
+                    "ticker_sentiment_score": "0.205438",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,2462 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Oil Surges 7% on Hormuz Blockade, U.S. Gulf Tanker Rush — 3 Stocks to Buy Now",
+            "url": "https://247wallst.com/investing/2026/04/12/oil-surges-7-on-hormuz-blockade-u-s-gulf-tanker-rush-3-stocks-to-buy-now/",
+            "time_published": "20260412T155928",
+            "authors": [
+                "Rich Duprey"
+            ],
+            "summary": "Oil prices jumped 7% due to a blockade of the Strait of Hormuz ordered by President Trump. This blockade, coupled with tankers rerouting to U.S. Gulf Coast ports for crude, has led to higher realized prices and increased export demand for American producers. ConocoPhillips, Chevron, and Exxon Mobil, with their significant domestic production and infrastructure ties to the Gulf, are highlighted as key beneficiaries and strong investment options.",
+            "banner_image": "https://247wallst.com/wp-content/uploads/2026/04/US-Navy.jpeg",
+            "source": "24/7 Wall St.",
+            "category_within_source": "General",
+            "source_domain": "24/7 Wall St.",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.900531"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.827049"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.745036"
+                }
+            ],
+            "overall_sentiment_score": 0.325531,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.424527",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.930137",
+                    "ticker_sentiment_score": "0.392167",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.882287",
+                    "ticker_sentiment_score": "0.417840",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.608864",
+                    "ticker_sentiment_score": "0.334611",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SMCI",
+                    "relevance_score": "0.566971",
+                    "ticker_sentiment_score": "0.085697",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Halliburton Company Trade Ideas — LSX:853986",
+            "url": "https://www.tradingview.com/symbols/LSX-853986/ideas/page-2/",
+            "time_published": "20260412T120745",
+            "authors": [
+                "TradeStation",
+                "UnknownUnicorn36087477",
+                "VGTrades",
+                "EuroMotif",
+                "joyny",
+                "SynergyTradingSetups",
+                "ArturoL",
+                "ricardobrpt",
+                "BahamasX",
+                "bigoyal",
+                "braheemali",
+                "RobinsOptions",
+                "orkhanrustamov",
+                "Peet_Serfontein",
+                "TheProfitAdvisors",
+                "1hour_trading",
+                "TopgOptions",
+                "shkspr",
+                "axlmayhem87",
+                "tbone1one1"
+            ],
+            "summary": "This article compiles various trading ideas for Halliburton Company (LSX:853986, NYSE:HAL), offering both bullish and bearish perspectives from multiple analysts and traders. The analysis includes technical indicators, fundamental comparisons, and price action observations to forecast potential future movements and suggest trading strategies such as long, short, or options plays. Common themes involve support and resistance levels, moving average analysis, and comparisons with the broader energy sector.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/halliburton--big.svg",
+            "source": "TradingView — Track All Markets",
+            "category_within_source": "General",
+            "source_domain": "TradingView — Track All Markets",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.902581"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.719080"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.626699"
+                }
+            ],
+            "overall_sentiment_score": 0.179256,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.012417",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.636235",
+                    "ticker_sentiment_score": "0.318257",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Can WD-40’s (WDFC) Sales Growth and Margin Gains Offset Pressure on Profits?",
+            "url": "https://simplywall.st/stocks/us/household/nasdaq-wdfc/wd-40/news/can-wd-40s-wdfc-sales-growth-and-margin-gains-offset-pressur",
+            "time_published": "20260412T104029",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "WD-40 Company increased sales to US$161.67 million in Q2 2026, up from US$146.10 million a year earlier, but net income and diluted EPS saw a decline. Despite this, management reaffirmed full-year 2026 guidance, citing strong maintenance product growth and expanded gross margins. The article discusses how these factors might influence WD-40's investment narrative, with the company forecasting US$630-US$655 million in net sales and US$5.75-US$6.15 diluted EPS for the year.",
+            "banner_image": "https://images.simplywall.st/company/afc80d18-5e19-44cb-9486-87c9d568c62b/chart/quote-price",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.914435"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.812951"
+                }
+            ],
+            "overall_sentiment_score": -0.051201,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WDFC",
+                    "relevance_score": "0.988957",
+                    "ticker_sentiment_score": "0.112242",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.647134",
+                    "ticker_sentiment_score": "-0.108820",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "COO",
+                    "relevance_score": "0.580854",
+                    "ticker_sentiment_score": "-0.106853",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Greenberg Financial Group Buys New Position in Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-greenberg-financial-group-buys-new-position-in-exxon-mobil-corporation-xom-2026-04-12/",
+            "time_published": "20260412T100842",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Greenberg Financial Group recently acquired a new position in Exxon Mobil Corporation, purchasing 11,822 shares worth approximately $1.423 million in the fourth quarter. While analysts generally have a \"Moderate Buy\" rating with an average price target of $159.20, company insiders have been net sellers, divesting 11,460 shares over the past 90 days. Other institutional investors have also adjusted their holdings, with the stock seeing 61.80% ownership by institutional investors and hedge funds.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.821336"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.920497"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.932415"
+                }
+            ],
+            "overall_sentiment_score": 0.070212,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.072718",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Monte Financial Group LLC Boosts Position in Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-monte-financial-group-llc-boosts-position-in-exxon-mobil-corporation-xom-2026-04-12/",
+            "time_published": "20260412T094250",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Monte Financial Group LLC significantly increased its stake in Exxon Mobil Corporation (XOM) by 175.4% in the fourth quarter, now holding 13,751 shares valued at $1.655 million. This coincides with several analysts raising their price targets for XOM, citing rising LNG demand as a key driver for future cash flows. Despite positive analyst sentiment and long-term free cash flow potential, near-term volatility is expected due to recent oil price declines following Iran ceasefire reports and an insider stock sale.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.921822"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.940837"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.808654"
+                }
+            ],
+            "overall_sentiment_score": 0.29228,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.253651",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Exxon Mobil Corporation $XOM Position Raised by Cliftonlarsonallen Wealth Advisors LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-exxon-mobil-corporation-xom-position-raised-by-cliftonlarsonallen-wealth-advisors-llc-2026-04-12/",
+            "time_published": "20260412T075144",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Cliftonlarsonallen Wealth Advisors LLC has increased its stake in Exxon Mobil Corporation by 39.5%, now holding 45,265 shares valued at approximately $5.45 million. This move comes amidst generally positive Wall Street sentiment, with several analysts raising price targets despite recent oil price volatility and a slight stock downgrade from Wolfe Research. Exxon Mobil's recent fundamentals show an EPS beat and a quarterly dividend of $1.03, resulting in a 2.7% yield.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.932932"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.848251"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.744029"
+                }
+            ],
+            "overall_sentiment_score": 0.261219,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.299809",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.621756",
+                    "ticker_sentiment_score": "0.316578",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "WFC",
+                    "relevance_score": "0.632618",
+                    "ticker_sentiment_score": "0.315852",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BK",
+                    "relevance_score": "0.592286",
+                    "ticker_sentiment_score": "0.238608",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.561889",
+                    "ticker_sentiment_score": "0.203983",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Inflation ETF Posts Gains as March CPI Jumps to 3.3%",
+            "url": "https://etfdb.com/news/2026/04/10/as-cpi-hits-3-3-inflation-etf-posts-gains/",
+            "time_published": "20260411T141022",
+            "authors": [
+                "DJ Shaw"
+            ],
+            "summary": "An inflation-focused ETF, the Fidelity Stocks for Inflation ETF (FCPI), has shown significant gains with a 26.63% one-year return as consumer inflation surged to 3.3% in March, the highest in nearly two years. This spike was primarily driven by a 21.2% monthly increase in gasoline prices, exacerbated by the Iran war. The fund's strategy targets companies with pricing power and exposure to inflation-sensitive sectors like energy and materials, attracting increased advisor interest in inflation protection.",
+            "banner_image": null,
+            "source": "ETF Database",
+            "category_within_source": "General",
+            "source_domain": "ETF Database",
+            "topics": [
+                {
+                    "topic": "economy_monetary",
+                    "relevance_score": "0.920609"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.833098"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.735681"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.637941"
+                }
+            ],
+            "overall_sentiment_score": 0.357316,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FCPI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.415475",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.718896",
+                    "ticker_sentiment_score": "0.332581",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.725443",
+                    "ticker_sentiment_score": "0.316458",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.717291",
+                    "ticker_sentiment_score": "0.334622",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.627242",
+                    "ticker_sentiment_score": "0.318346",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Analysts Are Bullish on These Energy Stocks: Valero Energy (VLO), Propetro Holding (PUMP)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/TRGP-N/pressreleases/1256873/analysts-are-bullish-on-these-energy-stocks-valero-energy-vlo-propetro-holding-pump/",
+            "time_published": "20260411T140833",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "J.P. Morgan analysts have issued bullish ratings for Valero Energy (VLO), Propetro Holding (PUMP), and Targa Resources (TRGP). Valero Energy received a Buy rating with a $285.00 price target, Propetro Holding a Buy rating with a $15.00 price target, and Targa Resources a Buy rating with a $286.00 price target. These recommendations indicate a positive outlook for these energy companies from the analysts.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.904564"
+                }
+            ],
+            "overall_sentiment_score": 0.096392,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VLO",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.456345",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TRGP",
+                    "relevance_score": "0.833898",
+                    "ticker_sentiment_score": "0.409983",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.636070",
+                    "ticker_sentiment_score": "-0.346717",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.626805",
+                    "ticker_sentiment_score": "-0.337840",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "ClearSign Technologies Corporation (NASDAQ:CLIR) Q4 2025 Earnings Call Transcript",
+            "url": "https://www.insidermonkey.com/blog/clearsign-technologies-corporation-nasdaqclir-q4-2025-earnings-call-transcript-1736112/",
+            "time_published": "20260411T120945",
+            "authors": [
+                "Insider Monkey Transcripts"
+            ],
+            "summary": "ClearSign Technologies (NASDAQ: CLIR) discussed its Q4 and full-year 2025 financial results, reporting record revenues driven primarily by a 26-process burner order for a Texas petrochemical plant. The company also highlighted significant progress on pre-existing large orders, an expanding pipeline for its low-emissions burner technology in refining, petrochemical, midstream, and flare markets, and its asset-light business model which supports a healthy profit margin. Management emphasized the strategic importance of current projects for demonstrating broader applicability and further market expansion, particularly with new burner configurations and upcoming demonstrations.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/1t3_Ittrz1AOXe-vLjHgE17wbl6sxzBSb7vm8Rx1l7o/resize:fit:480:269:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2023/12/01070701/CLIR-insidermonkey-1701432419335.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.935530"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.701567"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.732194"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.604567"
+                }
+            ],
+            "overall_sentiment_score": 0.369506,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CLIR",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.503964",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.639891",
+                    "ticker_sentiment_score": "0.236035",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Yousif Capital Management LLC Sells 32,226 Shares of Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-yousif-capital-management-llc-sells-32226-shares-of-exxon-mobil-corporation-xom-2026-04-11/",
+            "time_published": "20260411T113944",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Yousif Capital Management LLC reduced its stake in Exxon Mobil Corporation by 5.2% in the fourth quarter, selling 32,226 shares and now holding 590,805 shares valued at $77.08 million. Despite this trimming, analyst sentiment remains largely positive with a \"Moderate Buy\" consensus and several price target increases recently. Exxon Mobil also recently reported strong quarterly earnings, beating estimates, and maintains an attractive dividend yield.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.938977"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.818726"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.644253"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.922088"
+                }
+            ],
+            "overall_sentiment_score": 0.271473,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.262599",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "McElhenny Sheffield Capital Management LLC Trims Holdings in Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-mcelhenny-sheffield-capital-management-llc-trims-holdings-in-exxon-mobil-corporation-xom-2026-04-11/",
+            "time_published": "20260411T100838",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "McElhenny Sheffield Capital Management LLC significantly reduced its stake in Exxon Mobil Corporation (XOM) by 64.2% in the fourth quarter of 2025, selling over 15,000 shares but still maintaining Exxon Mobil as its 21st largest position. Exxon Mobil recently reported strong Q4 earnings, beating analyst estimates for EPS and revenue, and announced a quarterly dividend of $1.03 per share. Despite mixed market sentiment influenced by analyst upgrades, oil price fluctuations, and some insider selling, institutional investors largely remain active in the stock.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.938303"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.814716"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.738701"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.636052"
+                }
+            ],
+            "overall_sentiment_score": 0.035838,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.045145",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Naviter Wealth LLC Sells 6,890 Shares of Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-naviter-wealth-llc-sells-6890-shares-of-exxon-mobil-corporation-xom-2026-04-11/",
+            "time_published": "20260411T094054",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Naviter Wealth LLC reduced its stake in Exxon Mobil Corporation by 4.6%, selling 6,890 shares and now owning 142,098 shares valued at $17.1 million. Despite this, several institutional investors increased their holdings, and analysts have recently raised price targets, maintaining a \"Moderate Buy\" consensus rating for XOM. The article also notes Exxon Mobil's recent Q4 EPS beat, its quarterly dividend of $1.03, and that institutional investors own 61.80% of the company's stock.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.844899"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.937790"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.910651"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.731405"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.639161"
+                }
+            ],
+            "overall_sentiment_score": 0.110104,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.114782",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Prime Capital Investment Advisors LLC Reduces Stock Position in Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-prime-capital-investment-advisors-llc-reduces-stock-position-in-exxon-mobil-corporation-xom-2026-04-11/",
+            "time_published": "20260411T093836",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Prime Capital Investment Advisors LLC reduced its stake in Exxon Mobil Corporation by 3.0% in Q4 2025, selling 9,096 shares but still holding 295,703 shares valued at approximately $35.6 million. Despite this reduction and recent stock volatility linked to oil prices, analysts generally maintain a \"Moderate Buy\" rating for XOM with an average target price of $159.20. Exxon Mobil recently exceeded Q4 EPS estimates and offers a quarterly dividend, reinforcing its appeal as a defensive energy pick for income investors.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.947711"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.831152"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.916305"
+                }
+            ],
+            "overall_sentiment_score": -0.146294,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.102446",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Cane Capital Partners LLC Takes $5.51 Million Position in Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-cane-capital-partners-llc-takes-551-million-position-in-exxon-mobil-corporation-xom-2026-04-11/",
+            "time_published": "20260411T074658",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Cane Capital Partners LLC has acquired a new stake of 45,775 shares in Exxon Mobil Corporation, valued at approximately $5.51 million, making it their 12th largest holding. Despite a recent drop in oil prices due to Iran ceasefire reports, several analysts have raised their price targets for Exxon Mobil, citing rising LNG demand and strong underlying fundamentals, contributing to a \"Moderate Buy\" consensus rating from MarketBeat. The company recently announced a quarterly dividend of $1.03 per share, yielding 2.7%.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.946823"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.803960"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.700592"
+                }
+            ],
+            "overall_sentiment_score": -0.074633,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.052990",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BIP Wealth LLC Increases Position in Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-bip-wealth-llc-increases-position-in-exxon-mobil-corporation-xom-2026-04-11/",
+            "time_published": "20260411T070906",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "BIP Wealth LLC significantly increased its stake in Exxon Mobil ($XOM) by 78.8% in Q4, acquiring an additional 16,921 shares, bringing its total holdings to 38,384 shares valued at $4.62 million. This move is part of a broader trend of institutional investment, with hedge funds and other investors owning 61.80% of the stock. Exxon Mobil reported strong Q4 earnings, surpassing analyst estimates with an EPS of $1.71 and revenue of $80.04 billion, and recently paid a quarterly dividend of $1.03.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.925828"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.818904"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.715054"
+                }
+            ],
+            "overall_sentiment_score": 0.211136,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.200303",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Exxon Mobil Corp (WAR:EXXN) Stock Earnings Transcripts",
+            "url": "https://www.gurufocus.com/stock/WAR:EXXN/transcripts",
+            "time_published": "20260411T063857",
+            "authors": [],
+            "summary": "This article provides a comprehensive list of Exxon Mobil Corp (WAR:EXXN) earnings call transcripts, corporate plan updates, and conference participations ranging from 2018 to 2026. It serves as a resource for investors and analysts to review the company's historical financial disclosures and strategic communications. The page also presents key financial metrics for Exxon Mobil, including market cap, enterprise value, and various ratios.",
+            "banner_image": null,
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.846140"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.703996"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.707670"
+                }
+            ],
+            "overall_sentiment_score": 0.035133,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.036143",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Short Interest in Direxion Daily XOM Bear 1X Shares (NASDAQ:XOMZ) Expands By 357.6%",
+            "url": "https://www.defenseworld.net/2026/04/11/short-interest-in-direxion-daily-xom-bear-1x-shares-nasdaqxomz-expands-by-357-6.html",
+            "time_published": "20260411T054012",
+            "authors": [
+                "Defense World Staff"
+            ],
+            "summary": "Short interest in Direxion Daily XOM Bear 1X Shares (NASDAQ:XOMZ) significantly increased by 357.6% in March, reaching 18,810 shares. This inverse ETF, designed to track the opposite performance of Exxon Mobil, also saw Bank of America Corp DE acquiring a new position, holding 25% of the shares. The company recently declared a quarterly dividend of $0.1277 per share.",
+            "banner_image": "https://www.defenseworld.net/wp-content/uploads/Defense-World-Logo.png",
+            "source": "Defense World",
+            "category_within_source": "General",
+            "source_domain": "Defense World",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.932765"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.746223"
+                }
+            ],
+            "overall_sentiment_score": 0.031708,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOMZ",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.145010",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.742549",
+                    "ticker_sentiment_score": "-0.105145",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "EOG Resources Leads Daily Turnover Charts Amid Tax Increase and Oil Price Surge, Triggering $420 Million Trading Halt",
+            "url": "https://www.bitget.com/amp/news/detail/12560605357947",
+            "time_published": "20260411T013732",
+            "authors": [
+                "101 finance"
+            ],
+            "summary": "EOG Resources experienced a significant 41.18% drop in trading value to $420 million despite a stable stock price, indicating investor reassessment. This follows an announcement of a substantial increase in first-quarter 2026 tax expense, revised from $230-330 million to $500-600 million, due to higher crude oil prices. Analysts remain optimistic, raising price targets and earnings projections, believing EOG is well-positioned for sustained high oil prices.",
+            "banner_image": null,
+            "source": "Bitget",
+            "category_within_source": "General",
+            "source_domain": "Bitget",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.903290"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.805600"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.704940"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.932653"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.643962"
+                }
+            ],
+            "overall_sentiment_score": 0.394497,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.220650",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "KEY",
+                    "relevance_score": "0.608078",
+                    "ticker_sentiment_score": "0.524475",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.621964",
+                    "ticker_sentiment_score": "0.424753",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.608725",
+                    "ticker_sentiment_score": "0.392028",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.563570",
+                    "ticker_sentiment_score": "0.528658",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "WD 40 (WDFC) Margin Decline To 12.5% Tests High P E Narrative",
+            "url": "https://simplywall.st/stocks/us/household/nasdaq-wdfc/wd-40/news/wd-40-wdfc-margin-decline-to-125-tests-high-p-e-narrative",
+            "time_published": "20260411T001018",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "WD-40 (WDFC) reported Q2 2026 revenue of US$161.7 million and a trailing 12-month net profit margin of 12.5%, down from 13.9% previously. Despite consensus expecting revenue growth of 6.4% and profit margins easing, the company trades at a high P/E of 36.2x, significantly above the industry average, raising concerns about its valuation given modest earnings growth expectations of 3.9% annually.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/1txW1Rnk3fUjh2FW939y6e/a1bb305c92d46eae2c7f925893392fdd/avatar-v2.png?w=64&h=64&q=90&fit=fill&f=top",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.917243"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.808281"
+                }
+            ],
+            "overall_sentiment_score": -0.0944,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WDFC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.287674",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.633748",
+                    "ticker_sentiment_score": "0.110162",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum (NYSE:OXY) - Stock Analysis",
+            "url": "https://simplywall.st/stocks/us/energy/nyse-oxy/occidental-petroleum",
+            "time_published": "20260410T220831",
+            "authors": [],
+            "summary": "This analysis provides an overview of Occidental Petroleum (NYSE:OXY), noting it is currently undervalued by 15.1% compared to its fair value. The company, which engages in oil and gas exploration and development and is strategically investing in carbon capture, is projected to see earnings growth of 23.5% per year despite having a high debt level and an unstable dividend track record. The article also highlights recent news, including an oil discovery and increased EPS estimates.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.905512"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.810827"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.910551"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.639788"
+                }
+            ],
+            "overall_sentiment_score": 0.168451,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.336511",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.609490",
+                    "ticker_sentiment_score": "0.147485",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.628592",
+                    "ticker_sentiment_score": "0.104007",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "ConocoPhillips Evaluates Venezuela Drilling Return in 2026 - News and Statistics",
+            "url": "https://www.indexbox.io/blog/conocophillips-assesses-venezuela-return-amid-asset-recovery-focus/",
+            "time_published": "20260410T220119",
+            "authors": [],
+            "summary": "ConocoPhillips is evaluating the possibility of resuming drilling operations in Venezuela in 2026, sending personnel to assess potential oil and gas opportunities. This move comes as the company prioritizes recovering funds owed from the 2007 nationalization of its assets, even as the U.S. President has called for American drillers to help revive Venezuela's oil sector. Exxon Mobil Corp. is also assessing opportunities in the country, highlighting the complexity and financial commitment required to rebuild Venezuela's oil output.",
+            "banner_image": "https://www.indexbox.io/landing/img/blog/telegram-fallback/842212a0530170c3484ca5d165efa28b.webp",
+            "source": "IndexBox",
+            "category_within_source": "General",
+            "source_domain": "IndexBox",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.946627"
+                }
+            ],
+            "overall_sentiment_score": 0.238343,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.260076",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.747667",
+                    "ticker_sentiment_score": "0.248911",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "ClearSign Technologies (Nasdaq: CLIR) grows 2025 revenue 44% on burner orders",
+            "url": "https://www.stocktitan.net/sec-filings/CLIR/8-k-clear-sign-technologies-corp-reports-material-event-6637a9a52d1a.html",
+            "time_published": "20260410T204006",
+            "authors": [],
+            "summary": "ClearSign Technologies Corporation reported record full-year 2025 revenue of $5.2 million, a 44% increase from 2024, driven primarily by a 26-burner process heater order for a petrochemical plant. Despite higher warranty accruals leading to a slight dip in gross margin to 27% and increased net loss due to non-recurring legal fees, the company ended 2025 with $9.2 million in cash. ClearSign is targeting breakeven at $16 million in annual revenue, leveraging its asset-light model and expanding pipeline of ultra-low NOx burner and flare system projects.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.936264"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.718320"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.706322"
+                }
+            ],
+            "overall_sentiment_score": 0.185047,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CLIR",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.293347",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.710904",
+                    "ticker_sentiment_score": "0.128181",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Crude Prices Stay Above $90: Are MTDR, SM and BP Poised for Gains?",
+            "url": "https://www.tradingview.com/news/zacks:242738815094b:0-crude-prices-stay-above-90-are-mtdr-sm-and-bp-poised-for-gains/",
+            "time_published": "20260410T190944",
+            "authors": [],
+            "summary": "Benchmark oil prices have surged above $90 due to geopolitical tensions in the Middle East, despite a recent ceasefire announcement. This elevated price environment is expected to benefit upstream oil and gas companies with oil-weighted production. Matador Resources (MTDR), SM Energy (SM), and BP plc (BP) are highlighted as companies poised for gains, each holding a Zacks Rank #1 (Strong Buy).",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.908473"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.832547"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.743455"
+                }
+            ],
+            "overall_sentiment_score": 0.382734,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.417029",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.563914",
+                    "ticker_sentiment_score": "0.333572",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.565707",
+                    "ticker_sentiment_score": "0.343034",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "iShares Core Dividend Growth ETF (DGRO) Stock Price, Holdings, Dividend Yield",
+            "url": "https://www.gurufocus.com/etf/DGRO/summary?search=DGR",
+            "time_published": "20260410T180850",
+            "authors": [],
+            "summary": "The article provides a detailed overview of the iShares Core Dividend Growth ETF (DGRO), including its current stock price, holdings, dividend yield, and key financial statistics. As of January 31, 2026, DGRO has 396 holdings with a total portfolio value of $37.41 billion, and its top holdings include Exxon Mobil Corp, Johnson & Johnson, and JPMorgan Chase & Co. The ETF's performance metrics, historical data, and recent trades are also presented, showing new buys in Philip Morris International Inc and Wells Fargo & Co while selling Comcast Corp and U.S. Bancorp.",
+            "banner_image": null,
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": 0.312802,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DGRO",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.304613",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.732422",
+                    "ticker_sentiment_score": "0.300112",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "JNJ",
+                    "relevance_score": "0.733969",
+                    "ticker_sentiment_score": "0.343882",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.602901",
+                    "ticker_sentiment_score": "0.332098",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.627061",
+                    "ticker_sentiment_score": "0.323306",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Assessing Noble (NE) Valuation After Automated Guyana Well Milestone",
+            "url": "https://www.sahmcapital.com/news/content/assessing-noble-ne-valuation-after-automated-guyana-well-milestone-2026-04-10",
+            "time_published": "20260410T174028",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Noble Corporation (NE) recently achieved a milestone with the first fully automated geological well placement in offshore Guyana, amidst a strong share price performance. Despite trading above the average analyst price target, two valuation narratives emerge: one suggesting a 17.6% overvaluation at $42.20, and another, using a Discounted Cash Flow model, indicating a 6.1% discount with a fair value of $52.85. Investors are advised to review the data and consider both the optimistic growth prospects and potential headwinds in the offshore drilling market.",
+            "banner_image": null,
+            "source": "Sahm",
+            "category_within_source": "General",
+            "source_domain": "Sahm",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.910126"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.838831"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.747390"
+                }
+            ],
+            "overall_sentiment_score": 0.051515,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NE",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.225658",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "HAL",
+                    "relevance_score": "0.633670",
+                    "ticker_sentiment_score": "0.146867",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.613972",
+                    "ticker_sentiment_score": "0.103737",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Exxon Mobil Corp. stock underperforms Friday when compared to competitors",
+            "url": "https://www.marketwatch.com/data-news/exxon-mobil-corp-stock-underperforms-friday-when-compared-to-competitors-f67fe06d-036c380bd45e",
+            "time_published": "20260410T163100",
+            "authors": [
+                "MarketWatch Automation"
+            ],
+            "summary": "Exxon Mobil Corp. (XOM) shares fell by 1.63% to $152.51 on Friday, continuing a three-day losing streak, amidst a broad market downturn where the S&P 500 Index and Dow Jones Industrial Average also declined. This performance saw the stock underperform compared to its competitors.",
+            "banner_image": "https://images.mktw.net/im-220105?width=700&height=466",
+            "source": "MarketWatch",
+            "category_within_source": "General",
+            "source_domain": "MarketWatch",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.942088"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.735671"
+                }
+            ],
+            "overall_sentiment_score": -0.424351,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.449925",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Dow Inc. stock (US2605571031): Is packaging innovation strong enough to drive U.S. consumer recovery",
+            "url": "https://www.ad-hoc-news.de/boerse/ueberblick/dow-inc-stock-us2605571031-is-packaging-innovation-strong-enough-to/69119181",
+            "time_published": "20260410T153725",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Dow Inc. leverages its leadership in essential chemicals and plastics to target resilient packaging, hygiene, and construction demands within the U.S. market. The company emphasizes sustainable innovation and a strong North American operational focus, positioning itself to benefit from domestic economic recovery, re-industrialization trends, and e-commerce growth. Analysts generally view Dow as a stable dividend payer with upside potential from volume recovery, although they remain cautiously optimistic due to commodity price volatility and regulatory pressures on plastics.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405019_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.936908"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.832679"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.806116"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.748578"
+                }
+            ],
+            "overall_sentiment_score": 0.247518,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DOW",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.449559",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "PG",
+                    "relevance_score": "0.607317",
+                    "ticker_sentiment_score": "0.303131",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.616431",
+                    "ticker_sentiment_score": "0.318916",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.614364",
+                    "ticker_sentiment_score": "-0.138544",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "LYB",
+                    "relevance_score": "0.645004",
+                    "ticker_sentiment_score": "0.247308",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "ConocoPhillips Assessing Oil Opportunities in Venezuela",
+            "url": "https://brazilenergyinsight.com/2026/04/10/conocophillips-assessing-oil-opportunities-in-venezuela/",
+            "time_published": "20260410T150723",
+            "authors": [
+                "evansponagle"
+            ],
+            "summary": "ConocoPhillips is sending an evaluation team to Venezuela to explore oil and gas opportunities, despite having left the country in 2007 after its assets were nationalized and still being owed $12 billion in arbitration awards. This move follows calls from U.S. President Donald Trump for oil firms to reinvest in Venezuela's energy sector, with Exxon Mobil having sent a similar team last month. ConocoPhillips CEO Ryan Lance previously stated that Venezuela needed significant fiscal system reform to attract new investment.",
+            "banner_image": "https://brazilenergyinsight.com/wp-content/uploads/2026/01/3912a-conoco.webp?w=960",
+            "source": "Brazil Energy Insight",
+            "category_within_source": "General",
+            "source_domain": "Brazil Energy Insight",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.945829"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.604345"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.603752"
+                }
+            ],
+            "overall_sentiment_score": 0.285329,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.965947",
+                    "ticker_sentiment_score": "0.326426",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.703066",
+                    "ticker_sentiment_score": "0.220039",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Is It a Good Time to Invest in Devon Energy Corporation (DVN), One of the Most Popular Stocks?",
+            "url": "https://www.bitget.com/amp/news/detail/12560605356153",
+            "time_published": "20260410T143729",
+            "authors": [
+                "101 finance"
+            ],
+            "summary": "Devon Energy (DVN) has garnered significant investor attention, with its stock price outperforming the S&P 500 composite and its sector over the past month. Despite a projected decline in current quarter earnings year-over-year, earnings estimates for DVN have seen substantial increases recently. The company holds a \"Hold\" rating from Zacks and a strong \"A\" for valuation, suggesting it may perform in line with the broader market in the near term and trades at a discount.",
+            "banner_image": "https://img.bgstatic.com/spider-data/c33f67deea77a5a0e644ac693b9219d91775829837380.png",
+            "source": "Bitget",
+            "category_within_source": "General",
+            "source_domain": "Bitget",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.935047"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.728553"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.728636"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.643709"
+                }
+            ],
+            "overall_sentiment_score": 0.149199,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DVN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.215646",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "0.561108",
+                    "ticker_sentiment_score": "0.121306",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.585320",
+                    "ticker_sentiment_score": "0.106901",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.554432",
+                    "ticker_sentiment_score": "0.136256",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.584306",
+                    "ticker_sentiment_score": "0.066789",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "TD Cowen lowers ExxonMobil stock price target to $172 on weaker Q1",
+            "url": "https://www.investing.com/news/analyst-ratings/td-cowen-lowers-exxonmobil-stock-price-target-to-172-on-weaker-q1-93CH-4608097",
+            "time_published": "20260410T140953",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "TD Cowen has lowered its price target for ExxonMobil (NYSE:XOM) to $172 from $175, while maintaining a Buy rating, due to weaker-than-forecast first-quarter 2026 earnings estimates. The firm attributed the revision to weaker upstream realizations and downstream margins, as well as timing headwinds and expectations of reduced chemicals earnings. Despite these adjustments, TD Cowen does not anticipate changes to ExxonMobil's capital program or buyback program, noting the company's 56-year history of dividend payments.",
+            "banner_image": "https://i-invdn-com.investing.com/news/World_News_9_800x533_L_1420026261.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.906867"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.814339"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.731028"
+                }
+            ],
+            "overall_sentiment_score": -0.075355,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COWNL",
+                    "relevance_score": "0.856375",
+                    "ticker_sentiment_score": "-0.226210",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.225697",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.636780",
+                    "ticker_sentiment_score": "0.149695",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.567800",
+                    "ticker_sentiment_score": "0.050631",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Earnings Preview: What To Expect From Exxon Mobil's Report",
+            "url": "https://markets.financialcontent.com/stocks/article/barchart-2026-4-10-earnings-preview-what-to-expect-from-exxon-mobils-report",
+            "time_published": "20260410T133844",
+            "authors": [
+                "Barchart.com"
+            ],
+            "summary": "Exxon Mobil (XOM) is set to release its Q1 2026 earnings, with analysts expecting an EPS of $1.80, a 2.3% increase year-over-year. The company has consistently surpassed Wall Street's EPS estimates and its stock has significantly outperformed the S&P 500 and the energy sector ETF over the past year. Analysts generally have a \"Moderate Buy\" rating for XOM, citing strong financials, diversified operations, and record production levels.",
+            "banner_image": "https://barchart-news-media-prod.aws.barchart.com/SANDP/a4bb1008708a3f0e4de14901e5cd4074/brtkppdx4c076gyz.png",
+            "source": "FinancialContent",
+            "category_within_source": "General",
+            "source_domain": "FinancialContent",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.922863"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.806259"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.701772"
+                }
+            ],
+            "overall_sentiment_score": 0.490887,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.453506",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "YieldMax XOM option income strategy ETF announces weekly distribution of $0.0879",
+            "url": "https://www.msn.com/en-us/money/economy/yieldmax-xom-option-income-strategy-etf-announces-weekly-distribution-of-0-0879/ar-AA20rQwn",
+            "time_published": "20260410T120949",
+            "authors": [],
+            "summary": "The YieldMax XOM option income strategy ETF has declared a weekly distribution of $0.0879 per share. This announcement indicates the fund's regular payout schedule for its investors.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.824121"
+                }
+            ],
+            "overall_sentiment_score": 0.100341,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOMO",
+                    "relevance_score": "0.313126",
+                    "ticker_sentiment_score": "0.025114",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.700422",
+                    "ticker_sentiment_score": "0.228299",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BMO Capital Remains a Buy on Phillips 66 (PSX)",
+            "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/1239645/bmo-capital-remains-a-buy-on-phillips-66-psx/",
+            "time_published": "20260410T120032",
+            "authors": [],
+            "summary": "BMO Capital maintained a Buy rating on Phillips 66 (PSX) with a price target of $195.00, following strong quarterly revenues of $34.02 billion and a net profit of $2.91 billion. Despite this, insider sentiment shows increased selling activity, including a recent significant sale by the EVP & CFO. Citi, however, maintained a Hold rating on the stock.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.916254"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.812035"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.703830"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.615797"
+                }
+            ],
+            "overall_sentiment_score": 0.337296,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PSX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.340325",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.620504",
+                    "ticker_sentiment_score": "0.341892",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.647749",
+                    "ticker_sentiment_score": "0.348027",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.627470",
+                    "ticker_sentiment_score": "0.304932",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum Corp - Sees Q1 2026 average realized oil price worldwide $69.91/bbl - SEC filing",
+            "url": "https://www.marketscreener.com/news/occidental-petroleum-corp-sees-q1-2026-average-realized-oil-price-worldwide-69-91-bbl-sec-filin-ce7e50d8d08af224",
+            "time_published": "20260410T113423",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Occidental Petroleum Corp reported in an SEC filing that it anticipates an average realized oil price of $69.91 per barrel worldwide for the first quarter of 2026. This financial projection provides insight into the company's expected performance in the near future. The information was published on April 10, 2026, and is relevant for investors tracking the oil and gas sector.",
+            "banner_image": "https://cdn.zonebourse.com/static/resize/464/261//images//reuters/2019-04-24T113843Z_1_LYNXNPEF3N0WD_RTROPTP_3_OCCIDENTAL-HEADQUARTERS.JPG",
+            "source": "marketscreener.com",
+            "category_within_source": "General",
+            "source_domain": "marketscreener.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.931541"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.845027"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.747924"
+                }
+            ],
+            "overall_sentiment_score": 0.181032,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.938161",
+                    "ticker_sentiment_score": "0.317352",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.577409",
+                    "ticker_sentiment_score": "0.134507",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.600431",
+                    "ticker_sentiment_score": "0.140165",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Analysts Offer Insights on Financial Companies: UBS Group AG (UBS), Agricultural Bank of China (OtherACGBF) and Capital One Financial (COF)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/COF-N/pressreleases/1238139/analysts-offer-insights-on-financial-companies-ubs-group-ag-ubs-agricultural-bank-of-china-otheracgbf-and-capital-one-financial-cof/",
+            "time_published": "20260410T103934",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "Analysts from Deutsche Bank, DBS, and Wells Fargo have provided optimistic insights on several financial companies. UBS Group AG received a \"Buy\" rating with a price target indicating a 21.2% upside. Agricultural Bank of China was also rated \"Buy\" with a potential 14.9% upside, and Capital One Financial secured a \"Strong Buy\" consensus with a significant 38.9% upside from current levels.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.944986"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.735405"
+                }
+            ],
+            "overall_sentiment_score": 0.374586,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UBS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.538161",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "COF",
+                    "relevance_score": "0.804277",
+                    "ticker_sentiment_score": "0.507812",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.601633",
+                    "ticker_sentiment_score": "0.117822",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Oak Thistle LLC Takes $1.15 Million Position in Halliburton Company $HAL",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-oak-thistle-llc-takes-115-million-position-in-halliburton-company-hal-2026-04-10/",
+            "time_published": "20260410T100841",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Oak Thistle LLC recently acquired a new stake of 40,607 shares in Halliburton Company (NYSE:HAL) during the fourth quarter, valued at approximately $1.15 million. This move comes as analysts generally maintain a positive outlook on Halliburton, with a \"Moderate Buy\" consensus rating and an average price target of $36.71. Halliburton exceeded Q4 earnings and revenue expectations and has declared a quarterly dividend.",
+            "banner_image": "https://www.marketbeat.com/logos/halliburton-logo-1200x675.png?v=20240104073205",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.618470"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.921032"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.948654"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.725795"
+                }
+            ],
+            "overall_sentiment_score": 0.14167,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.300701",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.570907",
+                    "ticker_sentiment_score": "0.094414",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PSX",
+                    "relevance_score": "0.571592",
+                    "ticker_sentiment_score": "0.085957",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "VLO",
+                    "relevance_score": "0.581781",
+                    "ticker_sentiment_score": "0.075054",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Robinhood Asset Management LLC Invests $8.16 Million in Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-robinhood-asset-management-llc-invests-816-million-in-exxon-mobil-corporation-xom-2026-04-10/",
+            "time_published": "20260410T093842",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Robinhood Asset Management LLC has invested approximately $8.16 million in Exxon Mobil Corporation by purchasing 67,814 shares in Q4. This move comes as institutional investors hold about 61.8% of XOM shares, and despite some positive analyst sentiment and potential Q1 profit boosts, Exxon faces near-term challenges from Middle East disruptions impacting global production and market volatility. The article also details other institutional holdings, insider trading activity, and analyst rating changes for the company.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.815686"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.917050"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.942949"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.614822"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.738930"
+                }
+            ],
+            "overall_sentiment_score": 0.140881,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.133424",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "7,227 Shares in Marathon Petroleum Corporation $MPC Bought by Oak Thistle LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-7227-shares-in-marathon-petroleum-corporation-mpc-bought-by-oak-thistle-llc-2026-04-10/",
+            "time_published": "20260410T093810",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Oak Thistle LLC has initiated a new position in Marathon Petroleum Corporation (MPC), purchasing 7,227 shares valued at $1.175 million during Q4, bringing institutional ownership to 76.77%. Analyst price targets have been raised, with UBS setting a high of $280, contributing to a consensus \"Moderate Buy\" rating and average target price of $227. Despite a recent stock decline due to reduced oil risk after a US-Iran ceasefire, the company beat earnings estimates and declared a $1.00 quarterly dividend.",
+            "banner_image": "https://www.marketbeat.com/logos/marathon-petroleum-co-logo-1200x675.png?v=20231226132353",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.946501"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.836620"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.645763"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.944394"
+                }
+            ],
+            "overall_sentiment_score": 0.158689,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MPC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.332328",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "VLO",
+                    "relevance_score": "0.627196",
+                    "ticker_sentiment_score": "0.144063",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.648825",
+                    "ticker_sentiment_score": "0.147983",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.623921",
+                    "ticker_sentiment_score": "0.116237",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "MBL Wealth LLC Boosts Stock Position in Exxon Mobil Corporation $XOM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-mbl-wealth-llc-boosts-stock-position-in-exxon-mobil-corporation-xom-2026-04-10/",
+            "time_published": "20260410T093759",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "MBL Wealth LLC significantly increased its stake in Exxon Mobil Corporation (XOM) by 91.2% in the fourth quarter, bringing its total holdings to 17,217 shares valued at approximately $2.07 million. Analysts generally maintain a \"Moderate Buy\" rating for XOM, with a consensus target price of $157.85. The company recently beat Q4 EPS estimates and announced a quarterly dividend of $1.03 per share, yielding about 2.7%.",
+            "banner_image": "https://www.marketbeat.com/logos/exxon-mobil-co-logo-1200x675.png?v=20221020141849",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.938950"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.822636"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.735739"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.617379"
+                }
+            ],
+            "overall_sentiment_score": 0.268393,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.993809",
+                    "ticker_sentiment_score": "0.346650",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BEN",
+                    "relevance_score": "0.636225",
+                    "ticker_sentiment_score": "0.228578",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.615594",
+                    "ticker_sentiment_score": "0.310993",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.555768",
+                    "ticker_sentiment_score": "0.263686",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Barclays Sticks to Their Buy Rating for Schlumberger (SLB)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/SLB/pressreleases/1237040/barclays-sticks-to-their-buy-rating-for-schlumberger-slb/",
+            "time_published": "20260410T085640",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "Barclays has reiterated its Buy rating for Schlumberger (SLB) with a price target of $49.00, following the company's latest earnings report which showed $9.75 billion in quarterly revenue and a net profit of $800 million. Despite the positive analyst rating and revenue increase year-over-year, corporate insider sentiment for SLB is negative, with an increase in insider selling of shares over the past quarter. TipRanks – Anthropic, however, maintained a Hold rating for the stock.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.917019"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.830195"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.726581"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.607810"
+                }
+            ],
+            "overall_sentiment_score": -0.204353,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SLB",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.229521",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BKR",
+                    "relevance_score": "0.642301",
+                    "ticker_sentiment_score": "0.131622",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.738399",
+                    "ticker_sentiment_score": "-0.441825",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.727450",
+                    "ticker_sentiment_score": "-0.416243",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.719217",
+                    "ticker_sentiment_score": "-0.410780",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Ethos Capital Boosts Exxon Mobil Holdings",
+            "url": "https://nationaltoday.com/us/tx/beaumont/news/2026/04/10/ethos-capital-boosts-exxon-mobil-stake-amid-volatility/",
+            "time_published": "20260410T073700",
+            "authors": [],
+            "summary": "Ethos Capital Management Inc. has significantly increased its stake in Exxon Mobil Corporation by acquiring 12,487 shares, valued at approximately $1.5 million. This move, representing 1.4% of Ethos Capital's portfolio, signals institutional confidence in Exxon's ability to navigate volatile energy markets, especially with higher oil and gas prices. Exxon Mobil is anticipated to release its first-quarter 2026 earnings in late April, which will further detail the impact of these market conditions.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69d8c01d67d2d.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.934041"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.946762"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.711573"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.811930"
+                }
+            ],
+            "overall_sentiment_score": 0.411795,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.397454",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Oil Staying Above $90: A Growth Catalyst for EOG Resources?",
+            "url": "https://qz.com/oil-staying-above-90-a-growth-catalyst-for-eog-resources",
+            "time_published": "20260410T004230",
+            "authors": [],
+            "summary": "With West Texas Intermediate (WTI) crude trading above $95 per barrel due to Middle East tensions, EOG Resources, a crude-heavy exploration and production company, is well-positioned to benefit. The company's vast resource base and diversified oil & gas assets are expected to generate strong cash flows. Other companies like ConocoPhillips and Exxon Mobil are also favorably impacted by the high crude pricing environment.",
+            "banner_image": null,
+            "source": "qz.com",
+            "category_within_source": "General",
+            "source_domain": "qz.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.816841"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.948196"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.636028"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": 0.162106,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.418816",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.748938",
+                    "ticker_sentiment_score": "0.302127",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.701130",
+                    "ticker_sentiment_score": "0.336340",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.627216",
+                    "ticker_sentiment_score": "-0.409031",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "A Look At Woodside Energy Group’s Valuation After Oil Price Pullback On Easing Supply Fears",
+            "url": "https://simplywall.st/stocks/au/energy/asx-wds/woodside-energy-group-shares/news/a-look-at-woodside-energy-groups-valuation-after-oil-price-p",
+            "time_published": "20260410T004111",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Woodside Energy Group (ASX:WDS) recently experienced a share price pullback due to easing oil supply fears, yet its shares are still well above earlier levels with strong positive momentum over the past year. Analyst estimates suggest the company is currently overvalued at A$33.33 compared to a fair value of A$31.69, factoring in potential risks to its large-scale projects like Scarborough and Louisiana LNG. However, Simply Wall St's DCF model presents a contrasting view, valuing WDS at A$69.07, indicating it could be significantly undervalued.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.917185"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.806449"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.716971"
+                }
+            ],
+            "overall_sentiment_score": 0.038317,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WDS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.228860",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.604660",
+                    "ticker_sentiment_score": "0.127826",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.643420",
+                    "ticker_sentiment_score": "0.121450",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "WDC News | WESTERN DIGITAL CORP (NASDAQ:WDC)",
+            "url": "https://www.chartmill.com/stock/quote/WDC/news",
+            "time_published": "20260409T220859",
+            "authors": [
+                "Chartmill"
+            ],
+            "summary": "This article provides a list of recent news, press releases, and analyses concerning Western Digital Corp (NASDAQ:WDC). It shows headlines spanning the last few days, covering market reactions to global events like Iran developments and individual company performance. The compilation highlights WDC's perceived growth and technical strength within broader market contexts.",
+            "banner_image": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/WDC.svg",
+            "source": "ChartMill",
+            "category_within_source": "General",
+            "source_domain": "ChartMill",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.912431"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.834253"
+                }
+            ],
+            "overall_sentiment_score": 0.037841,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.483859",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.600472",
+                    "ticker_sentiment_score": "-0.147215",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.647786",
+                    "ticker_sentiment_score": "-0.112309",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.570573",
+                    "ticker_sentiment_score": "-0.117951",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.585579",
+                    "ticker_sentiment_score": "-0.147131",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Iran war fuels rush to energy ETFs. Climate investors see no reason to chase returns.",
+            "url": "https://www.pionline.com/asset-management/exchange-traded-funds/pi-energy-etfs-climate-investors/",
+            "time_published": "20260409T203928",
+            "authors": [],
+            "summary": "The article reports that the ongoing conflict in Iran is driving increased investment into energy Exchange-Traded Funds (ETFs). However, climate investors appear to be resisting this trend, choosing not to pursue these returns despite the market shift. This suggests a divergence in investment strategies between those seeking short-term gains from geopolitical events and those committed to climate-aligned investments.",
+            "banner_image": "https://www.pionline.com/resizer/v2/VFUGRAKYJFA5DKQGQZYK7JIM5Y.jpeg?smart=true&auth=af5748d9476d1a5585f8249c726e6d2c87512039969ace576794de0726fdff52&width=4671&height=2627",
+            "source": "Pensions & Investments",
+            "category_within_source": "General",
+            "source_domain": "Pensions & Investments",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.913461"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.824400"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.703373"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.648639"
+                }
+            ],
+            "overall_sentiment_score": -0.198597,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "USCL",
+                    "relevance_score": "0.311255",
+                    "ticker_sentiment_score": "0.047122",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.743353",
+                    "ticker_sentiment_score": "-0.220723",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.734683",
+                    "ticker_sentiment_score": "-0.227238",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.710822",
+                    "ticker_sentiment_score": "-0.246679",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.679305",
+                    "ticker_sentiment_score": "-0.237101",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "JP Morgan Raises Price Target for Exxon Mobil (XOM) to $170 | XO",
+            "url": "https://www.gurufocus.com/news/8785830/jp-morgan-raises-price-target-for-exxon-mobil-xom-to-170-xom-stock-news",
+            "time_published": "20260409T200841",
+            "authors": [
+                "GuruFocus News"
+            ],
+            "summary": "JP Morgan has raised its price target for Exxon Mobil (XOM) to $170, maintaining an \"Overweight\" rating, reflecting a positive outlook despite mixed analyst sentiments. While other firms have offered varying price target adjustments, several recent analyses show an optimistic trend for XOM. ExxonMobil (XOM) is an integrated oil and gas company with significant global operations in exploration, production, and refining. Wall Street analysts predict an average one-year target price of $158.53 for XOM, suggesting a modest upside, though GuruFocus's GF Value indicates a potential downside from the current price.",
+            "banner_image": "https://static.gurufocus.com/cdn-cgi/image/width=600,quality=100/logos/0C000007JX.png?20",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.924173"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.809634"
+                }
+            ],
+            "overall_sentiment_score": 0.263076,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.345677",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.600189",
+                    "ticker_sentiment_score": "0.244856",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Is It Too Late To Consider Canadian Natural Resources (TSX:CNQ) After Its 71% One-Year Rally?",
+            "url": "https://simplywall.st/stocks/ca/energy/tsx-cnq/canadian-natural-resources-shares/news/is-it-too-late-to-consider-canadian-natural-resources-tsxcnq-3",
+            "time_published": "20260409T193955",
+            "authors": [
+                "Simply Wall St",
+                "Bailey Pemberton"
+            ],
+            "summary": "Despite a significant rally, Canadian Natural Resources (TSX:CNQ) appears undervalued according to Simply Wall St's analysis. Both Discounted Cash Flow and Price-to-Earnings models suggest the stock is trading below its intrinsic value. The article provides bullish and bearish narratives to help investors form their own valuation based on differing assumptions about the company's future.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/6YVpCWgrk0c9DenG6UgW8m/d79e37d527c71a95e08b9ce1071ba986/Image_from_iOS.jpg?fit=thumb&w=64&h=64",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.927729"
+                }
+            ],
+            "overall_sentiment_score": 0.252517,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CNQ",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.310608",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.639420",
+                    "ticker_sentiment_score": "0.211307",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.608167",
+                    "ticker_sentiment_score": "0.238056",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.615804",
+                    "ticker_sentiment_score": "0.215103",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "0.643403",
+                    "ticker_sentiment_score": "0.228300",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Oil Prices Could Surge Even if Hormuz Reopens, Warns Morgan Stanley",
+            "url": "https://www.tipranks.com/news/oil-prices-could-surge-even-if-hormuz-reopens-warns-morgan-stanley",
+            "time_published": "20260409T191805",
+            "authors": [
+                "Eddie Pan"
+            ],
+            "summary": "Morgan Stanley predicts that oil prices will average between $80 and $90 per barrel in 2026, even if the Strait of Hormuz reopens. The firm warns that normalization of oil and gas production after the strait reopens could take several months, leading to a prolonged supply shock and higher prices. If the closure is extended, oil could surge to $150-$180, while even an 80% traffic resumption could see prices at $100-$110.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2026/04/shutterstock_2677910379-750x406.jpg",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.915332"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.825235"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.737589"
+                }
+            ],
+            "overall_sentiment_score": 0.361225,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.935550",
+                    "ticker_sentiment_score": "0.269558",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.739826",
+                    "ticker_sentiment_score": "0.409361",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.617244",
+                    "ticker_sentiment_score": "0.401056",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.641458",
+                    "ticker_sentiment_score": "0.382892",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "BKR",
+                    "relevance_score": "0.551304",
+                    "ticker_sentiment_score": "0.308362",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Exxon Mobil (XOM) Stock Reverses As Oil Rally Loses Steam",
+            "url": "https://www.benzinga.com/trading-ideas/movers/26/04/51742522/exxon-mobil-xom-stock-reverses-as-oil-rally-loses-steam",
+            "time_published": "20260409T191746",
+            "authors": [
+                "Henry Khederian"
+            ],
+            "summary": "Exxon Mobil's stock initially rose due to Middle East tensions causing an oil price jump but reversed course as oil pared gains and market sentiment shifted away from an energy crisis. Despite the intraday pullback, the stock maintains a \"Buy\" rating from analysts with an average price target of $151.76. Threats to the Strait of Hormuz initially supported oil, but hopes of de-escalation between Lebanon and Israel cooled crude prices, leading to XOM's reversal.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/07/24/article-header-background-image.png?quality=85&auto=webp&width=1300",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.927641"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.828106"
+                }
+            ],
+            "overall_sentiment_score": -0.248833,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.200338",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "A Look At Murphy USA (MUSA) Valuation After CFO Donald R. Smith Jr. Is Appointed Permanently",
+            "url": "https://simplywall.st/stocks/us/retail/nyse-musa/murphy-usa/news/a-look-at-murphy-usa-musa-valuation-after-cfo-donald-r-smith",
+            "time_published": "20260409T183912",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Murphy USA has permanently appointed Donald R. Smith Jr. as CFO and Senior Vice President, following a period in the interim role. The company's shares have performed well recently, with a 14.3% one-month and 16.3% three-month return, and are trading above the average analyst price target. Despite a \"Most Popular Narrative\" valuing MUSA at $436.25, suggesting it's overvalued compared to its last close of $499.06, the company is positioned for growth through new fuel convenience sites and its low-cost model, though risks like weaker fuel volumes persist.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.844985"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.914748"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.811138"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.702167"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.645613"
+                }
+            ],
+            "overall_sentiment_score": -0.025364,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MUSA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.194364",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.594132",
+                    "ticker_sentiment_score": "0.111296",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        }
+    ]
+}

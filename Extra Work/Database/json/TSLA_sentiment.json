@@ -1,0 +1,2539 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "TSYY Options Volatility — NASDAQ:TSYY",
+            "url": "https://www.tradingview.com/symbols/NASDAQ-TSYY/options-volatility/",
+            "time_published": "20260412T160953",
+            "authors": [],
+            "summary": "The article provides an overview of options volatility for GraniteShares YieldBOOST TSLA ETF (TSYY) on the Nasdaq Stock Market. It focuses on implied volatility curves and ATM (at-the-money) IV term structure for different expiration dates, aiming to help users identify potential trading opportunities and build options strategies based on market sentiment.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/graniteshares--big.svg",
+            "source": "TradingView — Track All Markets",
+            "category_within_source": "General",
+            "source_domain": "TradingView — Track All Markets",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.937748"
+                }
+            ],
+            "overall_sentiment_score": 0.010843,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSYY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.009952",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.717969",
+                    "ticker_sentiment_score": "0.001260",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Weekend Tech Roundup: Pony AI's Upgrade, Tesla's Sales Dip, Waymo's Pothole Fix, Kia's Atlas Robot And GM",
+            "url": "https://www.benzinga.com/markets/tech/26/04/51770755/weekend-tech-roundup-pony-ais-upgrade-teslas-sales-dip-waymos-pothole-fix-kias-atlas-robot-and-gms-massive-recall",
+            "time_published": "20260412T150933",
+            "authors": [
+                "Ananya Gairola"
+            ],
+            "summary": "This weekend tech roundup covers several significant developments: Pony AI introduced an AI upgrade and expanded its robotaxi services, while Tesla experienced a 16.2% dip in China retail sales in Q1. Waymo partnered with Waze to help cities identify and fix potholes, and Kia announced plans to deploy Boston Dynamics' Atlas robot at its Georgia manufacturing plant. Additionally, General Motors initiated a recall of 271,000 Chevrolet Malibu vehicles due to a rearview camera issue.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/07/24/article-header-background-image.png?quality=85&auto=webp&width=1300",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.919740"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.732433"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.637481"
+                }
+            ],
+            "overall_sentiment_score": 0.080732,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PONY",
+                    "relevance_score": "0.910459",
+                    "ticker_sentiment_score": "0.417161",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.866878",
+                    "ticker_sentiment_score": "-0.276720",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "GM",
+                    "relevance_score": "0.738439",
+                    "ticker_sentiment_score": "0.012888",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.631406",
+                    "ticker_sentiment_score": "0.209588",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "F",
+                    "relevance_score": "0.572517",
+                    "ticker_sentiment_score": "0.007772",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "‘Stay on the Sidelines,’ Says Top Investor About Tesla Stock",
+            "url": "https://www.tipranks.com/news/stay-on-the-sidelines-says-top-investor-about-tesla-stock",
+            "time_published": "20260412T133146",
+            "authors": [
+                "Gabe Ross"
+            ],
+            "summary": "Tesla's recent performance has led top investor Daniel Sparks to advise staying on the sidelines regarding its stock. The company experienced a year-over-year decrease in sales for 2025 and a sequential drop in Q1 2026 deliveries and energy business. While Tesla is focusing on future AI initiatives, these ambitious projects will require significant capital, which could be challenged by weak performance in its core automotive and energy sectors.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2026/04/shutterstock_1865966782-750x406.jpg",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.945890"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.812508"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.803897"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.730119"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.630057"
+                }
+            ],
+            "overall_sentiment_score": -0.408084,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.382514",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "TSYY Options Chain — NASDAQ:TSYY",
+            "url": "https://www.tradingview.com/symbols/NASDAQ-TSYY/options-chain/",
+            "time_published": "20260412T120953",
+            "authors": [],
+            "summary": "This page displays the options chain for GraniteShares YieldBOOST TSLA ETF (TSYY) on NASDAQ. It provides data for calls and puts, allowing users to track market movements, evaluate risks, and monitor live pricing, Greeks, and implied volatility. The options chain helps users build trading strategies and access detailed contract information.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/graniteshares--big.svg",
+            "source": "TradingView — Track All Markets",
+            "category_within_source": "General",
+            "source_domain": "TradingView — Track All Markets",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.902728"
+                }
+            ],
+            "overall_sentiment_score": 0.037142,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSYY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.034755",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.720468",
+                    "ticker_sentiment_score": "0.008759",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Sumitomo Mitsui Trust Group Inc. Lowers Stock Position in Caterpillar Inc. $CAT",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-sumitomo-mitsui-trust-group-inc-lowers-stock-position-in-caterpillar-inc-cat-2026-04-12/",
+            "time_published": "20260412T112809",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Sumitomo Mitsui Trust Group Inc. reduced its stake in Caterpillar Inc. by 8.5% in the fourth quarter, selling 125,872 shares to hold a total of 1,352,474 shares valued at $774.8 million. Despite this, Caterpillar reported strong Q4 results, exceeding revenue and EPS expectations, and announced a quarterly dividend of $1.51. Analysts currently maintain a \"Moderate Buy\" consensus rating with a price target of $741.68, though concerns about high valuation and cyclical exposure persist.",
+            "banner_image": "https://www.marketbeat.com/logos/Caterpillar-logo-web-1200x675.jpg",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.905096"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.822488"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.720018"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.609423"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.634906"
+                }
+            ],
+            "overall_sentiment_score": 0.062514,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CAT",
+                    "relevance_score": "0.957918",
+                    "ticker_sentiment_score": "0.204059",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.655589",
+                    "ticker_sentiment_score": "0.003434",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.617901",
+                    "ticker_sentiment_score": "0.025378",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "What's Going On With Jet.AI Stock On Friday?",
+            "url": "https://www.sahmcapital.com/news/content/whats-going-on-with-jetai-stock-on-friday-2026-04-10",
+            "time_published": "20260411T163908",
+            "authors": [
+                "Benzinga News"
+            ],
+            "summary": "Jet.AI (NASDAQ: JTAI) shares are down on Friday as traders continue to move away from high-risk, small-cap names. Despite this, Jet.AI has an economic interest in a special purpose vehicle (SPV) linked to SpaceX, anticipating a potential IPO. The stock is currently trading significantly below its 20-day and 100-day simple moving averages, indicating a bearish trend, but its RSI suggests it's oversold.",
+            "banner_image": "https://r.sahmcapital.com/fe/hs-sa-web-nuxt-www-alsahm/img/logo.456360b.png",
+            "source": "Sahm",
+            "category_within_source": "General",
+            "source_domain": "Sahm",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.907468"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.825482"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.743199"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.628456"
+                }
+            ],
+            "overall_sentiment_score": -0.07037,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "JTAI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.432363",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.609189",
+                    "ticker_sentiment_score": "0.330674",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Amazon, Meta, Levi Strauss And More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
+            "url": "https://www.benzinga.com/markets/equities/26/04/51769376/amazon-meta-levi-strauss-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week",
+            "time_published": "20260411T130102",
+            "authors": [
+                "Rishabh Mishra"
+            ],
+            "summary": "This article highlights five stocks that garnered significant retail investor attention during the week of April 6-10: Amazon, Meta Platforms, Levi Strauss, Palantir Technologies, and Tesla. These companies were buzzed about due to factors such as AI developments, earnings reports, corporate news, and investor sentiment, with each company experiencing varying stock performance and analyst perspectives.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/07/24/article-header-background-image.png?quality=85&auto=webp&width=1300",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.925324"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.816203"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.720378"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.829265"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.618718"
+                }
+            ],
+            "overall_sentiment_score": -0.051053,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.417971",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.841674",
+                    "ticker_sentiment_score": "0.347286",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.727756",
+                    "ticker_sentiment_score": "-0.404561",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.602791",
+                    "ticker_sentiment_score": "-0.419592",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Serve Robotics (SERV) Up Slightly Since Jim Cramer Advised Selling The Stock",
+            "url": "https://www.insidermonkey.com/blog/serve-robotics-serv-up-slightly-since-jim-cramer-advised-selling-the-stock-1735938/?amp=1",
+            "time_published": "20260411T110100",
+            "authors": [
+                "Ramish Cheema"
+            ],
+            "summary": "Serve Robotics Inc. (NASDAQ:SERV) has seen its shares increase slightly despite Jim Cramer's advice to sell the stock, which he reiterated in March 2025 and again earlier this year. Oppenheimer initiated coverage on SERV with an Outperform rating and a $20 price target, highlighting the company's pioneering role in physical AI. Cramer's bearish stance is due to the company losing money and operating in what he considers a \"complex time.\"",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.934620"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.838604"
+                }
+            ],
+            "overall_sentiment_score": 0.220016,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SERV",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.049769",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.609350",
+                    "ticker_sentiment_score": "0.331925",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.631221",
+                    "ticker_sentiment_score": "0.202140",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.626736",
+                    "ticker_sentiment_score": "0.233812",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.604741",
+                    "ticker_sentiment_score": "0.233565",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why Yext (YEXT) Could be a Top Performing Software Penny Stock",
+            "url": "https://www.insidermonkey.com/blog/why-yext-yext-could-be-a-top-performing-software-penny-stock-1736062/?amp=1",
+            "time_published": "20260411T100600",
+            "authors": [
+                "Muhammad Ali Khalid"
+            ],
+            "summary": "Yext Inc. (YEXT) is highlighted as a top performing software penny stock, with B. Riley reaffirming a Buy rating despite a reduced price target to $8. The company reported strong fourth-quarter results for 2026, showcasing operational success and increased free cash flows. Yext's new Scout launch and its cloud-based platform for agentic marketing are expected to drive future growth and define a new category in the industry.",
+            "banner_image": "https://www.insidermonkey.com/templates/dark/vector/resources-2.svg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.846727"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.943151"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.717646"
+                }
+            ],
+            "overall_sentiment_score": 0.352506,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "YEXT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.426979",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.618688",
+                    "ticker_sentiment_score": "0.310391",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.603629",
+                    "ticker_sentiment_score": "0.300793",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.641799",
+                    "ticker_sentiment_score": "0.347929",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.641890",
+                    "ticker_sentiment_score": "0.308941",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "How Investors May Respond To XPeng (XPEV) March Delivery Surge And Latin America Expansion Plan",
+            "url": "https://simplywall.st/stocks/us/automobiles/nyse-xpev/xpeng/news/how-investors-may-respond-to-xpeng-xpev-march-delivery-surge",
+            "time_published": "20260411T064035",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "XPeng Inc. reported a significant 80% month-on-month increase in March 2026 deliveries, totaling 27,415 vehicles, and unveiled a three-year plan for Latin American expansion starting with Mexico. This delivery surge supportsXPeng's short-term execution and its long-term strategy to diversify beyond China and improve profitability, though competition and high investment needs remain risks. Investors must weigh if these developments justify higher expectations or if increased spending on AI and overseas ventures warrant caution.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.904150"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.845218"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.733223"
+                }
+            ],
+            "overall_sentiment_score": 0.24299,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XPEV",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.314137",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.608934",
+                    "ticker_sentiment_score": "0.138246",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "IBM Pays $17 Million To Settle DEI Allegations In DOJ's First False Claims Act Win",
+            "url": "https://www.benzinga.com/news/legal/26/04/51768179/ibm-pays-17-million-to-settle-dei-allegations-in-dojs-first-false-claims-act-win",
+            "time_published": "20260411T062448",
+            "authors": [
+                "Mohd Haider"
+            ],
+            "summary": "IBM has agreed to a $17.07 million settlement with the Department of Justice over allegations of illegal diversity, equity, and inclusion (DEI) hiring practices. This marks the first resolution under the DOJ's Civil Rights Fraud Initiative, which uses the False Claims Act to address discriminatory employment in federal contracting. While IBM denies liability, the settlement highlights increasing scrutiny of corporate DEI programs, with other major companies also facing challenges to their practices.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/07/24/article-header-background-image.png?quality=85&auto=webp&width=1300",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.806921"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.631031"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.645403"
+                }
+            ],
+            "overall_sentiment_score": -0.177768,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.398030",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.720104",
+                    "ticker_sentiment_score": "-0.222944",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NKE",
+                    "relevance_score": "0.620340",
+                    "ticker_sentiment_score": "-0.216860",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.616795",
+                    "ticker_sentiment_score": "0.104430",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Nio Jumps 6% on Its First Ever GAAP Profit and a Near Doubling of Q1 Deliveries",
+            "url": "https://247wallst.com/investing/2026/04/10/nio-jumps-6-on-its-first-ever-gaap-profit-and-a-near-doubling-of-q1-deliveries/",
+            "time_published": "20260411T054018",
+            "authors": [
+                "David Moadel"
+            ],
+            "summary": "Nio (NIO) stock surged 6% following the announcement of its first-ever quarterly GAAP profit of $40.4 million and a 98% year-over-year increase in Q1 deliveries to 83,465 vehicles, outperforming a falling Chinese auto market. The company also demonstrated significant margin expansion and cost discipline, improving its vehicle margin to 18% and overall gross margin to 18%. Despite challenges and a divided analyst community, Nio's momentum and strategic initiatives like battery swap technology and domestic chip sourcing point towards a potential inflection point.",
+            "banner_image": "https://247wallst.com/wp-content/uploads/2023/12/GettyImages-1032113240-scaled.jpg",
+            "source": "24/7 Wall St.",
+            "category_within_source": "General",
+            "source_domain": "24/7 Wall St.",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.916341"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.800529"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.640594"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.709504"
+                }
+            ],
+            "overall_sentiment_score": 0.310887,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NIO",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.464734",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.618988",
+                    "ticker_sentiment_score": "0.327644",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.635823",
+                    "ticker_sentiment_score": "0.123165",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Roundhill TSLA WeeklyPay ETF announces weekly distribution of $0.1984",
+            "url": "https://www.msn.com/en-us/money/topstocks/roundhill-tsla-weeklypay-etf-announces-weekly-distribution-of-0-1984/ar-AA20BZZN?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1",
+            "time_published": "20260410T233933",
+            "authors": [],
+            "summary": "The Roundhill TSLA WeeklyPay ETF (NYSE Arca: TSLA) has announced a weekly distribution of $0.1984 per share. Shareowners as of April 15, 2024, will receive this distribution on or about April 22, 2024. This payment reflects the ETF's strategy to provide investors with weekly income.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.909394"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.837122"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.703062"
+                }
+            ],
+            "overall_sentiment_score": 0.097573,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSW",
+                    "relevance_score": "0.327072",
+                    "ticker_sentiment_score": "0.037851",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.133097",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Ross Gerber Demands $10K Refund If Tesla's New FSD Doesn't Work 'Unsupervised'—Says Google Has 'Solved' Autonomy With Waymo",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-demands-10k-refund-213040310.html",
+            "time_published": "20260410T213000",
+            "authors": [
+                "Badar Shaikh"
+            ],
+            "summary": "Investor Ross Gerber stated that Tesla Inc. should refund customers $10,000 if its new Full Self-Driving (FSD) v14.3 update doesn't work unsupervised, expressing that customers have waited long enough. He also praised Google's Waymo, claiming it has \"solved\" autonomy and drives better than humans. Meanwhile, Elon Musk continues to defend FSD, and the NHTSA's investigation into the system is ongoing.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/EIJEKhvKRUMCKhtvTWFinA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTE5NDtoPTQ4/https://s.yimg.com/os/creatr-uploaded-images/2020-11/f4b4e310-2b77-11eb-afee-ca1478f0e9ef",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.946987"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.838574"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.749921"
+                }
+            ],
+            "overall_sentiment_score": 0.135904,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.906842",
+                    "ticker_sentiment_score": "-0.209801",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.743145",
+                    "ticker_sentiment_score": "0.449969",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Tesla's self-driving software gets Dutch go-ahead, in boost for EU ambitions",
+            "url": "https://www.reuters.com/business/teslas-self-driving-software-gets-dutch-go-ahead-boost-eu-ambitions-2026-04-10/",
+            "time_published": "20260410T211519",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Tesla's driver assistance software, which handles most driving tasks on highways and city streets under human supervision, has received regulatory approval from the Dutch vehicle authority, marking its first approval in Europe. This decision could facilitate the software's acceptance by other European authorities. The full self-driving software is already available in the U.S.",
+            "banner_image": "https://www.reuters.com/resizer/v2/Z5WEACZMIVIDDNGETI7TO2N5BQ.jpg?auth=60a0718f61ac8bdafb0be52368aba75178189a4e07856b2425dca07fccad5065&width=1920&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.827895"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.714536"
+                }
+            ],
+            "overall_sentiment_score": 0.449791,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.413163",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Starwood Property Trust (STWD) Short Interest & Short Float | Updated Apr 2026",
+            "url": "https://www.marketbeat.com/stocks/NYSE/STWD/short-interest/",
+            "time_published": "20260410T203954",
+            "authors": [],
+            "summary": "As of March 31, 2026, Starwood Property Trust (STWD) had a short interest of 14.12 million shares, representing 4.04% of its public float, which is a 15.65% increase from the previous report. The short interest ratio stands at 3.9 days to cover. This indicates a moderate level of bearish sentiment, with competitors in the finance sector showing similar or slightly higher short interest percentages.",
+            "banner_image": "https://www.marketbeat.com/logos/thumbnail/starwood-property-trust-inc-logo.jpg?v=20240426111241",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": -0.142828,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "STWD",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.213174",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CRM",
+                    "relevance_score": "0.630416",
+                    "ticker_sentiment_score": "-0.142491",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "0.635940",
+                    "ticker_sentiment_score": "-0.103535",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.647877",
+                    "ticker_sentiment_score": "-0.115659",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BLK",
+                    "relevance_score": "0.642572",
+                    "ticker_sentiment_score": "-0.102354",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "PSNY Achieves Strong Retail Sales in Q1: Reasons to Consider Keeping the Stock",
+            "url": "https://www.bitget.com/news/detail/12560605357142",
+            "time_published": "20260410T194800",
+            "authors": [
+                "101 finance"
+            ],
+            "summary": "Polestar Automotive Holding (PSNY) saw a 7% year-over-year increase in retail sales in Q1 2026, delivering 13,126 vehicles, driven by expanding its retail network. The company plans further expansion, new model introductions, and has secured significant capital for growth. However, it faces intense competition in the EV market and risks associated with its dependence on Chinese manufacturing.",
+            "banner_image": null,
+            "source": "Bitget",
+            "category_within_source": "General",
+            "source_domain": "Bitget",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928319"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.847937"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.730242"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.710299"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.606341"
+                }
+            ],
+            "overall_sentiment_score": 0.04719,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PSNY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.117144",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.643002",
+                    "ticker_sentiment_score": "-0.128448",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Morgan Stanley Has Mostly Positive Outlook On Tesla FSD V15",
+            "url": "https://www.forbes.com/sites/brookecrothers/2026/04/10/morgan-stanley-has-mostly-positive-outlook-on-tesla-fsd-v15/",
+            "time_published": "20260410T183003",
+            "authors": [
+                "Brooke Crothers"
+            ],
+            "summary": "Morgan Stanley released a research note on Tesla's Full Self-Driving (FSD) Version 15, expressing a mostly positive outlook despite some caveats. The firm believes the upcoming FSD V15, with expanded model parameters and improved data collection, will be crucial for unlocking unsupervised autonomy and supporting the stock's valuation, especially as Tesla approaches 10 billion FSD miles. While acknowledging a slower-than-expected Robotaxi rollout, Morgan Stanley remains optimistic that Tesla will demonstrate progress in scaling unsupervised autonomous driving capabilities throughout 2026.",
+            "banner_image": "https://imageio.forbes.com/specials-images/imageserve/69d92dde9952dc81c94ce01c/Tesla-Robotaxi---Photo-Illustration/0x0.jpg?width=960",
+            "source": "Forbes",
+            "category_within_source": "General",
+            "source_domain": "Forbes",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.807350"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.705737"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.610425"
+                }
+            ],
+            "overall_sentiment_score": 0.179184,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.938370",
+                    "ticker_sentiment_score": "0.115367",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.926239",
+                    "ticker_sentiment_score": "0.240350",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Lucid Stock Hits Another Record Low Amid Gravity Issues, Uber Deal Silence",
+            "url": "https://eletric-vehicles.com/lucid/lucid-stock-hits-another-record-low-amid-gravity-issues-uber-deal-silence/",
+            "time_published": "20260410T170948",
+            "authors": [
+                "Matilde Alves"
+            ],
+            "summary": "Shares of Lucid Motors fell to a new all-time low of $8.60, primarily driven by company-specific issues such as a lack of updates on an expanded Uber deal and a recall of Gravity SUVs due to a seatbelt defect. The stock has plummeted nearly 20% since the start of 2026 and over 98% from its 2021 high. Despite these challenges, the company reports $4.6 billion in liquidity, sufficient to fund operations into the first half of 2027, and continues to receive significant backing from Saudi Arabia's Public Investment Fund.",
+            "banner_image": "https://i0.wp.com/eletric-vehicles.com/wp-content/uploads/2026/04/HDPLYUGXcAI6vQB.jpeg?resize=1600%2C900&ssl=1",
+            "source": "Electric Vehicles",
+            "category_within_source": "General",
+            "source_domain": "Electric Vehicles",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.944747"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.803627"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.621738"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.903689"
+                }
+            ],
+            "overall_sentiment_score": -0.356381,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LCID",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.602403",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "UBER",
+                    "relevance_score": "0.733392",
+                    "ticker_sentiment_score": "-0.144530",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.635059",
+                    "ticker_sentiment_score": "-0.338713",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Teradyne Inc. stock (US8807701029): Is semiconductor test demand strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/ueberblick/teradyne-inc-stock-us8807701029-is-semiconductor-test-demand-strong/69119345",
+            "time_published": "20260410T163837",
+            "authors": [
+                "Rebecca Harlan"
+            ],
+            "summary": "The article analyzes Teradyne Inc.'s position in the semiconductor industry, highlighting its role in testing chips for AI and automotive sectors. It emphasizes the company's business model, product relevance for U.S. investors, competitive advantages, and risks. The piece suggests Teradyne is a strong play on the American tech resurgence and CHIPS Act benefits, offering leveraged exposure to the semiconductor boom.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405056_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.934203"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.714591"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.605483"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.613299"
+                }
+            ],
+            "overall_sentiment_score": 0.337819,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TER",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.452730",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.616030",
+                    "ticker_sentiment_score": "0.340629",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.626665",
+                    "ticker_sentiment_score": "0.342291",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.581276",
+                    "ticker_sentiment_score": "0.206563",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Teradyne Inc. stock (US8807701029): Is semiconductor test demand strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/teradyne-inc-stock-us8807701029-is-semiconductor-test-demand-strong/69119345",
+            "time_published": "20260410T163200",
+            "authors": [
+                "Rebecca Harlan"
+            ],
+            "summary": "Teradyne Inc. is positioned to benefit from surging demand for semiconductor testing driven by AI and automotive chips. The company's automated test equipment is crucial for ensuring the quality of chips from leading U.S. manufacturers like Nvidia and Intel. Teradyne's diversified business, including semiconductor testing, system testing for defense, and robotics, provides stability and aligns with U.S. tech priorities and reshoring efforts.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405056_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.934530"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.815771"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.749559"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.632892"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.605961"
+                }
+            ],
+            "overall_sentiment_score": 0.326018,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TER",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.455848",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.627472",
+                    "ticker_sentiment_score": "0.338938",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.610418",
+                    "ticker_sentiment_score": "0.349492",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.571206",
+                    "ticker_sentiment_score": "0.269880",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.563397",
+                    "ticker_sentiment_score": "0.259742",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Cummins Inc. stock (US2310211063): Does its engine innovation edge still drive U.S. investor value?",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/cummins-inc-stock-us2310211063-does-its-engine-innovation-edge-still/69119269",
+            "time_published": "20260410T161917",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Cummins Inc. faces a crucial balancing act between its traditional diesel engine dominance and its pivot towards electrification and hydrogen solutions as U.S. infrastructure spending surges. For American investors, the company's ability to innovate in zero-emission technologies while maintaining its legacy strength will determine its long-term value, navigating evolving EPA standards and competitive pressures. The article explores Cummins' core business, strategic shifts, investor relevance, competitive landscape, analyst views, and key risks.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2404998_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.737528"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.922313"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.833497"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.645894"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.735211"
+                }
+            ],
+            "overall_sentiment_score": 0.212559,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CMI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.181118",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "UPS",
+                    "relevance_score": "0.633972",
+                    "ticker_sentiment_score": "0.343635",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FDX",
+                    "relevance_score": "0.644608",
+                    "ticker_sentiment_score": "0.305731",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PCAR",
+                    "relevance_score": "0.572275",
+                    "ticker_sentiment_score": "0.235961",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.576492",
+                    "ticker_sentiment_score": "-0.132869",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Google Just Tapped Intel for a Massive AI Infrastructure Play",
+            "url": "https://www.inc.com/moses-jeanfrancois/google-just-tapped-intel-for-a-massive-ai-infrastructure-play/91329368",
+            "time_published": "20260410T160753",
+            "authors": [
+                "MOSES JEANFRANCOIS"
+            ],
+            "summary": "Intel is expanding its partnership with Google to advance the use of AI-focused CPUs in its infrastructure, following a recent collaboration with Elon Musk’s Terafab project. This move addresses the growing demand for general-purpose CPU chips for deploying AI models and reflects Intel's strategy to become an AI giant by providing flexible and efficient hardware solutions. For Google, this partnership will help accelerate data center tasks and improve efficiency using Intel's latest Xeon 6 chips.",
+            "banner_image": "https://img-cdn.inc.com/image/upload/f_webp,c_fit,w_1920,q_auto/vip/2026/04/intel-google-collaboration-inc.jpg",
+            "source": "Inc.com",
+            "category_within_source": "General",
+            "source_domain": "Inc.com",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.936534"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.728731"
+                }
+            ],
+            "overall_sentiment_score": 0.228471,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.488670",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.888266",
+                    "ticker_sentiment_score": "0.264176",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.633417",
+                    "ticker_sentiment_score": "0.146334",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.585204",
+                    "ticker_sentiment_score": "0.140713",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "KB Home joins California exodus, shifts HQ from LA to Phoenix metro",
+            "url": "https://therealdeal.com/la/2026/04/10/kb-home-headquarters-to-move-from-los-angeles-to-phoenix/",
+            "time_published": "20260410T154005",
+            "authors": [
+                "TRD Staff"
+            ],
+            "summary": "KB Home, a seminal Southern California home builder, is relocating its corporate headquarters from Los Angeles to Tempe, Arizona, by spring 2027. This move is driven by the desire to lower costs and leverage Arizona's business-friendly environment, positioning KB Home for greater long-term profitability and growth. The company joins a growing list of corporations moving their headquarters out of California to the Phoenix metro area, which has become a significant hub for corporate relocations.",
+            "banner_image": "https://static.therealdeal.com/wp-content/uploads/2026/04/KB-Home-Headquarters-to-Move-From-Los-Angeles-to-Phoenix--50x33.jpg",
+            "source": "The Real Deal",
+            "category_within_source": "General",
+            "source_domain": "The Real Deal",
+            "topics": [
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.939701"
+                }
+            ],
+            "overall_sentiment_score": 0.274056,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "KBH",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.435470",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.621640",
+                    "ticker_sentiment_score": "0.233029",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CBRE",
+                    "relevance_score": "0.633952",
+                    "ticker_sentiment_score": "0.207485",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.647504",
+                    "ticker_sentiment_score": "0.224367",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.600770",
+                    "ticker_sentiment_score": "0.240764",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "What Drove Tesla Germany's 315% Y/Y Surge in March Registrations?",
+            "url": "https://sg.finance.yahoo.com/news/drove-tesla-germanys-315-y-145500547.html",
+            "time_published": "20260410T150840",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Tesla, Inc. saw a significant rebound in Germany's auto market in March 2026, with new registrations surging 315.1% year over year to 9,252 units, marking its strongest March ever in the country. This performance accounted for 72% of Tesla’s total first-quarter registrations in Germany, which reached 12,829 vehicles, up 160% year over year. The strong growth occurred despite increasing competition, including from BYD Company Limited, whose registrations also climbed significantly.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/Qv0MBb59ODnEjFUVEDOeVQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNjtoPTQ4/https://s.yimg.com/os/creatr-uploaded-images/2020-11/3bc15d30-250e-11eb-bffb-472fe5eb11fe",
+            "source": "Yahoo Finance Singapore",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance Singapore",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.947924"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.915038"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.722845"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.603706"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.624752"
+                }
+            ],
+            "overall_sentiment_score": 0.64802,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.950394",
+                    "ticker_sentiment_score": "0.608332",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Elon Musk Says Tesla Model S, Model X Inventory Nearly Over—YouTuber JerryRigEverything Calls It 'Going Out Of Business' Sale",
+            "url": "https://uk.finance.yahoo.com/news/elon-musk-says-tesla-model-180115184.html",
+            "time_published": "20260410T150100",
+            "authors": [
+                "Badar Shaikh"
+            ],
+            "summary": "Elon Musk announced that inventory for the Tesla Model S and Model X is nearly depleted, urging customers to order soon. This news prompted YouTuber JerryRigEverything to sarcastically label it a \"Tesla going out of business sale,\" given Tesla's recent decision to end production of these models to focus on AI and robotics. The Fremont factory, which previously produced these vehicles, will now manufacture the Optimus humanoid robot.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/ctr58rdSjcX8NrsftQOnSA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MA--/https://media.zenfs.com/en/Benzinga/d57e8b607a5e95ab0e1cd2f37489b39d",
+            "source": "Yahoo Finance UK",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance UK",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927722"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.824821"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.738378"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.618688"
+                }
+            ],
+            "overall_sentiment_score": -0.197638,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.166987",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Tesla’s 25% Sell-Off",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-25-sell-off-144105238.html",
+            "time_published": "20260410T144045",
+            "authors": [
+                "Douglas A. McIntyre"
+            ],
+            "summary": "Tesla's stock has dropped 24% this year, underperforming even Microsoft, due to weak Q1 car sales and concerns about demand. Despite CEO Elon Musk's efforts to position Tesla as an AI and robotics company with autonomous vehicles and the Optimus humanoid robot, the market still views it primarily as a car company facing tough competition and inventory issues. The article suggests that investors are not convinced by Musk's broader vision, leading to the sell-off.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/N9aWx5FQJX09bde9.D0TLw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTQ4O2g9NDg-/https://s.yimg.com/os/creatr-uploaded-images/2025-10/4c1b1d40-ab89-11f0-8fcd-756508880954",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.943409"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.834583"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.742129"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.700768"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.648707"
+                }
+            ],
+            "overall_sentiment_score": -0.236955,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.629066",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.601075",
+                    "ticker_sentiment_score": "-0.424318",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.629366",
+                    "ticker_sentiment_score": "0.310922",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SPDR Dow Jones Industrial Average ETF Analysis",
+            "url": "https://www.investing.com/etfs/diamonds-trust-opinion/203",
+            "time_published": "20260410T143945",
+            "authors": [],
+            "summary": "This page provides an analysis overview for the SPDR Dow Jones Industrial Average ETF (DIA), including its real-time and after-hours trading data, daily and 52-week price ranges, and a snapshot of current market indices and commodity prices. It also features market movers, top-performing stocks, and AI-powered investment strategies.",
+            "banner_image": null,
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.938613"
+                }
+            ],
+            "overall_sentiment_score": 0.239336,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DIA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.035321",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.645003",
+                    "ticker_sentiment_score": "0.328473",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.586332",
+                    "ticker_sentiment_score": "0.346981",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.588688",
+                    "ticker_sentiment_score": "0.296808",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Tesla Plummets into 8th Consecutive Week of Losses as JPMorgan Warns of 60% Downside",
+            "url": "https://markets.financialcontent.com/stocks/article/marketminute-2026-4-10-tesla-plummets-into-8th-consecutive-week-of-losses-as-jpmorgan-warns-of-60-downside",
+            "time_published": "20260410T141200",
+            "authors": [
+                "MarketMinute"
+            ],
+            "summary": "Tesla's stock has entered its eighth consecutive week of losses, driven by record unsold inventory, cooling demand, and the expiration of federal EV tax credits. JPMorgan Chase reiterated an \"Underweight\" rating with a $145 price target, citing a 60% potential downside due to the disconnect between Tesla's production and actual consumer demand, alongside skepticism about its AI projects. Competitors like BYD and Rivian are gaining market share, while Tesla faces regulatory hurdles for its \"Tesla Network\" and a critical decision on its future market strategy.",
+            "banner_image": "https://marketminute.ghost.io/content/images/size/w1200/2026/04/fde36c91-01e7-4924-83f9-9667d47589ca.png",
+            "source": "FinancialContent",
+            "category_within_source": "General",
+            "source_domain": "FinancialContent",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.912571"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.926829"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.925427"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.844844"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.729802"
+                }
+            ],
+            "overall_sentiment_score": -0.307888,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.422562",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.718076",
+                    "ticker_sentiment_score": "-0.326327",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "F",
+                    "relevance_score": "0.646625",
+                    "ticker_sentiment_score": "-0.128096",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Cirrus Logic and AeroVironment have been featured as Zacks Bull and Bear of the Day",
+            "url": "https://www.bitget.com/amp/news/detail/12560605356270",
+            "time_published": "20260410T140950",
+            "authors": [
+                "101 finance Press Release"
+            ],
+            "summary": "Zacks Equity Research has identified Cirrus Logic (CRUS) as its Bull of the Day due to strong fundamentals, consistent earnings beats, and favorable technical trends in the semiconductor sector. Conversely, AeroVironment (AVAV) is named the Bear of the Day due to fierce competition, reliance on government contracts, gross margin erosion, and missed earnings expectations. The report also highlights Intel Corp. (INTC) as a strong buy, citing its rebound through strategic partnerships and technical strength, particularly with the Terafab project.",
+            "banner_image": null,
+            "source": "Bitget",
+            "category_within_source": "General",
+            "source_domain": "Bitget",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.935349"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.837273"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.816420"
+                }
+            ],
+            "overall_sentiment_score": 0.509057,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRUS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.743200",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.861699",
+                    "ticker_sentiment_score": "0.749579",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.614267",
+                    "ticker_sentiment_score": "0.345489",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.582191",
+                    "ticker_sentiment_score": "0.253565",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Cirrus Logic and AeroVironment have been highlighted as Zacks Bull and Bear of the Day",
+            "url": "https://www.tradingview.com/news/zacks:a7d60d749094b:0-cirrus-logic-and-aerovironment-have-been-highlighted-as-zacks-bull-and-bear-of-the-day/",
+            "time_published": "20260410T130950",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Zacks Equity Research has named Cirrus Logic (CRUS) as its Bull of the Day due to its strong performance, expanding markets in semiconductors, consistent earnings beats, and positive technical indicators. Conversely, AeroVironment (AVAV) has been identified as the Bear of the Day, facing challenges from intense competition, government dependence, margin erosion, and a history of missed earnings. The article also includes analysis on Intel Corp. (INTC), highlighting its recent surge due to a partnership with Elon Musk's Terafab project and strategic financial moves.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.921501"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.849205"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.734123"
+                }
+            ],
+            "overall_sentiment_score": 0.431162,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRUS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.507344",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.855110",
+                    "ticker_sentiment_score": "0.492038",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.690685",
+                    "ticker_sentiment_score": "0.342514",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.617252",
+                    "ticker_sentiment_score": "0.313609",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "WeRide’s Founder Isn't Worried About New Robotaxi Players",
+            "url": "https://www.yicaiglobal.com/news/werides-founder-isnt-worried-about-new-players-in-robotaxi-industry",
+            "time_published": "20260410T110945",
+            "authors": [
+                "Huang Lin"
+            ],
+            "summary": "Tony Han, CEO of WeRide, expressed confidence in his company's position despite new robotaxi market entrants, stating that real competition requires a fleet of at least 100 autonomous taxis operating safely for six months. He downplayed concerns about automakers entering the market due to the significant leap from Level-2 to Level-4 autonomous driving and WeRide's nine years of experience. WeRide is also aggressively expanding overseas, with services in over 40 cities across 12 countries, and aims for continued expansion in Europe and the Middle East, where profitability has already been achieved.",
+            "banner_image": "https://img.yicaiglobal.com/src/image/2026/04/116540714574533.jpg",
+            "source": "Yicai Global",
+            "category_within_source": "General",
+            "source_domain": "Yicai Global",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.946400"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.644775"
+                }
+            ],
+            "overall_sentiment_score": 0.095241,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WRD",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.478608",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.739999",
+                    "ticker_sentiment_score": "0.134603",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GM",
+                    "relevance_score": "0.608696",
+                    "ticker_sentiment_score": "-0.437977",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "The 2026 Honda Accord Hybrid Makes You Want to Skip an SUV: Review",
+            "url": "https://www.cars.com/articles/the-2026-honda-accord-hybrid-makes-you-want-to-skip-an-suv-review-522958/",
+            "time_published": "20260410T110332",
+            "authors": [
+                "Conner Golden"
+            ],
+            "summary": "The 2026 Honda Accord Hybrid offers impressive efficiency and comfort, making it a compelling alternative to SUVs. Reviewer Conner Golden praised its smooth hybrid powertrain and fantastic fuel economy, averaging 38 mpg over 900 miles. While it lacks AWD, its ride quality, handling, and interior refinement surpass many competitors, including the Toyota Camry and some crossover-style SUVs.",
+            "banner_image": "https://images.cars.com/cldstatic/wp-content/uploads/honda-accord-hybrid-2026-01-exterior-front-angle-scaled.jpg",
+            "source": "Cars.com",
+            "category_within_source": "General",
+            "source_domain": "Cars.com",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.921403"
+                }
+            ],
+            "overall_sentiment_score": 0.233776,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CARS",
+                    "relevance_score": "0.342595",
+                    "ticker_sentiment_score": "0.006291",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "F",
+                    "relevance_score": "0.746217",
+                    "ticker_sentiment_score": "0.324915",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GM",
+                    "relevance_score": "0.644030",
+                    "ticker_sentiment_score": "0.344178",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.559061",
+                    "ticker_sentiment_score": "0.245747",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Electric Vehicles Today - Lotus Tech Pioneers Innovative Growth With Strategic Advances",
+            "url": "https://simplywall.st/stocks/us/automobiles/nasdaq-tsla/tesla/news/electric-vehicles-today-lotus-tech-pioneers-innovative-growt",
+            "time_published": "20260410T100943",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Lotus Technology Inc. has shown significant growth in the EV sector, reporting improved gross margins, reduced operating losses, and a 69% increase in service revenues in 2025, largely due to cost optimization and the introduction of its For Me PHEV. The article also touches on the performance of other EV stocks like Sunwoda ElectronicLtd and NIO, emphasizing the dynamic and competitive nature of the electric vehicle market. It highlights the sector's ongoing innovation and the companies' efforts to enhance financial performance amid rising global demand.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/1txW1Rnk3fUjh2FW939y6e/a1bb305c92d46eae2c7f925893392fdd/avatar-v2.png?w=64&h=64&q=90&fit=fill&f=top",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.906009"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.847233"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.940417"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.724083"
+                }
+            ],
+            "overall_sentiment_score": 0.091656,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LOT",
+                    "relevance_score": "0.312520",
+                    "ticker_sentiment_score": "0.002653",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.700474",
+                    "ticker_sentiment_score": "0.197182",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GM",
+                    "relevance_score": "0.567192",
+                    "ticker_sentiment_score": "0.018689",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "F",
+                    "relevance_score": "0.574847",
+                    "ticker_sentiment_score": "0.008022",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "$Tesla (TSLA.US)$ $Direxion Daily TSLA Bull 2X Shares (TSLL.US)$ can't be greedy, fast in fast out 🫰🏻",
+            "url": "https://www.moomoo.com/community/feed/tesla-tsla-us-direxion-daily-tsla-bull-2x-shares-tsll-116379471183878?chain_id=Name1K9-3FXPhg.1kthf0g&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2F07766-HK%22%7D",
+            "time_published": "20260410T083924",
+            "authors": [],
+            "summary": "The article's title suggests a trading strategy for Tesla stock and Direxion Daily TSLA Bull 2X Shares, indicating that investors should avoid greed and employ a \"fast in, fast out\" approach. This implies short-term trading with quick entries and exits. The content itself is brief and serves as a discussion prompt within the moomoo community, reinforcing the idea of wise investment.",
+            "banner_image": "https://sgsnsimg.moomoo.com/sns_client_feed/104324130/20260410/1775809801508-random773-104324130-android-compress.jpg/bigmoo",
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.932397"
+                }
+            ],
+            "overall_sentiment_score": 0.123577,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.133279",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.943031",
+                    "ticker_sentiment_score": "0.108712",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "TD Synnex (SNX) president Murphy sells $605k in common stock",
+            "url": "https://www.investing.com/news/insider-trading-news/td-synnex-snx-president-murphy-sells-605k-in-common-stock-93CH-4606859",
+            "time_published": "20260410T074018",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "Miriam Anne Murphy, President, Europe at TD Synnex CORP, sold 3,025 shares of common stock for $605,423 on April 9, 2026. This transaction occurred as the stock reached near its 52-week high after a 90% return over the past year. Analysts remain positive on TD Synnex, with RBC Capital and Raymond James increasing price targets following exceeding Q1 2026 financial results.",
+            "banner_image": "https://i-invdn-com.investing.com/news/international_newspapers_69x52._800x533_L_1419494241.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.901969"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.840184"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.714875"
+                }
+            ],
+            "overall_sentiment_score": 0.073535,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNX",
+                    "relevance_score": "0.960861",
+                    "ticker_sentiment_score": "-0.140204",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.624779",
+                    "ticker_sentiment_score": "0.107588",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.594674",
+                    "ticker_sentiment_score": "0.121682",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.550713",
+                    "ticker_sentiment_score": "0.100859",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.565063",
+                    "ticker_sentiment_score": "0.119853",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Tesla Mulls Developing Affordable, Compact EV Amid Sales Revival: Report",
+            "url": "https://www.benzinga.com/markets/tech/26/04/51725521/tesla-mulls-developing-affordable-compact-ev-amid-sales-revival-report",
+            "time_published": "20260410T070837",
+            "authors": [
+                "Badar Shaikh"
+            ],
+            "summary": "Tesla is reportedly considering developing an affordable, compact electric vehicle, signaling a potential shift back to human-driven cars and an expansion of its product line. This comesamid recent sales shortfalls and the apparent discontinuation of the Model S and Model X, with the company also working on a \"Cybercab\" model. The new compact EV could be produced in China and priced below the Model 3 to boost sales.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2026/04/09/New-York--Usa--20-Mar-2025-Selective-Foc.jpeg?quality=85&auto=webp&width=850",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.804084"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.848535"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.624405"
+                }
+            ],
+            "overall_sentiment_score": 0.224401,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.238242",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Direxion Daily TSLA Bull 2X Shares (TSLL) stock price, news, quote and history",
+            "url": "https://au.finance.yahoo.com/quote/TSLL/",
+            "time_published": "20260410T054049",
+            "authors": [],
+            "summary": "This article provides detailed financial information for the Direxion Daily TSLA Bull 2X Shares (TSLL) ETF, including its current stock price, performance metrics, and an overview of its investment strategy. It highlights the fund's leveraged exposure to Tesla (TSLA) stock and lists key financial data such as net assets, inception date, and trailing returns. The page also includes related tickers and a section for recent news.",
+            "banner_image": null,
+            "source": "Yahoo Finance Australia",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance Australia",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.945488"
+                }
+            ],
+            "overall_sentiment_score": 0.106038,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.119345",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.849606",
+                    "ticker_sentiment_score": "0.114476",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Is It Time To Reassess General Motors (GM) After Its 77% One Year Surge?",
+            "url": "https://simplywall.st/stocks/us/automobiles/nyse-gm/general-motors/news/is-it-time-to-reassess-general-motors-gm-after-its-77-one-ye",
+            "time_published": "20260410T052937",
+            "authors": [
+                "Simply Wall St",
+                "Bailey Pemberton"
+            ],
+            "summary": "General Motors (GM) has seen a 77.2% return over the last year, prompting a reassessment of its current share price. A Discounted Cash Flow (DCF) analysis suggests the stock is 36.2% undervalued, while its Current P/E of 21.8x is below Simply Wall St's \"Fair Ratio\" of 25.7x, reinforcing an undervalued sentiment. The article presents bullish and bearish narratives for GM, with bull case fair value at US$79.46 and bear case at US$41.79.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/6YVpCWgrk0c9DenG6UgW8m/d79e37d527c71a95e08b9ce1071ba986/Image_from_iOS.jpg?fit=thumb&w=64&h=64",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.907054"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.849947"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.734020"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.621690"
+                }
+            ],
+            "overall_sentiment_score": 0.173175,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.334826",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.626317",
+                    "ticker_sentiment_score": "0.116903",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "F",
+                    "relevance_score": "0.614573",
+                    "ticker_sentiment_score": "0.119935",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Gary Black Says Tesla's 8-Week Slide Driven By 'Disappointing' Deliveries, Robotaxi Doubts: 'EVs Still Comprise 70%...'",
+            "url": "https://www.benzinga.com/markets/tech/26/04/51747775/gary-black-teslas-decline-disappointing-deliveries-robotaxi-doubts",
+            "time_published": "20260410T043846",
+            "authors": [
+                "Badar Shaikh"
+            ],
+            "summary": "Investor Gary Black attributes Tesla's eight-week stock slide to \"disappointing\" first-quarter delivery figures and overzealous investor expectations for its robotaxi business. Black emphasizes that electric vehicles still account for 70% of Tesla's profits and criticizes the company's marketing strategy for Full Self-Driving (FSD). Additionally, the article notes a significant surplus of unsold Tesla vehicles, alongside news of two new models in development.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2026/04/10/Close-Up-Of-Large-Red-Sign-With-White-Te.jpeg?quality=85&auto=webp&width=850",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.902426"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.925043"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.806629"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.710376"
+                }
+            ],
+            "overall_sentiment_score": -0.053892,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.445501",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.606318",
+                    "ticker_sentiment_score": "0.141193",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.629722",
+                    "ticker_sentiment_score": "0.140932",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.646078",
+                    "ticker_sentiment_score": "0.118970",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Amazon: Could Globalstar Be the Missing Spark the Stock Needs?",
+            "url": "https://m.investing.com/analysis/amazon-could-globalstar-be-the-missing-spark-the-stock-needs-200678164?ampMode=1",
+            "time_published": "20260410T023931",
+            "authors": [
+                "MarketBeat.com"
+            ],
+            "summary": "Amazon's stock has stagnated over the past year, underperforming the S&P 500, due to concerns about rising AI-related capital expenditure. Reports suggest Amazon is negotiating to acquire satellite communications company Globalstar for $9 billion, an acquisition that could provide the needed catalyst for Amazon's stock. This move could accelerate Amazon's satellite internet ambitions (Project Kuiper) against competitors like Starlink and shift the investor narrative towards long-term diversified growth.",
+            "banner_image": "https://i-invdn-com.investing.com/msite/img/install_apps/mobile-icon-banner.svg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.922787"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.839821"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.748820"
+                }
+            ],
+            "overall_sentiment_score": 0.05787,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GSAT",
+                    "relevance_score": "0.980364",
+                    "ticker_sentiment_score": "-0.102410",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.908220",
+                    "ticker_sentiment_score": "0.272434",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.618201",
+                    "ticker_sentiment_score": "0.019456",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DIS",
+                    "relevance_score": "0.565384",
+                    "ticker_sentiment_score": "0.016604",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.567988",
+                    "ticker_sentiment_score": "0.014721",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "China sales for Toyota, Honda drop in March as gas-powered vehicles struggle",
+            "url": "https://asianews.network/china-sales-for-toyota-honda-drop-in-march-as-gas-powered-vehicles-struggle/",
+            "time_published": "20260410T011028",
+            "authors": [
+                "Ryosuke Terunuma"
+            ],
+            "summary": "Toyota and Honda experienced a decline in new vehicle sales in China in March, primarily due to struggles in the gasoline-powered vehicle segment. Rising gasoline prices are steering consumers away from traditional internal combustion engine cars, impacting Japanese manufacturers who have a strong presence in this market. While electrified models saw some gains, they couldn't offset the significant drop in gasoline vehicle sales, particularly affecting Honda, which has a higher proportion of gas-powered offerings.",
+            "banner_image": null,
+            "source": "Asia News Network",
+            "category_within_source": "General",
+            "source_domain": "Asia News Network",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.941711"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.806899"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.937817"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.744398"
+                }
+            ],
+            "overall_sentiment_score": -0.343674,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.412450",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "GM",
+                    "relevance_score": "0.644099",
+                    "ticker_sentiment_score": "-0.312755",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.613428",
+                    "ticker_sentiment_score": "-0.221356",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "F",
+                    "relevance_score": "0.605548",
+                    "ticker_sentiment_score": "-0.342696",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Cathie Wood Doubles Down On Tesla Amid 60% Downside Warning: Ark Adds Another $11.4 Million Worth Of TSLA",
+            "url": "https://www.benzinga.com/etfs/broad-u-s-equity-etfs/26/04/51722253/cathie-wood-doubles-down-on-tesla-amid-60-downside-warning-ark-adds-another-11-4-million-worth-of-tsla-stock",
+            "time_published": "20260410T010832",
+            "authors": [
+                "Shivdeep Dhaliwal"
+            ],
+            "summary": "Cathie Wood's Ark Invest has continued to invest heavily in Tesla (TSLA), purchasing an additional $11.4 million worth of shares, bringing this week's total to $27.8 million. This comes despite a JPMorgan analyst's warning of a potential 60% downside due to increasing unsold vehicle inventory. Ark Invest maintains its long-term bullish outlook on Tesla, reinforced by a recent favorable regulatory decision.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2026/04/08/Tesla.jpeg?quality=85&auto=webp&width=850",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.926870"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.823884"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.641960"
+                }
+            ],
+            "overall_sentiment_score": -0.124495,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.151286",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Intel Pivots from ‘Dead Money’ to ‘Hot Stock’: Should You Too Buy INTC Stock Here?",
+            "url": "https://www.barchart.com/story/news/1227317/intel-pivots-from-dead-money-to-hot-stock-should-you-too-buy-intc-stock-here",
+            "time_published": "20260410T010753",
+            "authors": [
+                "Mohit Oberoi"
+            ],
+            "summary": "Intel (INTC) stock has undergone a significant turnaround, rallying sharply after a dismal 2024. The company's resurgence is attributed to strategic investments from SoftBank and Nvidia, U.S. government equity conversion, and crucial partnerships like joining Elon Musk's \"Terafab\" project for AI chip development. Despite appearing overvalued by some metrics due to current earnings compression, future earnings growth and ongoing foundry deals suggest potential, though analyst sentiment remains largely \"Hold.\"",
+            "banner_image": "https://media.barchart.com/contributors-admin/common-images/images/S%26P%20500%20Companies/Technology%20(names%20A%20-%20I)/Intel%20Corp_%20badge%20holder-by%20hasrul_rais%20via%20Shutterstock.jpg",
+            "source": "Barchart.com",
+            "category_within_source": "General",
+            "source_domain": "Barchart.com",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.944323"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.834375"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.742587"
+                }
+            ],
+            "overall_sentiment_score": 0.347936,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.401857",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.625202",
+                    "ticker_sentiment_score": "0.365664",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.637907",
+                    "ticker_sentiment_score": "0.322500",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.593719",
+                    "ticker_sentiment_score": "0.297627",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Bilibili (BILI) is Among the 7 Best Strong Buy Asian Stocks to Invest In",
+            "url": "https://www.insidermonkey.com/blog/bilibili-bili-is-among-the-7-best-strong-buy-asian-stocks-to-invest-in-1735100/?amp=1",
+            "time_published": "20260409T223918",
+            "authors": [
+                "Jeff Lewis"
+            ],
+            "summary": "Bilibili Inc. (NASDAQ:BILI) has been upgraded by Citi and JPMorgan analysts, who see strong potential despite recent stock pullbacks. The company reported improved Q4 adjusted EPS and revenue, with user engagement and advertising revenue driven by AI investments. Analysts believe Bilibili is a \"solid profit compounder\" with sustained growth prospects.",
+            "banner_image": "https://www.insidermonkey.com/templates/dark/vector/resources-2.svg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.908400"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.846881"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.730550"
+                }
+            ],
+            "overall_sentiment_score": 0.184639,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BILI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.431999",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.614976",
+                    "ticker_sentiment_score": "0.111699",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.621659",
+                    "ticker_sentiment_score": "0.128944",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.622106",
+                    "ticker_sentiment_score": "0.111728",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.608745",
+                    "ticker_sentiment_score": "0.143404",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "NASCAR Cup Series: Mark Martin reveals Ford spending gap vs Toyota and Chevrolet",
+            "url": "https://heavy.com/sports/nascar/nascar-cup-series-mark-martin-ford-tight-with-the-purse-toyota-driver-development/",
+            "time_published": "20260409T223739",
+            "authors": [
+                "Dogli Wilberforce"
+            ],
+            "summary": "NASCAR Hall of Famer Mark Martin discussed the differing approaches to spending and driver development among Ford, Toyota, and Chevrolet. He characterized Ford as \"super tight with the purse\" and focused primarily on direct team support, while praising Toyota's \"spectacular\" broad driver development program. Chevrolet, in contrast, uses a more targeted strategy, investing heavily in selected promising drivers like Tristan McKee.",
+            "banner_image": "https://heavy.com/wp-content/uploads/2025/09/GettyImages-534861080-e1757493611594.jpg?quality=65&strip=all&w=780",
+            "source": "Heavy.com",
+            "category_within_source": "General",
+            "source_domain": "Heavy.com",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.839261"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.613036"
+                }
+            ],
+            "overall_sentiment_score": -0.102384,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "F",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.216090",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "GM",
+                    "relevance_score": "0.603764",
+                    "ticker_sentiment_score": "-0.081629",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.554621",
+                    "ticker_sentiment_score": "-0.060306",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trio Petroleum Expands At-The-Market Equity Offering Capacity",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/TPET-A/pressreleases/1231252/trio-petroleum-expands-at-the-market-equity-offering-capacity/",
+            "time_published": "20260409T221002",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "Trio Petroleum Corp. has expanded its at-the-market equity offering capacity, raising the maximum aggregate offering amount from $6.89 million to $22.93 million through a series of amendments. The company has already sold approximately 23.63 million shares for $21.87 million, with an additional $1.06 million remaining available for sale. This strategy helps the Delaware-incorporated company bolster liquidity and support corporate funding needs through incremental share issuance.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.940771"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.745798"
+                }
+            ],
+            "overall_sentiment_score": 0.079831,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TPET",
+                    "relevance_score": "0.919890",
+                    "ticker_sentiment_score": "0.340523",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.643265",
+                    "ticker_sentiment_score": "-0.346472",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.604710",
+                    "ticker_sentiment_score": "0.127993",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "International Seaways Extends Amended Shareholder Rights Plan",
+            "url": "https://www.tipranks.com/news/company-announcements/international-seaways-extends-amended-shareholder-rights-plan",
+            "time_published": "20260409T220928",
+            "authors": [
+                "TipRanks Auto-Generated Newsdesk"
+            ],
+            "summary": "International Seaways (INSW) has extended its shareholder rights plan to April 8, 2029, and increased the purchase price from $50 to $95. This move aims to strengthen the company's defenses against potential unsolicited takeover attempts. An AI analyst has rated INSW as \"Outperform,\" citing attractive valuation and strong cash generation, despite some recent deterioration in revenue and margins.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2023/06/Energy-2-750x406.jpg",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.808783"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.748659"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.605690"
+                }
+            ],
+            "overall_sentiment_score": -0.038837,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "INSW",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.212975",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.600179",
+                    "ticker_sentiment_score": "0.117504",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.627075",
+                    "ticker_sentiment_score": "-0.240121",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.624540",
+                    "ticker_sentiment_score": "-0.204657",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Erayak Power Solution Group Raises US$400,000 via Regulation S Share Placement to Non-U.S. Investors",
+            "url": "https://www.tipranks.com/news/company-announcements/erayak-power-solution-group-raises-us400000-via-regulation-s-share-placement-to-non-u-s-investors",
+            "time_published": "20260409T213859",
+            "authors": [
+                "TipRanks Auto-Generated Newsdesk"
+            ],
+            "summary": "Erayak Power Solution Group Inc. raised US$400,000 through a Regulation S share placement to non-U.S. investors on April 7, 2026. The company sold 5,000,000 Class A ordinary shares at US$0.08 per share, a move that modestly boosts its capital base while slightly diluting existing shareholders. This placement highlights Erayak's strategy of using cross-border private placements and international markets for funding without a full public offering.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2023/06/Industrials-9-750x406.jpg",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.912762"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.831176"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.710978"
+                }
+            ],
+            "overall_sentiment_score": -0.178922,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "RAYA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.108069",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.571169",
+                    "ticker_sentiment_score": "-0.310556",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.610101",
+                    "ticker_sentiment_score": "-0.319979",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "GLJ Research cuts Tesla stock price target citing options market shift",
+            "url": "https://www.investing.com/news/analyst-ratings/glj-research-cuts-tesla-stock-price-target-citing-options-market-shift-93CH-4604097",
+            "time_published": "20260409T210842",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "GLJ Research reiterated a \"Sell\" rating for Tesla Inc. (NASDAQ:TSLA) and maintained a $25.28 price target, significantly below its current trading price of $343.25. The firm attributes Tesla's historical share price elevation to a retail call-buying dependent options market structure that has now broken down in 2026, removing a significant mechanical tailwind. Consequently, GLJ Research anticipates material downside risk as Tesla's valuation re-rates towards fundamentals without the previous options market support.",
+            "banner_image": "https://i-invdn-com.investing.com/news/tesla_x_800x533_L_1411990960.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.905388"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.840267"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.710142"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.621625"
+                }
+            ],
+            "overall_sentiment_score": -0.637493,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.604921",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        }
+    ]
+}

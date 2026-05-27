@@ -1,0 +1,2114 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Is American Airlines Group (AAL) A Value Opportunity After Years Of Share Price Weakness",
+            "url": "https://simplywall.st/stocks/us/transportation/nasdaq-aal/american-airlines-group/news/is-american-airlines-group-aal-a-value-opportunity-after-yea",
+            "time_published": "20260412T213947",
+            "authors": [
+                "Simply Wall St",
+                "Bailey Pemberton"
+            ],
+            "summary": "American Airlines Group (AAL) stock has seen mixed performance recently, with a significant decline over the past five years. A Discounted Cash Flow (DCF) analysis suggests the stock is undervalued by 21.2% at its current price of approximately US$11.32, implying an intrinsic value of around $14.36 per share. However, its Price-to-Earnings (P/E) ratio of 67.34x is significantly higher than both the industry and its peer average, suggesting it is overvalued by this metric when compared to its \"Fair Ratio\" of 30.26x.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/6YVpCWgrk0c9DenG6UgW8m/d79e37d527c71a95e08b9ce1071ba986/Image_from_iOS.jpg?fit=thumb&w=64&h=64",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.937744"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.829549"
+                }
+            ],
+            "overall_sentiment_score": 0.144301,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.117212",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.640814",
+                    "ticker_sentiment_score": "0.134245",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.622051",
+                    "ticker_sentiment_score": "0.144878",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The inside story behind American Airlines' FIFA World Cup airplane",
+            "url": "https://thepointsguy.com/news/american-airlines-world-cup-livery-fifa-partnership/",
+            "time_published": "20260411T141037",
+            "authors": [
+                "David Slotnick"
+            ],
+            "summary": "American Airlines has unveiled a new livery celebrating the 2026 FIFA World Cup, leveraging the tournament's return to North America to promote its extensive domestic and global network through its Oneworld partnership with Qatar Airways. The sponsorship, though difficult to quantify in direct ROI, aims to strengthen alliances and has driven engagement with the AAdvantage program through ticket redemption opportunities. American Airlines is optimistic about summer travel, especially as the World Cup progresses.",
+            "banner_image": "https://thepointsguy.com/_next/image/?url=https%3A%2F%2Frunway-media-production.global.ssl.fastly.net%2Fus%2Foriginals%2F2026%2F04%2FAA-FIFA-World-Cup-Livery-2.jpg&w=3840&q=75",
+            "source": "The Points Guy",
+            "category_within_source": "General",
+            "source_domain": "The Points Guy",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.943933"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.733418"
+                }
+            ],
+            "overall_sentiment_score": 0.032855,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.311781",
+                    "ticker_sentiment_score": "0.004503",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines announces third round of Elise Eberwein Cadet Academy Pilot Scholarship recipients",
+            "url": "https://news.aa.com/news/news-details/2026/American-Airlines-announces-third-round-of-Elise-Eberwein-Cadet-Academy-Pilot-Scholarship-recipients-COMM-OTH-04/default.aspx",
+            "time_published": "20260410T154005",
+            "authors": [],
+            "summary": "American Airlines has announced the third round of recipients for the Elise Eberwein Cadet Academy Pilot Scholarship, awarding $50,000 each to flight attendants Sarah Smith and Lubava Zhdanovich. This scholarship supports American Airlines team members pursuing pilot careers through the American Airlines Cadet Academy, honoring former EVP Elise Eberwein's dedication to career development. Both recipients, based at LaGuardia Airport, successfully navigated a rigorous application process to advance their lifelong dreams of becoming pilots.",
+            "banner_image": "https://s202.q4cdn.com/986123435/files/design/aa-100.png",
+            "source": "American Airlines",
+            "category_within_source": "General",
+            "source_domain": "American Airlines",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.919915"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.747243"
+                }
+            ],
+            "overall_sentiment_score": 0.402876,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.432670",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines hikes bag fees as airlines face rising costs",
+            "url": "https://www.usatoday.com/story/travel/airline-news/2026/04/09/american-airlines-checked-baged-fees-increase/89527275007/",
+            "time_published": "20260409T205000",
+            "authors": [
+                "Kathleen Wong"
+            ],
+            "summary": "American Airlines has announced an increase in checked bag fees and updated its basic economy fare rules, effective for tickets booked on or after April 9, 2026. This move follows similar actions by other major U.S. carriers like JetBlue, Delta, Southwest, and United, all citing rising operating costs and higher jet fuel prices influenced by global events. The new fees apply to domestic and short-haul international flights, with varying price hikes for first, second, and third checked bags, and additional changes impacting basic economy passengers regarding seat selection and upgrades.",
+            "banner_image": null,
+            "source": "USA Today",
+            "category_within_source": "General",
+            "source_domain": "USA Today",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.924294"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.832412"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.707320"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.614432"
+                }
+            ],
+            "overall_sentiment_score": -0.08764,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.322008",
+                    "ticker_sentiment_score": "0.028834",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.742852",
+                    "ticker_sentiment_score": "-0.142565",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "0.726323",
+                    "ticker_sentiment_score": "-0.115012",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.733007",
+                    "ticker_sentiment_score": "-0.145462",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines seeks to resume Venezuela flights at end of April",
+            "url": "https://www.newsnationnow.com/world/venezuela/american-airlines-resume-venezuela-flights-april-travel-business/",
+            "time_published": "20260409T193837",
+            "authors": [
+                "Meg Hilling"
+            ],
+            "summary": "American Airlines has announced its intention to resume daily nonstop flights between Miami and Caracas, Venezuela, as early as April 30, pending government approval and security checks. This marks the first time a U.S. airline would fly directly to Venezuela in seven years, with American Airlines having suspended service in 2019 due to security concerns. The airline expressed encouragement regarding progress with both governments and anticipates the service will strengthen ties between the two countries.",
+            "banner_image": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/03/AmericanAirlinesGettyImages-2169368618.jpg?w=609&h=342&crop=1",
+            "source": "NewsNation",
+            "category_within_source": "General",
+            "source_domain": "NewsNation",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.919276"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.612586"
+                }
+            ],
+            "overall_sentiment_score": 0.48638,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.464873",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines updates timing for Venezuela service",
+            "url": "https://news.aa.com/news/news-details/2026/American-Airlines-updates-timing-for-Venezuela-service-NET-RTS-04/",
+            "time_published": "20260409T153837",
+            "authors": [],
+            "summary": "American Airlines expects to resume daily nonstop service between Miami (MIA) and Caracas, Venezuela (CCS), as soon as April 30, pending government approval and ongoing preparations. The service will be operated by Envoy, a wholly-owned subsidiary, using Embraer 175 aircraft. This marks American Airlines as the first carrier to announce plans to reconnect the U.S. with Venezuela since suspending service in 2019.",
+            "banner_image": null,
+            "source": "American Airlines",
+            "category_within_source": "General",
+            "source_domain": "American Airlines",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.831537"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.614934"
+                }
+            ],
+            "overall_sentiment_score": 0.497054,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.452688",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Group announces webcast of first-quarter 2026 financial results",
+            "url": "https://news.aa.com/news/news-details/2026/American-Airlines-Group-announces-webcast-of-first-quarter-2026-financial-results-CORP-FI-04/default.aspx",
+            "time_published": "20260409T143837",
+            "authors": [],
+            "summary": "American Airlines Group (NASDAQ: AAL) will host a live audio webcast of its first-quarter 2026 financial results conference call on April 23 at 7:30 a.m. CT. The webcast will be available on a listen-only basis at aa.com/investorrelations, with an archive also provided on the website. The article also provides a brief overview of American Airlines Group and its history.",
+            "banner_image": "https://s202.q4cdn.com/986123435/files/design/aa-100.png",
+            "source": "American Airlines",
+            "category_within_source": "General",
+            "source_domain": "American Airlines",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.942601"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.737881"
+                }
+            ],
+            "overall_sentiment_score": 0.100015,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.144416",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Group to Host First-Quarter 2026 Financial Results Conference Call on April 23",
+            "url": "https://www.quiverquant.com/news/American+Airlines+Group+to+Host+First-Quarter+2026+Financial+Results+Conference+Call+on+April+23",
+            "time_published": "20260409T141000",
+            "authors": [],
+            "summary": "American Airlines (AAL) will host a live audio webcast for its first-quarter 2026 financial results conference call on April 23 at 7:30 a.m. CT. The airline, celebrating its centennial in 2026, operates over 6,000 daily flights to more than 350 destinations. The webcast will be available on their investor relations website, with an archive also provided.",
+            "banner_image": "https://www.quiverquant.com/images/aal_rect_new.png",
+            "source": "Quiver Quantitative",
+            "category_within_source": "General",
+            "source_domain": "Quiver Quantitative",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.836638"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.742835"
+                }
+            ],
+            "overall_sentiment_score": 0.27797,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.294340",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines becomes the latest major U.S. carrier to raise baggage fees (AAL:NASDAQ)",
+            "url": "https://seekingalpha.com/news/4573762-american-airlines-becomes-the-latest-major-u-s-carrier-to-raise-baggage-fees",
+            "time_published": "20260409T133837",
+            "authors": [
+                "Tiyashi Datta",
+                "SA News Editor"
+            ],
+            "summary": "American Airlines (AAL) has become the latest major U.S. airline to increase its checked baggage fees. This move is aimed at offsetting rising jet fuel prices. The fee for checking a first piece of luggage will increase by $10.",
+            "banner_image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2212285432/image_2212285432.jpg?io=getty-c-w630",
+            "source": "Seeking Alpha",
+            "category_within_source": "General",
+            "source_domain": "Seeking Alpha",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.900757"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.814652"
+                }
+            ],
+            "overall_sentiment_score": 0.132654,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.172310",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.641476",
+                    "ticker_sentiment_score": "0.130831",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.622841",
+                    "ticker_sentiment_score": "0.116586",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines updates bag fees and Basic Economy fares",
+            "url": "https://news.aa.com/news/news-details/2026/American-Airlines-updates-bag-fees-and-Basic-Economy-fares-OPS-POL-04/default.aspx",
+            "time_published": "20260409T123838",
+            "authors": [],
+            "summary": "American Airlines is adjusting its checked bag fees and further differentiating its Basic Economy fares from standard Main Cabin offerings. For tickets booked on or after April 9, new domestic bag fees apply, with discounts for prepaying online. Additionally, for Basic Economy tickets purchased May 18 and beyond, customers will pay to select seats and will not be eligible for complimentary upgrades, with changes also for AAdvantage member boarding groups.",
+            "banner_image": null,
+            "source": "American Airlines",
+            "category_within_source": "General",
+            "source_domain": "American Airlines",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.905272"
+                }
+            ],
+            "overall_sentiment_score": -0.16136,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.123583",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "FAA Floats Penalty for Airline Over Flight Attendants’ Drug Allegations",
+            "url": "https://www.newsweek.com/faa-american-flight-attendants-cocaine-meth-fine-11802615",
+            "time_published": "20260408T221005",
+            "authors": [
+                "Gabe Whisnant"
+            ],
+            "summary": "The Federal Aviation Administration (FAA) has proposed a $255,000 civil penalty against American Airlines for allegedly violating federal drug and alcohol regulations. The FAA claims that between May 2019 and December 2023, American Airlines allowed 12 flight attendants who failed drug or alcohol tests to return to duty without completing all mandated follow-up testing. The airline is reviewing the notice and emphasized its commitment to safety and adherence to testing procedures.",
+            "banner_image": "https://assets.newsweek.com/wp-content/uploads/2026/04/AP26082620615976_d851f7.jpg?w=1600&quality=80&webp=1",
+            "source": "Newsweek",
+            "category_within_source": "General",
+            "source_domain": "Newsweek",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.923028"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.714443"
+                }
+            ],
+            "overall_sentiment_score": -0.285017,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.258294",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Pilot Delayed Flight Because He Was Stuck at Starbucks",
+            "url": "https://aviationa2z.com/index.php/2026/04/09/american-airlines-pilot-delayed-flight-because-he-was-stuck-at-starbucks/",
+            "time_published": "20260408T210336",
+            "authors": [
+                "Kevin Derby"
+            ],
+            "summary": "An American Airlines flight was delayed due to a pilot being stuck in a Starbucks line, highlighting the airline's long-standing issue with poor inflight coffee quality. This incident underscores why airlines like United and Delta have invested in premium coffee partnerships to improve customer experience and operational efficiency. American Airlines recently partnered with Lavazza to address this problem, aiming to provide a consistent and high-quality coffee experience for passengers and crew, which is expected to reduce delays caused by crew seeking coffee elsewhere.",
+            "banner_image": "https://aviationa2z.com/wp-content/uploads/2025/12/American-Airlines-Bundt-Cake-1024x536.webp",
+            "source": "Aviation A2Z",
+            "category_within_source": "General",
+            "source_domain": "Aviation A2Z",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.728144"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.930173"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.614090"
+                }
+            ],
+            "overall_sentiment_score": 0.011591,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.309734",
+                    "ticker_sentiment_score": "0.048275",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "FAA proposes to fine American Airlines for alleged drug, alcohol violations",
+            "url": "https://www.reuters.com/world/faa-proposes-fine-american-airlines-alleged-drug-alcohol-violations-2026-04-08/",
+            "time_published": "20260408T204036",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "The FAA has proposed a $255,000 civil penalty against American Airlines for allegedly violating drug and alcohol regulations. Between May 2019 and December 2023, the airline reportedly allowed 12 flight attendants who had failed drug and alcohol tests to return to safety-sensitive duties without completing all required follow-up testing. American Airlines has 30 days to respond to the FAA's enforcement letter.",
+            "banner_image": "https://www.reuters.com/resizer/v2/S5RAABBNBVN4RPKOYSCDPYTPRY.jpg?auth=23f0ecd532b82648c489b447bee750608e8af9ea6bb4eed2c026ba1c1ee73491&width=1920&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.841870"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.742984"
+                }
+            ],
+            "overall_sentiment_score": -0.421119,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.435943",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines (AAL) Enhances Expense Management with Expensi",
+            "url": "https://www.gurufocus.com/news/8782473/american-airlines-aal-enhances-expense-management-with-expensify-integration",
+            "time_published": "20260408T203336",
+            "authors": [
+                "GuruFocus News"
+            ],
+            "summary": "American Airlines (AAL) has integrated with Expensify to streamline flight expense management for businesses using AAdvantage Business, automating receipt transfers and reconciliation. Despite this operational improvement, American Airlines faces notable financial challenges, including a low Altman Z-Score of 0.66, high leverage with a negative debt-to-equity ratio, and low profitability metrics. Investors should approach this stock cautiously due to these distress signals and sector-specific risks, despite its status as the world's largest airline.",
+            "banner_image": "https://static.gurufocus.com/cdn-cgi/image/width=600,quality=100/logos/0C00000ABD.png?20",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.929169"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.817351"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.735973"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.726459"
+                }
+            ],
+            "overall_sentiment_score": -0.242759,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.247778",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Amid Uncertainties, Delta CEO Ed Bastian Warns Oil Crisis Could Reshape Airline Industry",
+            "url": "https://observer.com/2026/04/delta-ceo-ed-bastian-fuel-crisis-airlines/",
+            "time_published": "20260408T190936",
+            "authors": [
+                "Alexandra Tremayne-Pengelly"
+            ],
+            "summary": "Delta CEO Ed Bastian warned that the ongoing oil crisis due to the Iran war could lead to significant restructuring in the airline industry. Despite a two-week ceasefire offering temporary relief and a boost in stock prices, Bastian noted that fuel price volatility remains and will likely stabilize at higher levels, necessitating adjustments like capacity reduction and fare hikes. He emphasized that historically, high fuel prices have been a powerful catalyst for change, driving consolidation and efficiency within the sector.",
+            "banner_image": "https://observer.com/wp-content/uploads/sites/2/2026/04/GettyImages-2234067347.jpg?quality=80&w=970",
+            "source": "Observer",
+            "category_within_source": "General",
+            "source_domain": "Observer",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.912883"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.812272"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.716707"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.614779"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.617814"
+                }
+            ],
+            "overall_sentiment_score": 0.261314,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.814811",
+                    "ticker_sentiment_score": "0.229917",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.320649",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.874166",
+                    "ticker_sentiment_score": "0.240670",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines and United Airlines Stocks Trade Up, What You Need To Know",
+            "url": "https://stockstory.org/us/stocks/nasdaq/aal/news/why-up-down/american-airlines-and-united-airlines-stocks-trade-up-what-you-need-to-know",
+            "time_published": "20260408T170936",
+            "authors": [
+                "Weixin Lin"
+            ],
+            "summary": "American Airlines (AAL) and United Airlines (UAL) stocks saw significant jumps following news of a two-week suspension of military action in Iran, which caused a sharp drop in Brent crude prices and thus jet fuel costs. This, combined with Delta Air Lines' strong first-quarter sales beat, points to improved margins and resilient high-end travel demand for the airline industry. United Airlines' shares, though volatile, responded positively to the news, further bolstered by easing geopolitical tensions and positive Federal Reserve commentary on inflation.",
+            "banner_image": "https://stockstory.org/stockstory/company-image/AAL?size=1000x500",
+            "source": "StockStory",
+            "category_within_source": "General",
+            "source_domain": "StockStory",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.926746"
+                },
+                {
+                    "topic": "economy_monetary",
+                    "relevance_score": "0.843507"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.731633"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.632011"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.733393"
+                }
+            ],
+            "overall_sentiment_score": 0.374037,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.408911",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.930134",
+                    "ticker_sentiment_score": "0.331329",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.611343",
+                    "ticker_sentiment_score": "0.321877",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "U.S. Department of Transportation and FAA leaders led by Secretary Sean Duffy to headline American Airlines safety conference",
+            "url": "https://news.aa.com/news/news-details/2026/USDOT-and-FAA-to-headline-American-Airlines-safety-conference-OPS-OTH-04/default.aspx",
+            "time_published": "20260408T150936",
+            "authors": [],
+            "summary": "American Airlines will host its annual Safety Management System (SMS) Industry Forum on April 29, headlined by U.S. Transportation Secretary Sean Duffy and American CEO Robert Isom, discussing aviation safety. The event will also feature Deputy FAA Administrator Chris Rocheleau and other industry leaders in a panel discussion. This forum continues American's decade-long tradition of bringing together professionals to share best practices and ideas for improving safety.",
+            "banner_image": "https://s202.q4cdn.com/986123435/files/design/aa-100.png",
+            "source": "American Airlines",
+            "category_within_source": "General",
+            "source_domain": "American Airlines",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.912304"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.635220"
+                }
+            ],
+            "overall_sentiment_score": 0.255264,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.989534",
+                    "ticker_sentiment_score": "0.323964",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GE",
+                    "relevance_score": "0.733417",
+                    "ticker_sentiment_score": "0.226399",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Ceasefire? Oil Crashes 17% On Trump, Iran Talks; 7 Stocks Rally - American Airlines Group (NASDAQ:AAL), A",
+            "url": "https://www.benzinga.com/news/26/04/51701516/oil-crash-iran-ceasefire-trump-stocks-rally-2026",
+            "time_published": "20260408T130936",
+            "authors": [
+                "Piero Cingari"
+            ],
+            "summary": "Oil prices plunged by 17% following claims from former President Donald Trump of a conditional two-week ceasefire between the U.S. and Iran, despite reports of continued sporadic attacks. This dramatic drop in crude futures led to a pre-market rally in war-battered stocks, particularly airlines and travel-related companies. However, analysts caution that a two-week pause is not a resolution, and uncertainty remains regarding the fragile deal and its long-term impact on global markets and central bank policy.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2026/04/08/Flags-Of-Usa-And-Iran.jpeg?quality=85&auto=webp&width=850",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.931349"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.827624"
+                },
+                {
+                    "topic": "economy_monetary",
+                    "relevance_score": "0.701948"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.632146"
+                }
+            ],
+            "overall_sentiment_score": 0.441824,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.439946",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "0.854749",
+                    "ticker_sentiment_score": "0.426397",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.884015",
+                    "ticker_sentiment_score": "0.405955",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "A jet fuel project aiming for 95% lower emissions wins American-backed deal",
+            "url": "https://www.stocktitan.net/news/AAL/infinium-s-project-atlas-named-winner-of-sustainable-aviation-buyers-gpjaao9bhblh.html",
+            "time_published": "20260408T130936",
+            "authors": [],
+            "summary": "Infinium's Project Atlas has been selected by the Sustainable Aviation Buyers Alliance (SABA) to supply sustainable aviation fuel (SAF) certificates, with American Airlines serving as the end-use airline. This project aims for a 95% reduction in carbon intensity compared to fossil jet fuel, with initial production anticipated by 2029. The selection is a significant step towards accelerating the deployment of next-generation SAF and supporting the project's financial investment decision.",
+            "banner_image": "https://mma.prnewswire.com/media/2951744/Infinium_Energy__SABA__American_Airlines.jpg",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.916762"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.722117"
+                }
+            ],
+            "overall_sentiment_score": 0.44372,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.611023",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "BA",
+                    "relevance_score": "0.627059",
+                    "ticker_sentiment_score": "0.239591",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "The World's Largest Airline By Number Of Hubs",
+            "url": "https://simpleflying.com/worlds-largest-airline-by-number-hubs/",
+            "time_published": "20260406T213939",
+            "authors": [
+                "Aaron Bailey"
+            ],
+            "summary": "American Airlines is recognized as the world's largest airline by the number of hubs, operating ten across the United States. These hubs are strategically located across the Northeast, South, Midwest, and West, facilitating extensive domestic and international networks. The airline, along with its regional arm American Eagle, processes over 6,800 flights daily to more than 350 destinations globally.",
+            "banner_image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/american-a321xlr-runway.jpg?&fit=crop&w=1600&h=900",
+            "source": "Simple Flying",
+            "category_within_source": "General",
+            "source_domain": "Simple Flying",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.929601"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.613818"
+                }
+            ],
+            "overall_sentiment_score": 0.237994,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.400558",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.638053",
+                    "ticker_sentiment_score": "0.103776",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.607957",
+                    "ticker_sentiment_score": "0.130605",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Book American Airlines Flights & Redeem Miles for World Cup 26",
+            "url": "https://www.indianeagle.com/traveldiary/american-airlines-debuts-fifa-world-cup-26-sports-themed-boeing-737-800/",
+            "time_published": "20260406T131110",
+            "authors": [
+                "IE Author"
+            ],
+            "summary": "American Airlines is collaborating with Qatar Airways to launch a FIFA World Cup 26™ sports-themed Boeing 737-800 and fleet-wide decals, underscoring its role as the Official North American Airline Supplier. The airline is hosting nationwide celebrations across 16 host cities and offering AAdvantage® members exclusive opportunities to redeem miles for match tickets. These initiatives aim to connect fans with the event through travel, football, and community experiences.",
+            "banner_image": "https://tds.indianeagle.com/wp-content/uploads/2026/04/American-Airlines-Fifa-2026.png",
+            "source": "Indian Eagle",
+            "category_within_source": "General",
+            "source_domain": "Indian Eagle",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.937805"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.607860"
+                }
+            ],
+            "overall_sentiment_score": 0.294768,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.493567",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "BA",
+                    "relevance_score": "0.729376",
+                    "ticker_sentiment_score": "0.276635",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "0.571971",
+                    "ticker_sentiment_score": "0.111885",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "A Look At The Salaries Of The US Big 3 Airline Pilots In 2026",
+            "url": "https://simpleflying.com/salaries-pilots-us-big-3-airlines-2026/",
+            "time_published": "20260406T131110",
+            "authors": [
+                "Simple Flying Staff"
+            ],
+            "summary": "Pilot salaries at major US airlines, specifically American, Delta, and United, have reached unprecedented levels in 2026 due to demand, a pilot shortage, and strong union negotiations. First Officers now earn six figures, while Captains can make nearly half a million dollars annually, reflecting a significant power shift towards pilots. The article highlights the factors driving these high wages, the differing pay scales among the \"Big 3\" carriers, and the long-term career progression and expanded benefits available to pilots beyond just salary.",
+            "banner_image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/10/big3-1.jpg?&fit=crop&w=1600&h=900",
+            "source": "Simple Flying",
+            "category_within_source": "General",
+            "source_domain": "Simple Flying",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.935603"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.821960"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.702185"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.628344"
+                }
+            ],
+            "overall_sentiment_score": 0.347534,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.800787",
+                    "ticker_sentiment_score": "0.320854",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.932840",
+                    "ticker_sentiment_score": "0.417733",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.884533",
+                    "ticker_sentiment_score": "0.332572",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "0.556090",
+                    "ticker_sentiment_score": "0.216309",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "This US Airline Ranked The Highest In 2025 In Terms Of Customer Satisfaction",
+            "url": "https://www.islands.com/2137771/southwest-airlines-ranked-highest-customer-satisfaction/",
+            "time_published": "20260405T134102",
+            "authors": [
+                "Christine Pickering"
+            ],
+            "summary": "Southwest Airlines earned the top spot in both the American Customer Satisfaction Index (ACSI) Travel Study 2025 and the J.D. Power North America Airline Satisfaction Study for its exceptional customer experience. The airline's ability to adapt to passenger needs, including a new assigned seating model, contributed to its high scores. Southwest also led the economy/basic economy segment in the J.D. Power study for the fourth consecutive year, continuing its commitment to customer satisfaction.",
+            "banner_image": "https://www.islands.com/img/gallery/this-us-airline-ranked-the-highest-in-2025-in-terms-of-customer-satisfaction/intro-1775059390.jpg",
+            "source": "https://www.islands.com/",
+            "category_within_source": "General",
+            "source_domain": "https://www.islands.com/",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.715916"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.926396"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.629294"
+                }
+            ],
+            "overall_sentiment_score": 0.197627,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.625250",
+                    "ticker_sentiment_score": "0.100656",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.479419",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.639138",
+                    "ticker_sentiment_score": "0.147796",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.640393",
+                    "ticker_sentiment_score": "0.105273",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Receives 'Hold' Rating from Analysts",
+            "url": "https://nationaltoday.com/us/tx/fort-worth/news/2026/04/04/american-airlines-receives-hold-rating-from-analysts/",
+            "time_published": "20260404T063539",
+            "authors": [],
+            "summary": "American Airlines (NASDAQ: AAL) has received a 'Hold' rating from a consensus of 17 research firms, with an average 12-month price target of $14.97. This mixed outlook reflects the airline's challenges such as rising fuel costs and competition, despite some analysts upgrading the stock. The company recently reported its Q1 2026 earnings and provided guidance for the full year.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69d0b06a4210b.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.948197"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.803346"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.611517"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.900562"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.707296"
+                }
+            ],
+            "overall_sentiment_score": 0.092061,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.068979",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Group Inc. (NASDAQ:AAL) Receives Average Rating of \"Hold\" from Brokerages",
+            "url": "https://www.marketbeat.com/instant-alerts/american-airlines-group-inc-nasdaqaal-receives-average-rating-of-hold-from-brokerages-2026-04-04/",
+            "time_published": "20260404T061739",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "American Airlines (NASDAQ: AAL) has an average \"Hold\" rating from seventeen research firms, with analysts split between sell, hold, and buy recommendations and a mean 12-month price target of $14.97. The stock is highly sensitive to macroeconomic factors like rising crude and jet-fuel prices and Middle East tensions, which have increased near-term margin risk. American Airlines also missed its quarterly EPS estimates, reporting $0.16 versus $0.38 expected, and provided cautious guidance for Q1 and FY 2026.",
+            "banner_image": "https://www.marketbeat.com/logos/american-airlines-group-inc-logo-1200x675.png?v=20221109142516",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.909706"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.908738"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.709287"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.741265"
+                }
+            ],
+            "overall_sentiment_score": -0.24065,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.242712",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Assessing American Airlines Group (AAL) Valuation As Recent Returns Show Mixed Momentum",
+            "url": "https://simplywall.st/stocks/us/transportation/nasdaq-aal/american-airlines-group/news/assessing-american-airlines-group-aal-valuation-as-recent-re",
+            "time_published": "20260404T051039",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "American Airlines (AAL) shares closed at US$10.84, showing mixed short-term returns. While Simply Wall St's narrative fair value suggests the stock is slightly overvalued at $10.61 due to balance sheet risk and precarious capital structure, their DCF model indicates an undervalued scenario with a fair value of $15.96. Investors are urged to consider both perspectives and associated risks like weaker travel demand or tighter refinancing conditions.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/1txW1Rnk3fUjh2FW939y6e/a1bb305c92d46eae2c7f925893392fdd/avatar-v2.png?w=64&h=64&q=90&fit=fill&f=top",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.926636"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.947452"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.635806"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.720935"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.814206"
+                }
+            ],
+            "overall_sentiment_score": -0.058581,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.264860",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.629193",
+                    "ticker_sentiment_score": "0.122645",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.632271",
+                    "ticker_sentiment_score": "0.122049",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines customers say flights turned into bus trips without warning",
+            "url": "https://www.fox13news.com/news/american-airlines-customers-say-flights-turned-bus-trips-without-warning",
+            "time_published": "20260403T201300",
+            "authors": [
+                "Heather Miller"
+            ],
+            "summary": "American Airlines passengers have reported unexpectedly boarding buses instead of planes for parts of their journeys, especially when booking through third-party sites. While American Airlines' website clearly indicates bus travel through Landline Company, external booking sites often lack this transparency. The airline states that over 200,000 passengers have utilized this bus service, which transports them from smaller airports to major hubs, bypassing additional security checks at the larger airports if security is cleared at the initial smaller airport.",
+            "banner_image": "https://static-media.fox.com/fmcv3/prod/fts/csl2kkq7bkmdvena/1lev4y38lagvm3z3.jpg",
+            "source": "FOX 13 Tampa Bay",
+            "category_within_source": "General",
+            "source_domain": "FOX 13 Tampa Bay",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.942022"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.649299"
+                }
+            ],
+            "overall_sentiment_score": -0.277832,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.275411",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "AAL - American Airlines Group Inc Stock Price and Quote",
+            "url": "https://finviz.com/quote.ashx?t=AAL",
+            "time_published": "20260403T193934",
+            "authors": [],
+            "summary": "This article provides detailed stock information for American Airlines Group Inc. (AAL), including its current stock price, financial metrics, analyst ratings, and recent news relevant to the airline industry. A significant focus is placed on the impact of surging oil and jet fuel prices, tied to Middle East conflict, on airline expenses and stock performance.",
+            "banner_image": null,
+            "source": "Finviz",
+            "category_within_source": "General",
+            "source_domain": "Finviz",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.937966"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.801042"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.717187"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.931463"
+                }
+            ],
+            "overall_sentiment_score": -0.152776,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.299266",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.738429",
+                    "ticker_sentiment_score": "-0.145459",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.627601",
+                    "ticker_sentiment_score": "-0.130443",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "6 Largest Mainline Fleets In North America",
+            "url": "https://simpleflying.com/6-largest-mainline-fleets-north-america/",
+            "time_published": "20260403T180928",
+            "authors": [
+                "Jacob Johnson"
+            ],
+            "summary": "This article ranks the six largest mainline airline fleets in North America, detailing the fleet size and strategic focus of each carrier. United Airlines secures the top position with 1,094 aircraft, followed by American Airlines (1,021), Delta Air Lines (996), Southwest Airlines (800), Alaska Airlines & Hawaiian Airlines (413), and Air Canada (222). The report highlights each airline's modernization efforts, fleet diversity, and operational strategies to dominate the North American skies and expand international presence.",
+            "banner_image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/airline-fleets-north-america.jpg?&fit=crop&w=1600&h=900",
+            "source": "Simple Flying",
+            "category_within_source": "General",
+            "source_domain": "Simple Flying",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.921544"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.638860"
+                }
+            ],
+            "overall_sentiment_score": 0.018539,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.339317",
+                    "ticker_sentiment_score": "0.004752",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines, in partnership with Qatar Airways, celebrates FIFA World Cup 26 with new aircraft livery, final chance to score match tickets with the AAdvantage program and customer celebrations across the country",
+            "url": "https://news.aa.com/news/news-details/2026/American-Airlines-Qatar-Airways-celebrates-FIFA-World-Cup-26-MKG-OTH-04/default.aspx",
+            "time_published": "20260403T150928",
+            "authors": [],
+            "summary": "American Airlines, in partnership with Qatar Airways, is celebrating the FIFA World Cup 26 by unveiling a new sports-themed aircraft livery and offering AAdvantage members a final opportunity to redeem miles for match tickets. The airline plans customer celebrations across the U.S., Canada, and Mexico, emphasizing its role as the Official North American Airline Supplier and its commitment to connecting fans to the global event.",
+            "banner_image": "https://s202.q4cdn.com/986123435/files/images/thumbs/040326-American-Airlines-celebrates-FIFA-World-Cup-26-01.jpg",
+            "source": "American Airlines",
+            "category_within_source": "General",
+            "source_domain": "American Airlines",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.830045"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.613294"
+                }
+            ],
+            "overall_sentiment_score": 0.376488,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.484374",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "BA",
+                    "relevance_score": "0.676357",
+                    "ticker_sentiment_score": "0.321521",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Group Stock: Navigating Challenges in a Volatile Airline Sector Amid Recent Price",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/american-airlines-group-stock-navigating-challenges-in-a-volatile-airline/69062084",
+            "time_published": "20260403T051053",
+            "authors": [
+                "Elena Vasquez"
+            ],
+            "summary": "American Airlines Group (NASDAQ: AAL) shares have recently declined due to rising oil prices and broader market selloffs in the airline sector. The article examines the company's operational resilience, financial health, strategic initiatives, and competitive positioning within the North American aviation market. Despite recent challenges, the company maintains its full-year earnings guidance, attracting attention from value investors amidst ongoing volatility.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405035_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.934975"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.942508"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.845336"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.810005"
+                }
+            ],
+            "overall_sentiment_score": -0.248399,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.205308",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Revealed: The world’s most valuable airline loyalty programmes, with Delta SkyMiles topping the list at $31.7 billion",
+            "url": "https://aerospaceglobalnews.com/news/worlds-most-valuable-airline-loyalty-programmes-2026/",
+            "time_published": "20260402T131053",
+            "authors": [],
+            "summary": "Delta SkyMiles has been ranked the world's most valuable airline loyalty program at $31.7 billion, according to a report by On Point Loyalty. This valuation highlights the growing importance of loyalty programs as standalone financial assets for airlines, often outperforming ticket sales in profitability. US airlines dominate the top rankings, largely due to co-branded credit card popularity, with American Airlines' AAdvantage and United Airlines' MileagePlus also holding significant value.",
+            "banner_image": "https://aerospaceglobalnews.com/wp-content/uploads/2026/04/skymiles_bagtag-Large-1024x682.jpeg",
+            "source": "Aerospace Global News",
+            "category_within_source": "General",
+            "source_domain": "Aerospace Global News",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.926171"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.824240"
+                }
+            ],
+            "overall_sentiment_score": 0.312103,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.848226",
+                    "ticker_sentiment_score": "0.304544",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.411506",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "0.837872",
+                    "ticker_sentiment_score": "0.206151",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.849023",
+                    "ticker_sentiment_score": "0.344266",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AXP",
+                    "relevance_score": "0.635408",
+                    "ticker_sentiment_score": "0.328885",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Did Boardroom Shakeup and New Fuel Surcharges Just Shift American Airlines Group's (AAL) Investment Narrative?",
+            "url": "https://simplywall.st/stocks/us/transportation/nasdaq-aal/american-airlines-group/news/did-boardroom-shakeup-and-new-fuel-surcharges-just-shift-ame",
+            "time_published": "20260402T004114",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "American Airlines (AAL) recently appointed Mary Dillon to its board and introduced new fuel surcharges, which could influence its customer focus and financial strategy. While these changes don't fundamentally alter the short-term outlook dominated by rising fuel costs and significant debt, they introduce new dynamics for investors. The article suggests examining the impact of Dillon's governance experience and the surcharges on the airline's profitability, considering its projected revenue growth and fair value.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.909637"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.845112"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.601512"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.916881"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.707944"
+                }
+            ],
+            "overall_sentiment_score": -0.139218,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.168466",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.606970",
+                    "ticker_sentiment_score": "-0.145840",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.645760",
+                    "ticker_sentiment_score": "-0.112746",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "0.585846",
+                    "ticker_sentiment_score": "-0.099307",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Backtrack? Why American Airlines Is Worried Over Delta & United’s Passenger Experience Investments",
+            "url": "https://simpleflying.com/why-american-airlines-worred-delta-united-passenger-experience-investments/",
+            "time_published": "20260401T224114",
+            "authors": [
+                "Alexander Mitchell"
+            ],
+            "summary": "American Airlines is reportedly reconsidering its cabin strategy, potentially investing in seatback screens and improved in-flight internet after years of favoring cost-effective, streaming-based solutions. This introspection is driven by the significant investments Delta and United have made in premium passenger experiences, which are proving commercially successful. Unlike its competitors, who view cabin upgrades as revenue generators, American has focused on operational costs and a leaner domestic product, leaving it now playing catch-up in the increasingly competitive high-yield traveler market.",
+            "banner_image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/back-track.jpg?&fit=crop&w=1600&h=900",
+            "source": "Simple Flying",
+            "category_within_source": "General",
+            "source_domain": "Simple Flying",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.817763"
+                }
+            ],
+            "overall_sentiment_score": 0.150373,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.924189",
+                    "ticker_sentiment_score": "-0.225524",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.778016",
+                    "ticker_sentiment_score": "0.338948",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.777659",
+                    "ticker_sentiment_score": "0.309065",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Donate $1, get 10 miles: American backs Red Cross in 40th year",
+            "url": "https://www.stocktitan.net/news/AAL/american-airlines-marks-40-years-of-partnership-with-the-american-jjbczwnjdgew.html",
+            "time_published": "20260401T175604",
+            "authors": [],
+            "summary": "American Airlines is recognizing 40 years of partnership with the American Red Cross and its consistent support for disaster relief. To mark the occasion, the airline is offering AAdvantage members 10 bonus miles for every $1 donated to the Red Cross for a limited time. American has been a Red Cross Mission Leader since 2023, contributing over $3 million annually, and an Annual Disaster Giving Program member since 2014.",
+            "banner_image": "https://mma.prnewswire.com/media/335958/american_red_cross_logo.jpg",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.901026"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.637410"
+                }
+            ],
+            "overall_sentiment_score": 0.111814,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.908915",
+                    "ticker_sentiment_score": "0.131745",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines’ Strategic Moves Prompt Bullish Sentiment Among Investors",
+            "url": "https://stockstotrade.com/news/american-airlines-group-inc-aal-news-2026_04_01/",
+            "time_published": "20260401T154114",
+            "authors": [
+                "TIM BOHEN"
+            ],
+            "summary": "American Airlines (AAL) stock rose 3.72% due to factors like positive Q1 outcomes, improved pricing, and a subsidence of geopolitical risks. The company is exploring partnerships with SpaceX and Amazon for in-flight Wi-Fi and shows financial resilience despite challenges like fuel costs, with a gross revenue of $54.63B and effective capital management. Investor confidence is further bolstered by strategic governance and Mary Dillon's appointment to the board.",
+            "banner_image": "https://content.stockstotrade.com/wp-content/uploads/2026/04/american-airlines-strategic-moves-prompt-bullish-sentiment-among-investors.jpg",
+            "source": "StocksToTrade",
+            "category_within_source": "General",
+            "source_domain": "StocksToTrade",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.920879"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.801472"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.704764"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.907780"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.601459"
+                }
+            ],
+            "overall_sentiment_score": 0.329444,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.465064",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.742799",
+                    "ticker_sentiment_score": "0.249544",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.647579",
+                    "ticker_sentiment_score": "0.331336",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.618942",
+                    "ticker_sentiment_score": "0.315190",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Qantas, American Airlines get interim Australia nod for trans-Pacific tie-up",
+            "url": "https://www.reuters.com/sustainability/boards-policy-regulation/qantas-american-airlines-get-interim-australia-nod-trans-pacific-tie-up-2026-04-01/",
+            "time_published": "20260401T033920",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Australia's competition regulator has granted interim authorization to Qantas and American Airlines to continue their cooperation on trans-Pacific routes. The airlines applied to extend their joint business for five years, covering routes linking Australia and New Zealand with the U.S., Canada, and Mexico. A final determination from the Australian Competition and Consumer Commission (ACCC) is expected in June.",
+            "banner_image": "https://www.reuters.com/resizer/v2/MLDAOC2MSVK2ZBW7YIHWZTDHWY.jpg?auth=2ddc7f547753dc569bec6a4012aba60c08d99cec92fc00c85e728195163f0a8b&width=1080&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.906385"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.806626"
+                }
+            ],
+            "overall_sentiment_score": 0.031161,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.335859",
+                    "ticker_sentiment_score": "0.016296",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Cracks Down On Booking Hack That Saves Passengers Hundreds",
+            "url": "https://www.thetravel.com/american-airlines-cracks-down-on-hidden-city-booking-hack/",
+            "time_published": "20260401T033920",
+            "authors": [
+                "Karla Demery"
+            ],
+            "summary": "American Airlines is scrutinizing \"hidden city\" ticketing, a practice where travelers book a flight with a layover in their actual destination and skip the final leg to save money. A recent Reddit post detailed how a college student was questioned by the airline for inadvertently resembling this booking hack. The airline's crackdown has sparked debate among travelers, with some understanding the airline's stance and others criticizing it for focusing on this issue amidst ongoing concerns about flight delays, cancellations, and overall customer service.",
+            "banner_image": "https://static0.thetravelimages.com/wordpress/wp-content/uploads/2026/01/american-airlines-counter-at-airport.png?&fit=crop&w=1600&h=900",
+            "source": "TheTravel",
+            "category_within_source": "General",
+            "source_domain": "TheTravel",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.828373"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.701210"
+                }
+            ],
+            "overall_sentiment_score": -0.28993,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.277673",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "New Report Says AAdvantage Is Worth 4X More Than American Airlines — Airlines Are Really Credit Cards With Wings",
+            "url": "https://viewfromthewing.com/?p=246757",
+            "time_published": "20260331T153920",
+            "authors": [
+                "Gary Leff"
+            ],
+            "summary": "A new report by a consulting firm values major airline frequent flyer programs, indicating that American Airlines' AAdvantage program is worth significantly more than the airline itself. This highlights a growing trend where airlines are seen as \"credit cards with wings,\" deriving substantial profit from high-margin frequent flyer revenue and credit card partnerships. The financial analyst and general public perception now acknowledges that frequent flyer programs are a primary profit driver, often eclipsing direct flight operations.",
+            "banner_image": "NULL",
+            "source": "View from the Wing",
+            "category_within_source": "General",
+            "source_domain": "View from the Wing",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.818651"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.706953"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.947791"
+                }
+            ],
+            "overall_sentiment_score": 0.174398,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.237533",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.846575",
+                    "ticker_sentiment_score": "0.281562",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.713715",
+                    "ticker_sentiment_score": "0.125850",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AXP",
+                    "relevance_score": "0.612749",
+                    "ticker_sentiment_score": "0.228329",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "0.584903",
+                    "ticker_sentiment_score": "-0.102863",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American expanding Citi partnership to Admirals Club lounges",
+            "url": "https://www.bizjournals.com/dallas/news/2026/03/30/american-expands-citi-partnership-admirals-club.html",
+            "time_published": "20260330T200934",
+            "authors": [
+                "Mike Albanese"
+            ],
+            "summary": "American Airlines is expanding its partnership with Citi by featuring Citi branding in its Admirals Club lounges across major U.S. hubs. This move is part of an effort to grow the AAdvantage loyalty program and strengthen American's presence in key locations. The branding will appear in lounges in cities such as Chicago, Miami, and Los Angeles.",
+            "banner_image": "https://media.bizj.us/view/img/11579364/terminaleadmiralsclubentrance*900xx3000-1688-0-149.jpg",
+            "source": "The Business Journals",
+            "category_within_source": "General",
+            "source_domain": "The Business Journals",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.814161"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.704748"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.640663"
+                }
+            ],
+            "overall_sentiment_score": 0.237227,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.244090",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.837597",
+                    "ticker_sentiment_score": "0.242191",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines sells flights that are actually bus rides",
+            "url": "https://boingboing.net/2026/03/30/american-airlines-sells-flights-that-are-actually-bus-rides.html",
+            "time_published": "20260330T190934",
+            "authors": [
+                "Ellsworth Toohey"
+            ],
+            "summary": "American Airlines has been selling tickets for routes that are operated by a bus service called Landline Company, not actual flights. While American's own site shows a small bus icon, third-party sites often do not, leading to passenger confusion. Despite some passengers being surprised to find themselves on a bus, Landline's CEO claims most are \"pleasantly surprised.\"",
+            "banner_image": "https://i0.wp.com/boingboing.net/wp-content/uploads/2026/03/bus.jpg?fit=1&quality=60&ssl=1&resize=620%2C4000",
+            "source": "Boing Boing",
+            "category_within_source": "General",
+            "source_domain": "Boing Boing",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.619285"
+                }
+            ],
+            "overall_sentiment_score": -0.115768,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.346183",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.627989",
+                    "ticker_sentiment_score": "0.147081",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines and Citi expand their partnership across the Admirals Club network",
+            "url": "https://news.aa.com/news/news-details/2026/American-and-Citi-expand-their-partnership-across-the-Admirals-Club-network-MKG-LNGE-03/",
+            "time_published": "20260330T181058",
+            "authors": [],
+            "summary": "American Airlines and Citi are expanding their nearly 40-year partnership by introducing Citi branding across American's Admirals Club network, starting in April 2026 at major U.S. airports. This collaboration enhances benefits for Citi AAdvantage cardmembers, offering premium lounge access and improving the overall travel experience. The AAdvantage program continues to make lounge access easier for its members through various earning opportunities and credit card partnerships.",
+            "banner_image": "https://s202.q4cdn.com/986123435/files/design/aa-100.png",
+            "source": "American Airlines",
+            "category_within_source": "General",
+            "source_domain": "American Airlines",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.904212"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.743332"
+                }
+            ],
+            "overall_sentiment_score": 0.47076,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.471527",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.807926",
+                    "ticker_sentiment_score": "0.406369",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines pilot union demands to meet with board of directors over lagging results",
+            "url": "https://www.dallasnews.com/business/airlines/2026/03/30/american-airlines-pilot-union-considers-outreach/",
+            "time_published": "20260330T170934",
+            "authors": [
+                "Jordan Parker"
+            ],
+            "summary": "The union representing 16,000 American Airlines pilots is demanding a meeting with the airline's board of directors to address lagging financial results and an erosion of company culture. They threaten to take their concerns to stakeholders if the board refuses to meet, highlighting that CEO Robert Isom has reportedly declined to involve a board member in previous discussions. This action follows a \"no confidence\" vote by the flight attendants' union against Isom earlier in the year due to similar concerns about the airline's performance compared to competitors.",
+            "banner_image": "https://dmn-dallas-news-prod.cdn.arcpublishing.com/resizer/v2/BVLAY2I34VBLVKH6QPD2DWOWW4.jpg?auth=06efd4d7b63252811a860069fd9fccfa44611c14bcae1c71eec35d8274850f21&quality=80&height=553&width=830&smart=true",
+            "source": "Dallas News",
+            "category_within_source": "General",
+            "source_domain": "Dallas News",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.919027"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.624607"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.814023"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.722389"
+                }
+            ],
+            "overall_sentiment_score": -0.219458,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.439958",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.616317",
+                    "ticker_sentiment_score": "-0.123294",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.617289",
+                    "ticker_sentiment_score": "-0.135501",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines and Citi expand their partnership across the Admirals Club network",
+            "url": "https://news.aa.com/news/news-details/2026/American-and-Citi-expand-their-partnership-across-the-Admirals-Club-network-MKG-LNGE-03/default.aspx",
+            "time_published": "20260330T170500",
+            "authors": [],
+            "summary": "American Airlines and Citi are expanding their nearly 40-year partnership to include Citi branding within American's Admirals Club network, starting in April 2026 at major airports. This collaboration highlights the benefits of Citi/AAdvantage co-branded cards for premium travel experiences and lounge access. The expansion aims to enhance the travel journey for customers, building on previous service upgrades in the Admirals Clubs.",
+            "banner_image": "https://s202.q4cdn.com/986123435/files/design/aa-100.png",
+            "source": "American Airlines",
+            "category_within_source": "General",
+            "source_domain": "American Airlines",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.901632"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.803506"
+                }
+            ],
+            "overall_sentiment_score": 0.461165,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.498311",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.886246",
+                    "ticker_sentiment_score": "0.407183",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Issues Genuine Response After Passengers Paid Full Price For Flights But Got Buses",
+            "url": "https://www.thetravel.com/american-airlines-issues-genuine-response-after-landline-buses-sold-as-flights/",
+            "time_published": "20260329T173939",
+            "authors": [
+                "Mandi Rainwater"
+            ],
+            "summary": "American Airlines and Landline Company have responded to passenger confusion regarding bus services being presented as flights. Passengers, who paid full price for what they believed were flights, were surprised to find themselves on buses, leading to viral social media posts and complaints about transparency. While Landline CEO David Sunde asserts clarity in booking and praises the \"awesome product experience,\" both companies are acknowledging feedback and working to improve how these bus connections are displayed, especially on third-party booking sites.",
+            "banner_image": "https://static0.thetravelimages.com/wordpress/wp-content/uploads/2026/03/passengers-wait-to-board-an-american-airlines-flight-at-a-u-s-airport-gate.jpg?&fit=crop&w=1600&h=900",
+            "source": "TheTravel",
+            "category_within_source": "General",
+            "source_domain": "TheTravel",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.903926"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.705824"
+                }
+            ],
+            "overall_sentiment_score": 0.039229,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.329657",
+                    "ticker_sentiment_score": "0.012416",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines passengers stunned to find their flights replaced by bus routes",
+            "url": "https://www.msn.com/en-ie/travel/news/american-airlines-passengers-stunned-to-find-their-flights-replaced-by-bus-routes/ar-AA1ZuJgX?cvid=69c91241111146a983c103bf08601dc6&ocid=hplocalnews",
+            "time_published": "20260329T113842",
+            "authors": [],
+            "summary": "The article reports on American Airlines passengers' surprise and dissatisfaction upon discovering their scheduled flights had been replaced by bus routes. This unexpected change caused frustration for travelers who anticipated flying to their destinations.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.939393"
+                }
+            ],
+            "overall_sentiment_score": -0.438843,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.421228",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Pilots Warn Board Over CEO Robert Isom’s Leadership Failures",
+            "url": "https://aviationa2z.com/index.php/2026/03/29/american-airlines-pilots-warn-board-over-ceo-robert-isoms-leadership-failures/",
+            "time_published": "20260328T190947",
+            "authors": [
+                "Natalia Shelley"
+            ],
+            "summary": "The Allied Pilots Association (APA) has formally warned American Airlines' board of directors about CEO Robert Isom's leadership failures, citing consistent underperformance in operations, culture, and strategy. The union expressed frustration after 48 days of the board refusing a direct meeting, instead redirecting conversation to Isom, who they believe is deflecting accountability. The APA threatens to escalate its message to all American Airlines stakeholders if direct engagement with the board continues to be refused.",
+            "banner_image": "https://aviationa2z.com/wp-content/uploads/2025/10/American_Airlines_Pilots-768x513.webp",
+            "source": "Aviation A2Z",
+            "category_within_source": "General",
+            "source_domain": "Aviation A2Z",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.923171"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.834508"
+                }
+            ],
+            "overall_sentiment_score": 0.03647,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.322116",
+                    "ticker_sentiment_score": "0.005868",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Assenagon Asset Management S.A. Takes $9.66 Million Position in American Airlines Group Inc. $AAL",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-assenagon-asset-management-sa-takes-966-million-position-in-american-airlines-group-inc-aal-2026-03-28/",
+            "time_published": "20260328T070853",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Assenagon Asset Management S.A. has acquired a new stake of $9.66 million in American Airlines Group Inc. (NASDAQ:AAL), representing 0.10% of the company. This comes as institutional ownership in AAL now stands at 52.44%. American Airlines recently reported Q4 EPS of $0.16, missing estimates, and provided Q1 2026 and full-year 2026 guidance, with the stock currently trading around $10.30 and holding a consensus \"Hold\" rating from analysts.",
+            "banner_image": "https://www.marketbeat.com/logos/american-airlines-group-inc-logo-1200x675.png?v=20221109142516",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.904600"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.939538"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.741364"
+                }
+            ],
+            "overall_sentiment_score": -0.302759,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.981729",
+                    "ticker_sentiment_score": "-0.319418",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "American Is Playing Catch-Up in the Competition for Premium Customers",
+            "url": "https://www.morningstar.com/company-reports/1464152-american-is-playing-catch-up-in-the-competition-for-premium-customers",
+            "time_published": "20260327T203949",
+            "authors": [
+                "Nicolas Owens"
+            ],
+            "summary": "American Airlines is reportedly playing catch-up in the competition for premium customers, a shift from its pre-pandemic focus on cost efficiencies post-merger. The company had seen its operating margin decline through 2019, despite achieving higher margins in 2015. While some operating cost improvements are expected, American Airlines is not anticipated to significantly improve its structural position among other airlines.",
+            "banner_image": "https://morningstar-morningstar-prod.web.arc-cdn.net/resizer/xdbSAuf66MK4IMAnlzFa-ZvtN1A=/2000x2000/author-service-images-prod-us-east-1.publishing.aws.arc.pub/morningstar/4c0ebe77-db24-4647-aac9-f4c13027ec2f.jpg",
+            "source": "Morningstar",
+            "category_within_source": "General",
+            "source_domain": "Morningstar",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.900992"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.807126"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.720327"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.912852"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.621114"
+                }
+            ],
+            "overall_sentiment_score": 0.046027,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.324504",
+                    "ticker_sentiment_score": "0.030094",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "American Airlines Flight Attendants Fear Bankruptcy — Internal Union Minutes Call Finances \"Dire\"",
+            "url": "https://viewfromthewing.com/?p=246367",
+            "time_published": "20260327T173843",
+            "authors": [
+                "Gary Leff"
+            ],
+            "summary": "American Airlines flight attendants are reportedly concerned about the carrier potentially entering bankruptcy, fearing it could jeopardize their contracts and wage gains. Internal union minutes from February 2026 reveal the Association of Professional Flight Attendants (APFA) President, Julie Hedrick, emphasizing the \"dire\" financial situation. The article highlights American Airlines' underperformance compared to competitors like United and Delta, citing strategic mistakes in fleet, aircraft layout, service model, and financial management as contributing factors to its struggles.",
+            "banner_image": "https://viewfromthewing.com/wp-content/uploads/2020/02/new-aa-uniform.jpg",
+            "source": "View from the Wing",
+            "category_within_source": "General",
+            "source_domain": "View from the Wing",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.946752"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.831782"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.908903"
+                }
+            ],
+            "overall_sentiment_score": 0.035489,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAL",
+                    "relevance_score": "0.313987",
+                    "ticker_sentiment_score": "0.033929",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        }
+    ]
+}

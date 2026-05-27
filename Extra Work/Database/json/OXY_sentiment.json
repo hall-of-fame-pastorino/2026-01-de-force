@@ -1,0 +1,2364 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Oil Surges 7% on Hormuz Blockade, U.S. Gulf Tanker Rush — 3 Stocks to Buy Now",
+            "url": "https://247wallst.com/investing/2026/04/12/oil-surges-7-on-hormuz-blockade-u-s-gulf-tanker-rush-3-stocks-to-buy-now/",
+            "time_published": "20260412T155928",
+            "authors": [
+                "Rich Duprey"
+            ],
+            "summary": "Oil prices jumped 7% due to a blockade of the Strait of Hormuz ordered by President Trump. This blockade, coupled with tankers rerouting to U.S. Gulf Coast ports for crude, has led to higher realized prices and increased export demand for American producers. ConocoPhillips, Chevron, and Exxon Mobil, with their significant domestic production and infrastructure ties to the Gulf, are highlighted as key beneficiaries and strong investment options.",
+            "banner_image": "https://247wallst.com/wp-content/uploads/2026/04/US-Navy.jpeg",
+            "source": "24/7 Wall St.",
+            "category_within_source": "General",
+            "source_domain": "24/7 Wall St.",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.931618"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.840959"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.731435"
+                }
+            ],
+            "overall_sentiment_score": 0.306445,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.406696",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.943109",
+                    "ticker_sentiment_score": "0.412048",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.894381",
+                    "ticker_sentiment_score": "0.414845",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.637465",
+                    "ticker_sentiment_score": "0.303622",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SMCI",
+                    "relevance_score": "0.553144",
+                    "ticker_sentiment_score": "0.084309",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "SLB provides April 2026 update highlighting progress in digital oilfield technology deployment",
+            "url": "https://energiesmedia.com/slb-2026-digital-oilfield-update-energy/",
+            "time_published": "20260411T203810",
+            "authors": [
+                "Emile"
+            ],
+            "summary": "SLB has announced significant progress in the deployment of digital oilfield technologies, moving beyond pilot stages to full-scale implementation. The company emphasizes that artificial intelligence, automation, and integrated data platforms are crucial for operational efficiency and represent a pivotal moment for the industry. This shift is driven by the need to manage costs, maximize performance, and create value in an evolving energy market.",
+            "banner_image": "https://b1006343.smushcdn.com/1006343/wp-content/uploads/2026/04/10-750x422.jpg?lossy=2&strip=1&webp=1",
+            "source": "Energies Media",
+            "category_within_source": "General",
+            "source_domain": "Energies Media",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.845663"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.945070"
+                }
+            ],
+            "overall_sentiment_score": 0.372313,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SLB",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.403122",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "HAL",
+                    "relevance_score": "0.722667",
+                    "ticker_sentiment_score": "0.336512",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.643821",
+                    "ticker_sentiment_score": "0.333979",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Kosmos Energy Stock Plummets After Downgrade and Public Offering - News and Statistics",
+            "url": "https://www.indexbox.io/blog/kosmos-energy-stock-drops-on-goldman-downgrade-and-offering-plan/",
+            "time_published": "20260411T040942",
+            "authors": [],
+            "summary": "Kosmos Energy's stock experienced a significant decline following a downgrade to a Sell rating by Goldman Sachs and the announcement of a planned public stock offering. Goldman Sachs cited the stock's substantial rally this year as making it overvalued. This drop also comes amid recent market volatility in the energy sector, influenced by a temporary halt in attacks on Iran by the U.S. President, which has shifted projections for global oil supply from a deficit to a potential surplus, leading investors to move away from energy holdings.",
+            "banner_image": "https://www.indexbox.io/landing/img/blog/telegram-fallback/7a213c6d90c7b3ce5694246f964bfee9.webp",
+            "source": "IndexBox",
+            "category_within_source": "General",
+            "source_domain": "IndexBox",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.916440"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.826644"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.634136"
+                }
+            ],
+            "overall_sentiment_score": -0.391695,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "KOS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.631147",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.631606",
+                    "ticker_sentiment_score": "-0.335793",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "DVN",
+                    "relevance_score": "0.645854",
+                    "ticker_sentiment_score": "-0.317286",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.639932",
+                    "ticker_sentiment_score": "-0.305289",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "0.605698",
+                    "ticker_sentiment_score": "-0.328127",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "WisdomTree Emerging Markets Corporate Bond Fund (NASDAQ:EMCB) Short Interest Down 96.1% in March",
+            "url": "https://www.marketbeat.com/instant-alerts/wisdomtree-emerging-markets-corporate-bond-fund-nasdaqemcb-short-interest-down-961-in-march-2026-04-10/",
+            "time_published": "20260411T010939",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "WisdomTree Emerging Markets Corporate Bond Fund (EMCB) saw its short interest drop by 96.1% in March, totaling 668 shares as of March 31st. This leaves only 0.0% of the company's shares sold short, with a short-interest ratio of 0.1 days based on average daily volume. Despite this significant decline in short interest, several institutional investors, including Occidental Asset Management, Integrated Wealth Concepts, LPL Financial, UBS, and Rockefeller Capital Management, either initiated or increased their positions in EMCB.",
+            "banner_image": null,
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.949853"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.743410"
+                }
+            ],
+            "overall_sentiment_score": 0.266703,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "EMCB",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.312477",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.601477",
+                    "ticker_sentiment_score": "0.203646",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Goldman Sachs initiates CVR Energy stock coverage with Sell rating",
+            "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-initiates-cvr-energy-stock-coverage-with-sell-rating-93CH-4607282",
+            "time_published": "20260411T003958",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "Goldman Sachs has initiated coverage of CVR Energy (NYSE:CVI) with a Sell rating and a $30.00 price target, citing concerns over capital allocation priorities focused on debt reduction and potential acquisitions rather than dividends. The stock currently trades slightly above this target at $30.53, though InvestingPro data suggests it is undervalued. The firm also expressed caution regarding potential downside risks to cash flow due to non-compliance with exemptions, projecting an 8% downside from current levels.",
+            "banner_image": "https://i-invdn-com.investing.com/news/news_six_pile_69x52._800x533_L_1419494215.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.901745"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.941462"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.728877"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.644825"
+                }
+            ],
+            "overall_sentiment_score": -0.407486,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CVI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.375442",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.748023",
+                    "ticker_sentiment_score": "-0.329276",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.638628",
+                    "ticker_sentiment_score": "-0.445324",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "DVN",
+                    "relevance_score": "0.647802",
+                    "ticker_sentiment_score": "-0.434833",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.648585",
+                    "ticker_sentiment_score": "-0.437104",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum (NYSE:OXY) - Stock Analysis",
+            "url": "https://simplywall.st/stocks/us/energy/nyse-oxy/occidental-petroleum",
+            "time_published": "20260410T220831",
+            "authors": [],
+            "summary": "This analysis provides an overview of Occidental Petroleum (NYSE:OXY), noting it is currently undervalued by 15.1% compared to its fair value. The company, which engages in oil and gas exploration and development and is strategically investing in carbon capture, is projected to see earnings growth of 23.5% per year despite having a high debt level and an unstable dividend track record. The article also highlights recent news, including an oil discovery and increased EPS estimates.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.913343"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.846134"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.941938"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.646282"
+                }
+            ],
+            "overall_sentiment_score": 0.216164,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.344077",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.649048",
+                    "ticker_sentiment_score": "0.129312",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.621603",
+                    "ticker_sentiment_score": "0.133341",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Energy Rally Has Cooled for Occidental Petroleum. Here's Whether to Buy the Dip.",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/OXY-N/pressreleases/1246035/the-energy-rally-has-cooled-for-occidental-petroleum-here-s-whether-to-buy-the-dip/",
+            "time_published": "20260410T173612",
+            "authors": [
+                "Motley Fool"
+            ],
+            "summary": "Oxy's stock has pulled back from its 52-week high after a two-week ceasefire agreement in the Iranian conflict temporarily halted oil's rally. The article discusses Oxy's catalysts, challenges, and financial outlook, including its debt reduction efforts and production growth. It advises investors to consider the longevity of Middle East conflicts and global recession fears when deciding whether to buy the dip in Oxy's stock.",
+            "banner_image": "https://barchart-news-media-prod.aws.barchart.com/FC/cbe2d9655abd90d7d94b895e16a2e11f/%3Furl%3Dhttps%253a%252f%252fg.foolcdn.com%252feditorial%252fimages%252f862952%252foil-rig-in-oil-field.jpg%26amp%3Bw%3D700",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.933303"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.809597"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.649257"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.703617"
+                }
+            ],
+            "overall_sentiment_score": 0.13202,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.102695",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Discovers Oil Near Existing Infrastructure off Louisiana",
+            "url": "https://www.rigzone.com/news/occidental_discovers_oil_near_existing_infrastructure_off_louisiana-10-apr-2026-183423-article/",
+            "time_published": "20260410T130121",
+            "authors": [
+                "Jov Onsat"
+            ],
+            "summary": "Occidental Petroleum Corp announced an oil discovery in the Green Canyon Block 680 in the United States' Gulf of America. The \"Bandit\" well, located 125 miles south of Louisiana, found high-quality oil-bearing Miocene sands and has potential for subsea tie-backs to existing Occidental-operated facilities. This discovery strengthens Occidental's Gulf of America portfolio and contributes to long-term energy security, with Occidental holding a 45.375% stake, Chevron Corp 37.125%, and Woodside Energy Group Ltd 17.5%.",
+            "banner_image": "https://images.rigzone.com/images/news/articles/Occidental-Discovers-Oil-Near-Existing-Infrastructure-off-Louisiana-183423-582x327.webp",
+            "source": "Rigzone",
+            "category_within_source": "General",
+            "source_domain": "Rigzone",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.949739"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.735206"
+                }
+            ],
+            "overall_sentiment_score": 0.272854,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.400999",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.812171",
+                    "ticker_sentiment_score": "0.340418",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BKR",
+                    "relevance_score": "0.554815",
+                    "ticker_sentiment_score": "0.112214",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum Corp - Sees Q1 2026 average realized oil price worldwide $69.91/bbl - SEC filing",
+            "url": "https://www.marketscreener.com/news/occidental-petroleum-corp-sees-q1-2026-average-realized-oil-price-worldwide-69-91-bbl-sec-filin-ce7e50d8d08af224",
+            "time_published": "20260410T113423",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Occidental Petroleum Corp reported in an SEC filing that it anticipates an average realized oil price of $69.91 per barrel worldwide for the first quarter of 2026. This financial projection provides insight into the company's expected performance in the near future. The information was published on April 10, 2026, and is relevant for investors tracking the oil and gas sector.",
+            "banner_image": "https://cdn.zonebourse.com/static/resize/464/261//images//reuters/2019-04-24T113843Z_1_LYNXNPEF3N0WD_RTROPTP_3_OCCIDENTAL-HEADQUARTERS.JPG",
+            "source": "marketscreener.com",
+            "category_within_source": "General",
+            "source_domain": "marketscreener.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.902054"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.805859"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.714990"
+                }
+            ],
+            "overall_sentiment_score": 0.204103,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.903726",
+                    "ticker_sentiment_score": "0.310188",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.570428",
+                    "ticker_sentiment_score": "0.124368",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.601873",
+                    "ticker_sentiment_score": "0.119608",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum Corp - Sees Q1 2026 Average Realized Oil Price Worldwide $69.91/Bbl - SEC Filing",
+            "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN40S1G8:0-occidental-petroleum-corp-sees-q1-2026-average-realized-oil-price-worldwide-69-91-bbl-sec-filing/",
+            "time_published": "20260410T113323",
+            "authors": [
+                "Refinitiv"
+            ],
+            "summary": "Occidental Petroleum Corporation (OXY) anticipates an average realized oil price worldwide of $69.91 per barrel for the first quarter of 2026. This financial projection was disclosed in a recent SEC filing.",
+            "banner_image": "https://s3.tradingview.com/news/logo/reuters--theme-light.svg",
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.939801"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.747764"
+                }
+            ],
+            "overall_sentiment_score": 0.182229,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.166395",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental (NYSE: OXY) outlines Q1 2026 pricing and share metrics",
+            "url": "https://www.stocktitan.net/sec-filings/OXY/8-k-occidental-petroleum-corp-de-reports-material-event-e5ac9492b247.html",
+            "time_published": "20260410T111522",
+            "authors": [],
+            "summary": "Occidental Petroleum Corporation (NYSE: OXY) has filed an 8-K outlining key financial factors for its first-quarter 2026 results, including average diluted shares outstanding of 1,006.9 million. The company reported its average realized worldwide oil price at $69.91 per barrel, NGLs at $18.99 per barrel, and natural gas at $1.20 per Mcf. The filing emphasizes that this is not a full earnings report but rather a preliminary summary of factors, with extensive cautionary language regarding forward-looking statements.",
+            "banner_image": "https://www.sec.gov/Archives/edgar/data/0000797468/000162828026024581/imagea.jpg",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.941533"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.748325"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.733720"
+                }
+            ],
+            "overall_sentiment_score": 0.034727,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.021455",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Oak Thistle LLC Takes $1.09 Million Position in Occidental Petroleum Corporation $OXY",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-oak-thistle-llc-takes-109-million-position-in-occidental-petroleum-corporation-oxy-2026-04-10/",
+            "time_published": "20260410T095422",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Oak Thistle LLC has acquired a new stake of 26,472 shares in Occidental Petroleum Corporation (NYSE:OXY), valued at approximately $1.09 million during the fourth quarter. This move comes as other institutional investors are also adjusting their positions in the oil and gas producer. Occidental Petroleum recently reported beating Q4 EPS estimates and increasing its quarterly dividend, despite revenue falling short of expectations.",
+            "banner_image": "https://www.marketbeat.com/logos/occidental-petroleum-logo-1200x675.jpg",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.912095"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.922996"
+                }
+            ],
+            "overall_sentiment_score": 0.283274,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.226109",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "WFC",
+                    "relevance_score": "0.627073",
+                    "ticker_sentiment_score": "0.304511",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Zacks Market Edge Highlights: Occidental Petroleum, Archer Daniels Midland, Innovative Industrial Properties, Magnolia Oil & Gas and Malibu Boats",
+            "url": "https://www.tradingview.com/news/zacks:de4db0785094b:0-zacks-market-edge-highlights-occidental-petroleum-archer-daniels-midland-innovative-industrial-properties-magnolia-oil-gas-and-malibu-boats/",
+            "time_published": "20260410T093701",
+            "authors": [],
+            "summary": "The Zacks Market Edge podcast, hosted by Tracey Ryniec, discusses how to find top-performing stocks using the Zacks Rank. This episode highlights five companies recently added to the Zacks #1 Rank (Strong Buy) list: Occidental Petroleum (OXY), Archer Daniels Midland (ADM), Innovative Industrial Properties (IIPR), Magnolia Oil & Gas (MGY), and Malibu Boats (MBUU), detailing their recent performance and reasons for their strong buy ratings based on revised earnings estimates.",
+            "banner_image": "https://s3.tradingview.com/news/logo/zacks--theme-light.svg",
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.903725"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.814514"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.704890"
+                },
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "0.630793"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.649451"
+                }
+            ],
+            "overall_sentiment_score": 0.4275,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ADM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.409473",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.903042",
+                    "ticker_sentiment_score": "0.391353",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Announces Gulf of America Oil Discovery at Bandit",
+            "url": "https://www.euro-petrole.com/occidental-announces-gulf-of-america-oil-discovery-at-bandit-n-i-29941",
+            "time_published": "20260410T074731",
+            "authors": [],
+            "summary": "Occidental (NYSE: OXY) announced an oil discovery at the Bandit prospect in the Gulf of America, approximately 125 miles south of the Louisiana coast. The exploration well in Green Canyon Block 680 encountered high-quality, oil-bearing Miocene sands. Occidental holds a 45.375% working interest in the Bandit prospect, with co-owners Chevron U.S.A. Inc. (37.125%) and Woodside Energy (17.5%), and they are currently evaluating the results.",
+            "banner_image": null,
+            "source": "Euro-petrole.com",
+            "category_within_source": "General",
+            "source_domain": "Euro-petrole.com",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.923297"
+                }
+            ],
+            "overall_sentiment_score": 0.319939,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.433223",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.610505",
+                    "ticker_sentiment_score": "0.233979",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Cliftonlarsonallen Wealth Advisors LLC Sells 9,199 Shares of EOG Resources, Inc. $EOG",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-cliftonlarsonallen-wealth-advisors-llc-sells-9199-shares-of-eog-resources-inc-eog-2026-04-09/",
+            "time_published": "20260410T060734",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Cliftonlarsonallen Wealth Advisors LLC has reduced its stake in EOG Resources, Inc. by 2.8%, selling 9,199 shares and now owning 315,825 shares valued at approximately $33.17 million. Company insiders have also been net sellers, with CFO Ann D. Janssen and COO Jeffrey R. Leitzell selling a combined 18,230 shares over the last three months. Despite these sales, analysts generally maintain a \"Hold\" rating with an average price target of $148.11, while EOG Resources continues to offer a quarterly dividend of $1.02, representing a 2.9% yield.",
+            "banner_image": "https://www.marketbeat.com/logos/eog-resources-inc-logo-1200x675.png?v=20221021083622",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.940756"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.821026"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.736493"
+                }
+            ],
+            "overall_sentiment_score": -0.131117,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.103084",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.600275",
+                    "ticker_sentiment_score": "-0.312910",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental finds oil at Bandit prospect in US Gulf",
+            "url": "https://www.workboat.com/occidental-finds-oil-at-bandit-prospect-in-us-gulf",
+            "time_published": "20260410T005210",
+            "authors": [
+                "Eric Haun"
+            ],
+            "summary": "Occidental Petroleum Corp. announced an oil discovery at the ultra-deep Bandit prospect in the U.S. Gulf, approximately 125 miles south of Louisiana. The exploration well found high-quality, oil-bearing Miocene sands, and Occidental holds a 45.375% working interest, with Chevron Corp. and Woodside Energy Group Ltd. as partners. The companies are evaluating development options, including a potential subsea tieback to existing infrastructure, underscoring the Gulf's importance for reliable domestic oil supply.",
+            "banner_image": null,
+            "source": "WorkBoat",
+            "category_within_source": "General",
+            "source_domain": "WorkBoat",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.927777"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.605358"
+                }
+            ],
+            "overall_sentiment_score": 0.431024,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.514653",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.846228",
+                    "ticker_sentiment_score": "0.345453",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "WDC News | WESTERN DIGITAL CORP (NASDAQ:WDC)",
+            "url": "https://www.chartmill.com/stock/quote/WDC/news",
+            "time_published": "20260409T220859",
+            "authors": [
+                "Chartmill"
+            ],
+            "summary": "This article provides a list of recent news, press releases, and analyses concerning Western Digital Corp (NASDAQ:WDC). It shows headlines spanning the last few days, covering market reactions to global events like Iran developments and individual company performance. The compilation highlights WDC's perceived growth and technical strength within broader market contexts.",
+            "banner_image": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/WDC.svg",
+            "source": "ChartMill",
+            "category_within_source": "General",
+            "source_domain": "ChartMill",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.923185"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.826905"
+                }
+            ],
+            "overall_sentiment_score": 0.019728,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.492270",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.610200",
+                    "ticker_sentiment_score": "-0.105883",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.616442",
+                    "ticker_sentiment_score": "-0.124945",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.579613",
+                    "ticker_sentiment_score": "-0.143655",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.591421",
+                    "ticker_sentiment_score": "-0.114987",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum Just Discovered Oil in an Exploratory Well Off the Gulf of America. Here Are 2 More Stocks That Could Soar as a Result.",
+            "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/1227532/occidental-petroleum-just-discovered-oil-in-an-exploratory-well-off-the-gulf-of-america-here-are-2-more-stocks-that-could-soar-as-a-result/",
+            "time_published": "20260409T190815",
+            "authors": [
+                "Motley Fool"
+            ],
+            "summary": "Occidental Petroleum announced a significant oil discovery in an exploratory well at its Bandit site, located in the Gulf of America. This discovery is important as it could potentially be connected to existing facilities. Other companies, Chevron and Woodside Energy Group, also hold stakes in the Bandit project, suggesting they too could benefit from this find alongside Occidental.",
+            "banner_image": "https://barchart-news-media-prod.aws.barchart.com/FC/ed1ea0a072bb93fd5b807ca5af54333c/%3Furl%3Dhttps%253a%252f%252fg.foolcdn.com%252feditorial%252fimages%252f864630%252foil-well-getty.jpg%26amp%3Bw%3D700",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.832145"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.739910"
+                }
+            ],
+            "overall_sentiment_score": 0.389193,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.445054",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.821938",
+                    "ticker_sentiment_score": "0.306834",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum Just Discovered Oil in an Exploratory Well Off the Gulf of America. Here Are 2 More Stocks That Could Soar as a Result.",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/OXY/pressreleases/1227532/occidental-petroleum-just-discovered-oil-in-an-exploratory-well-off-the-gulf-of-america-here-are-2-more-stocks-that-could-soar-as-a-result/",
+            "time_published": "20260409T183309",
+            "authors": [
+                "Motley Fool"
+            ],
+            "summary": "Occidental Petroleum recently announced a significant oil discovery at its Bandit site in the Gulf of America, holding over 45% stake in the project. This find is crucial as the Gulf region accounts for about 15% of U.S. oil production and the well could potentially yield 230 million barrels of oil equivalent. Chevron and Woodside Energy Group, who are also stakeholders in the Bandit prospect, stand to benefit alongside Occidental Petroleum from this discovery and the rising oil prices.",
+            "banner_image": "https://barchart-news-media-prod.aws.barchart.com/FC/ed1ea0a072bb93fd5b807ca5af54333c/%3Furl%3Dhttps%253a%252f%252fg.foolcdn.com%252feditorial%252fimages%252f864630%252foil-well-getty.jpg%26amp%3Bw%3D700",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.932403"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.815814"
+                }
+            ],
+            "overall_sentiment_score": 0.212084,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.496456",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.806046",
+                    "ticker_sentiment_score": "0.443254",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.591309",
+                    "ticker_sentiment_score": "-0.124239",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NFLX",
+                    "relevance_score": "0.585242",
+                    "ticker_sentiment_score": "-0.134176",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum Just Discovered Oil in an Exploratory Well Off the Gulf of America. Here Are 2 More Stocks That Could Soar as a Result.",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/CVX/pressreleases/1227532/occidental-petroleum-just-discovered-oil-in-an-exploratory-well-off-the-gulf-of-america-here-are-2-more-stocks-that-could-soar-as-a-result/",
+            "time_published": "20260409T180810",
+            "authors": [
+                "Motley Fool",
+                "Bram Berkowitz"
+            ],
+            "summary": "Occidental Petroleum announced a significant oil discovery at its Bandit site in the Gulf of America, potentially connectable to existing facilities, reinforcing the region's strategic importance for U.S. oil supply. This discovery also benefits joint venture partners Chevron and Woodside Energy Group, who hold stakes in the high-pressure, deep-water prospect. The article suggests these companies could see further stock gains, especially given the project's potential for substantial oil extraction and the current high oil prices.",
+            "banner_image": "https://barchart-news-media-prod.aws.barchart.com/FC/ed1ea0a072bb93fd5b807ca5af54333c/%3Furl%3Dhttps%253a%252f%252fg.foolcdn.com%252feditorial%252fimages%252f864630%252foil-well-getty.jpg%26amp%3Bw%3D700",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.904621"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.839216"
+                }
+            ],
+            "overall_sentiment_score": 0.395004,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.488267",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.717641",
+                    "ticker_sentiment_score": "0.346907",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum Just Discovered Oil in an Exploratory Well Off the Gulf of America. Here Are 2 More Stocks That Could Soar as a Result.",
+            "url": "https://www.fool.com/investing/2026/04/09/occidental-petroleum-just-discovered-oil-in-an-exp/",
+            "time_published": "20260409T180516",
+            "authors": [
+                "Bram Berkowitz"
+            ],
+            "summary": "Occidental Petroleum (OXY) has announced a significant oil discovery in the Bandit site off the Louisiana coast, within the area now referred to as the Gulf of America. This exploratory well, potentially one of the deepest, contains high-quality oil-bearing Miocene sands. Beyond Occidental, Chevron (CVX) and Woodside Energy Group (WDS) are also stakeholders in the Bandit project, and all three companies stand to benefit from this discovery, especially given its potential to yield 230 million barrels of oil equivalent.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F864630%2Foil-well-getty.jpg&w=3840&op=resize",
+            "source": "The Motley Fool",
+            "category_within_source": "General",
+            "source_domain": "The Motley Fool",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.948996"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.802223"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.625754"
+                }
+            ],
+            "overall_sentiment_score": 0.572281,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.620077",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.801822",
+                    "ticker_sentiment_score": "0.505883",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Chevron, Partners Find Oil In Gulf Deepwater Bandit Well",
+            "url": "https://www.benzinga.com/markets/commodities/26/04/51739115/chevron-partners-find-oil-in-gulf-deepwater-bandit-well",
+            "time_published": "20260409T171928",
+            "authors": [
+                "Lekha Gupta"
+            ],
+            "summary": "Chevron announced an oil discovery at the Bandit prospect in the deepwater Gulf of Mexico, highlighting its exploration strategy and the region's importance for domestic oil supply. The find comes as Chevron's stock shows some intermediate-term strength despite broader market declines, with analysts maintaining a \"Buy\" rating. The company, along with partners Occidental Petroleum and Woodside Energy, will deliver its next financial update on May 1, 2026.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/07/24/article-header-background-image.png?quality=85&auto=webp&width=1300",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.945869"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.804310"
+                }
+            ],
+            "overall_sentiment_score": 0.284206,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.264251",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.720063",
+                    "ticker_sentiment_score": "0.257526",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Diamondback Energy Inc. stock underperforms Monday when compared to competitors",
+            "url": "https://www.msn.com/en-us/money/topstocks/diamondback-energy-inc-stock-underperforms-monday-when-compared-to-competitors/ar-AA1HhbCb?apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1",
+            "time_published": "20260409T170733",
+            "authors": [],
+            "summary": "Diamondback Energy Inc. (FANG) stock fell on Monday, underperforming its competitors in the energy sector. The stock closed down 1.62%, while its rivals saw gains or smaller losses, driven by a decline in crude oil prices.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.936292"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.846169"
+                }
+            ],
+            "overall_sentiment_score": 0.073463,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FANG",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.602054",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.710285",
+                    "ticker_sentiment_score": "0.221987",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.721082",
+                    "ticker_sentiment_score": "0.274657",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.734951",
+                    "ticker_sentiment_score": "0.338965",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Announces Gulf of America Oil Discovery at Bandit",
+            "url": "https://www.euro-petrole.com/occidental-announces-gulf-of-america-oil-discovery-at-bandit-n-i-29940",
+            "time_published": "20260409T154528",
+            "authors": [],
+            "summary": "Occidental (NYSE: OXY) announced an oil discovery at the Bandit prospect in the Gulf of America, approximately 125 miles south of the Louisiana coast. The exploration well in Green Canyon Block 680 found high-quality, oil-bearing Miocene sands. Occidental operates the prospect with a 45.375% working interest, alongside co-owners Chevron U.S.A. Inc. (37.125%) and Woodside Energy (17.5%), and the discovery has potential for subsea tie-backs to existing Occidental facilities.",
+            "banner_image": null,
+            "source": "Euro-petrole.com",
+            "category_within_source": "General",
+            "source_domain": "Euro-petrole.com",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.915691"
+                }
+            ],
+            "overall_sentiment_score": 0.333454,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.410263",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.649531",
+                    "ticker_sentiment_score": "0.207420",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Petroleum Is Maintained at Overweight by Wells Fargo",
+            "url": "https://www.moomoo.com/news/post/68101837/occidental-petroleum-is-maintained-at-overweight-by-wells-fargo",
+            "time_published": "20260409T150810",
+            "authors": [],
+            "summary": "Wells Fargo has reiterated its Overweight rating on Occidental Petroleum (NYSE:OXY). This indicates a continued positive outlook on the company's stock performance from the financial institution.",
+            "banner_image": null,
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": 0.389834,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.390547",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "OXY: Wells Fargo Raises Price Target for Occidental Petroleum to $72 | OXY Stock News",
+            "url": "https://www.gurufocus.com/news/8784936/oxy-wells-fargo-raises-price-target-for-occidental-petroleum-to-72-oxy-stock-news",
+            "time_published": "20260409T144222",
+            "authors": [
+                "GuruFocus News"
+            ],
+            "summary": "Wells Fargo has increased its price target for Occidental Petroleum (OXY) to $72 from $69, while maintaining an \"Overweight\" rating. This move aligns with a broader positive sentiment from various analysts, including Citigroup, Truist Securities, HSBC, JP Morgan, and Mizuho, who have also adjusted their price targets upwards for OXY. Despite the positive analyst outlook, GuruFocus's estimated GF Value for OXY suggests a potential downside of 20.61% from its current price, indicating a divergence in valuation perspectives.",
+            "banner_image": "https://static.gurufocus.com/cdn-cgi/image/width=600,quality=100/logos/0C00000BY8.png?20",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.936288"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.840105"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.709368"
+                }
+            ],
+            "overall_sentiment_score": 0.418518,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.436026",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental reports oil discovery at Bandit prospect in Gulf of America",
+            "url": "https://www.msn.com/en-us/money/markets/occidental-reports-oil-discovery-at-bandit-prospect-in-gulf-of-america/ar-AA20wfmY?ocid=finance-verthp-feeds",
+            "time_published": "20260409T142518",
+            "authors": [],
+            "summary": "The article reports that Occidental has discovered oil at its Bandit prospect in the Gulf of America. Further details regarding the discovery, such as production estimates or project timelines, are not provided in the current content.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.944643"
+                }
+            ],
+            "overall_sentiment_score": 0.431289,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.424447",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SLB OneSubsea wins HPHT boosting contract for Shenandoah field in U.S. Gulf",
+            "url": "https://worldoil.com/news/2026/4/9/slb-onesubsea-wins-hpht-boosting-contract-for-shenandoah-field-in-u-s-gulf/",
+            "time_published": "20260409T133329",
+            "authors": [],
+            "summary": "SLB’s OneSubsea joint venture has secured a contract from Beacon Offshore Energy to provide a high-pressure, high-temperature (HPHT) multiphase boosting system for the Shenandoah field in the U.S. Gulf of Mexico. This system is designed to operate at pressures above 15,000 psi, enhancing recovery and extending the field life in challenging deepwater conditions. The project underscores the growing trend of utilizing advanced subsea technologies to optimize production from complex offshore assets.",
+            "banner_image": "https://worldoil.com/media/2u5pcrd4/onesubsea-shenandoah-contract-full-size.jpg?width=300",
+            "source": "World Oil",
+            "category_within_source": "General",
+            "source_domain": "World Oil",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.918535"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.847684"
+                }
+            ],
+            "overall_sentiment_score": 0.287058,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SLB",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.480212",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.622591",
+                    "ticker_sentiment_score": "0.240668",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.642572",
+                    "ticker_sentiment_score": "0.246049",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.649361",
+                    "ticker_sentiment_score": "0.231894",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.634382",
+                    "ticker_sentiment_score": "0.210543",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Freshpet Stock Climbs 3% as TD Cowen Raises Rating On Strong Sales",
+            "url": "https://www.tikr.com/blog/freshpet-stock-climbs-3-as-td-cowen-raises-rating-on-strong-sales",
+            "time_published": "20260409T130438",
+            "authors": [
+                "Aditya Raghunath"
+            ],
+            "summary": "Freshpet (FRPT) stock rose 3% after TD Cowen upgraded the company to Buy, setting an $80 price target, driven by strong fiscal 2025 results where the company surpassed $1 billion in annual revenue and achieved positive free cash flow a year early. Despite a challenging pet food market, Freshpet outgrew the category, maintained market share, and expanded margins, leading analysts to believe the worst is over and the company's growth trajectory is back on track. The upgrade highlights Freshpet's improving fundamentals, new retail strategies, and a stronger balance sheet, suggesting significant upside from its current trading price below the target.",
+            "banner_image": "https://res.cloudinary.com/tikr/images/w_2560,h_1707,c_scale/f_webp,q_auto/v1775733783/images/TIKR.com_FRPT-Freshpet-Inc_100966bb4e0/TIKR.com_FRPT-Freshpet-Inc_100966bb4e0.webp?_i=AA",
+            "source": "TIKR.com",
+            "category_within_source": "General",
+            "source_domain": "TIKR.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.902780"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.739655"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.609533"
+                }
+            ],
+            "overall_sentiment_score": 0.174348,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FRPT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.440484",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.629004",
+                    "ticker_sentiment_score": "-0.189555",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "HOLX",
+                    "relevance_score": "0.618796",
+                    "ticker_sentiment_score": "0.198900",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GPN",
+                    "relevance_score": "0.579149",
+                    "ticker_sentiment_score": "0.226146",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.571867",
+                    "ticker_sentiment_score": "0.207992",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Occidental Finds Oil in Exploratory Well in Gulf of Mexico",
+            "url": "https://www.bloomberg.com/news/articles/2026-04-09/occidental-finds-oil-in-exploratory-well-in-gulf-of-mexico",
+            "time_published": "20260409T122700",
+            "authors": [
+                "Joe Ryan"
+            ],
+            "summary": "Occidental Petroleum Corp. announced the discovery of oil in an exploratory well located in the Gulf of Mexico, approximately 125 miles south of Louisiana's coast. The crude was found within Miocene sand deposits at a site the company has named the Bandit prospect. This discovery was shared in a statement released on Thursday.",
+            "banner_image": null,
+            "source": "Bloomberg.com",
+            "category_within_source": "General",
+            "source_domain": "Bloomberg.com",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.949770"
+                }
+            ],
+            "overall_sentiment_score": 0.648183,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.608298",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "A Gulf well 125 miles off Louisiana hits oil, with Chevron aboard",
+            "url": "https://www.stocktitan.net/news/CVX/chevron-confirms-oil-discovery-at-bandit-prospect-in-gulf-of-6w580bobvo4j.html",
+            "time_published": "20260409T113720",
+            "authors": [],
+            "summary": "Chevron Corporation has confirmed a significant oil discovery at the Bandit prospect in the Gulf of America, approximately 125 miles south of Louisiana. The well encountered high-quality, oil-bearing Miocene sands. Operated by Occidental with a 45.375% working interest, Chevron U.S.A. Inc. holds a 37.125% working interest, and Woodside Energy holds 17.5%. This discovery is being evaluated for potential subsea tie-backs to existing facilities, aligning with Chevron's strategy for disciplined investment in the deepwater Gulf of America.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.925455"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.841927"
+                }
+            ],
+            "overall_sentiment_score": 0.309502,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.981899",
+                    "ticker_sentiment_score": "0.329644",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.745645",
+                    "ticker_sentiment_score": "0.254048",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Marathon and Valero Have Surged: Is the Party Over or Just Getting Started?",
+            "url": "https://247wallst.com/investing/2026/04/09/marathon-and-valero-have-surged-is-the-party-over-or-just-getting-started/",
+            "time_published": "20260409T113544",
+            "authors": [
+                "Trey Thoelcke"
+            ],
+            "summary": "Marathon Petroleum (MPC) and Valero Energy (VLO) have seen significant surges recently. For retirement-focused investors, the article suggests Marathon might be a more defensible entry point due to its cheaper forward multiple and substantial buyback program, while Valero carries more valuation risk if crack spreads normalize. The surge in WTI crude oil prices is a strong catalyst for both companies, widening crack spreads and boosting refiner margins, though a reversion to average crack spreads poses a primary risk.",
+            "banner_image": "https://247wallst.com/wp-content/uploads/2019/06/imageforentry22-drc.jpg",
+            "source": "24/7 Wall St.",
+            "category_within_source": "General",
+            "source_domain": "24/7 Wall St.",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.905878"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.803716"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.944929"
+                }
+            ],
+            "overall_sentiment_score": 0.029653,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VLO",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.065181",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MPC",
+                    "relevance_score": "0.916810",
+                    "ticker_sentiment_score": "0.321081",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LYB",
+                    "relevance_score": "0.636095",
+                    "ticker_sentiment_score": "-0.154215",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.623572",
+                    "ticker_sentiment_score": "-0.116426",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wells Fargo Adjusts Price Target on Occidental Petroleum to $72 From $69, Maintains Overweight Rating",
+            "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-occidental-petroleum-to-72-from-69-maintains-overweight-ratin-ce7e50dbd18df323",
+            "time_published": "20260409T111819",
+            "authors": [
+                "MT Newswires"
+            ],
+            "summary": "Wells Fargo has increased its price target for Occidental Petroleum (OXY) to $72 from $69, while reaffirming an Overweight rating on the stock. This adjustment reflects a positive outlook on the company, following recent news of an oil discovery in the Gulf of Mexico by Occidental Petroleum.",
+            "banner_image": "https://cdn.zonebourse.com/static/resize/464/261//images//reuters/2019-04-24T113843Z_1_LYNXNPEF3N0WD_RTROPTP_3_OCCIDENTAL-HEADQUARTERS.JPG",
+            "source": "www.marketscreener.com",
+            "category_within_source": "General",
+            "source_domain": "www.marketscreener.com",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.944155"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.803994"
+                }
+            ],
+            "overall_sentiment_score": 0.275558,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.294718",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Oil found 125 miles off Louisiana; operators study Gulf tie-back",
+            "url": "https://www.stocktitan.net/news/OXY/occidental-announces-gulf-of-america-oil-discovery-at-12wqqy1rxgw6.html",
+            "time_published": "20260409T110017",
+            "authors": [],
+            "summary": "Occidental (NYSE: OXY) announced an oil discovery at the Bandit prospect in the Gulf of America, located approximately 125 miles south of the Louisiana coast. The exploration well found high-quality, oil-bearing Miocene sands, with Occidental holding a 45.375% working interest alongside co-owners Chevron (37.125%) and Woodside Energy (17.5%). The partners are evaluating the results to determine next steps, with a potential for subsea tie-backs to existing Occidental-operated facilities.",
+            "banner_image": "https://ml.globenewswire.com/media/MGY0M2E2NDItOTY3NS00N2U2LWI1Y2MtNzg0YmEzZjAwNGQwLTEwMjAyMjYtMjAyNi0wNC0wOS1lbg==/tiny/Occidental-Petroleum-Corporati.png",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.922903"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.844465"
+                }
+            ],
+            "overall_sentiment_score": 0.223132,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.939597",
+                    "ticker_sentiment_score": "0.318840",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.721463",
+                    "ticker_sentiment_score": "0.221831",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "0.605427",
+                    "ticker_sentiment_score": "0.140014",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FANG",
+                    "relevance_score": "0.604236",
+                    "ticker_sentiment_score": "0.128429",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "A Look At Nabors Industries (NBR) Valuation After Middle East Tensions Lift Oil Prices",
+            "url": "https://www.sahmcapital.com/news/content/a-look-at-nabors-industries-nbr-valuation-after-middle-east-tensions-lift-oil-prices-2026-04-08",
+            "time_published": "20260409T073932",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Middle East tensions have driven oil prices higher, boosting Nabors Industries (NBR)'s stock. Despite its significant share price surge, analysts debate whether the stock is overvalued at $83.97 (fair value $71.25) or if its discounted cash flow model ($249.30) suggests it's deeply undervalued. Investors are encouraged to assess the company's valuation signals, including growth assumptions, debt concerns, and potential cash flow pressures.",
+            "banner_image": null,
+            "source": "Sahm",
+            "category_within_source": "General",
+            "source_domain": "Sahm",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.927902"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.817288"
+                }
+            ],
+            "overall_sentiment_score": 0.182236,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NBR",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.136447",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.568604",
+                    "ticker_sentiment_score": "0.206970",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.580872",
+                    "ticker_sentiment_score": "0.230712",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "0.589297",
+                    "ticker_sentiment_score": "0.235281",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.580480",
+                    "ticker_sentiment_score": "0.238513",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Trump Iran Ceasefire Crushes War Premium as Occidental Tops $1.51 Billion Turnover Chart",
+            "url": "https://www.bitget.com/amp/news/detail/12560605349819",
+            "time_published": "20260408T221500",
+            "authors": [
+                "101 finance"
+            ],
+            "summary": "Shares of Occidental Petroleum Corp. saw a significant decline of 5.04% despite a massive $1.51 billion turnover on April 8, 2026, primarily due to the removal of a \"war premium\" following President Trump's announcement of a two-week ceasefire with Iran. This diplomatic development led to a sharp drop in crude oil prices, shifting investor sentiment away from energy stocks. The article discusses ongoing market volatility, analyst ratings, Occidental's recent leadership change, and its strategic pivot towards core energy and carbon management amidst a cautious outlook on the ceasefire's durability.",
+            "banner_image": null,
+            "source": "Bitget",
+            "category_within_source": "General",
+            "source_domain": "Bitget",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.917757"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.804797"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.710023"
+                }
+            ],
+            "overall_sentiment_score": -0.39009,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.415110",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Chevron Corp Stock (CVX) Moved Down by 5.25% on Apr 8: What Investors Need To Know",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261762707-market-movers-cvx-20260408",
+            "time_published": "20260408T161526",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Chevron Corp (CVX) stock dropped by 5.25% on April 8, primarily due to a significant fall in crude oil prices. This decline was triggered by news of a two-week ceasefire deal between the United States and Iran, which included the reopening of the Strait of Hormuz, easing global supply concerns and impacting investor sentiment in energy stocks. Despite some positive company-specific news, broader geopolitical developments and their effect on oil prices overshadowed these factors, leading to a down day for Chevron and the wider energy sector.",
+            "banner_image": null,
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.943188"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.820330"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.746098"
+                }
+            ],
+            "overall_sentiment_score": -0.342061,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.428248",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.710067",
+                    "ticker_sentiment_score": "-0.331220",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.636763",
+                    "ticker_sentiment_score": "-0.331757",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Geopolitical Turmoil, Oil Prices, & the Impact on Texas E&Ps",
+            "url": "https://etfdb.com/thematic-investing-content-hub/geopolitical-turmoil-impact-texas-ep/",
+            "time_published": "20260408T161515",
+            "authors": [
+                "Elle Caruso Fitzgerald"
+            ],
+            "summary": "Ongoing geopolitical conflict, particularly involving the U.S., Israel, and Iran, has led to a significant surge in crude oil prices, reflecting a tightening global supply due to the effective closure of the Strait of Hormuz. This situation has removed approximately 12% of the global oil supply from the market, driving Brent crude futures to their highest levels since 2022. Consequently, there's an increased focus on domestic oil production, benefiting upstream exploration and production (E&P) companies, especially those in Texas, which are sensitive to spot price appreciation.",
+            "banner_image": "https://etfdb.com/media/W1siZiIsIjIwMjUvMDkvMDkvN2NvOGUybmw3Yl90aGVtYXRpY2ludmVzdGluZ19PVkVSTEFZXzE2MDB4MTIxXzF4LnBuZyJdXQ/thematicinvesting_OVERLAY_1600x121-1x.png",
+            "source": "ETF Database",
+            "category_within_source": "General",
+            "source_domain": "ETF Database",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.933042"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.812894"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.710633"
+                },
+                {
+                    "topic": "economy_monetary",
+                    "relevance_score": "0.625879"
+                }
+            ],
+            "overall_sentiment_score": 0.761188,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OILT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.837234",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "FANG",
+                    "relevance_score": "0.746848",
+                    "ticker_sentiment_score": "0.734803",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.714902",
+                    "ticker_sentiment_score": "0.731513",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.744721",
+                    "ticker_sentiment_score": "0.714315",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.609810",
+                    "ticker_sentiment_score": "0.746171",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Exxon Mobil Corp Stock (XOM) Moved Down by 6.02% on Apr 8: What Signal Does It Send?",
+            "url": "https://www.tradingkey.com/news/Market-Movers/261762260-market-movers-xom-20260408",
+            "time_published": "20260408T141525",
+            "authors": [
+                "TradingKey"
+            ],
+            "summary": "Exxon Mobil Corp (XOM) stock dropped by 6.02% on April 8, primarily due to a significant decline in crude oil prices following news of a potential Strait of Hormuz reopening and reduced geopolitical tensions. Compounding this, ExxonMobil reported production disruptions in Qatar and the UAE and faced an analyst downgrade from \"Hold\" to \"Sell.\" While Q1 earnings are still expected to exceed prior-quarter levels without timing effects, geopolitical shifts and production issues are impacting investor sentiment.",
+            "banner_image": "https://resource.tradingkey.com/cdn/images/logo/web-logo-dark.png",
+            "source": "TradingKey",
+            "category_within_source": "General",
+            "source_domain": "TradingKey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.949288"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.931482"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.722908"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.909892"
+                }
+            ],
+            "overall_sentiment_score": -0.314906,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.415967",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.687966",
+                    "ticker_sentiment_score": "-0.327798",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.603293",
+                    "ticker_sentiment_score": "-0.314157",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.560437",
+                    "ticker_sentiment_score": "-0.280642",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "BMO Capital Markets Issues Positive Forecast for Occidental Petroleum (NYSE:OXY) Stock Price",
+            "url": "https://www.marketbeat.com/instant-alerts/bmo-capital-markets-issues-positive-forecast-for-occidental-petroleum-nyseoxy-stock-price-2026-04-08/",
+            "time_published": "20260408T135718",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "BMO Capital Markets has increased its target price for Occidental Petroleum (NYSE:OXY) to $65 from $60, maintaining a \"market perform\" rating, which suggests a 12.9% upside. This follows similar target increases from other firms like Citigroup and Wells Fargo. Despite a consensus \"Hold\" rating from analysts with an average target of $59.74, the company beat Q4 EPS estimates while missing revenue expectations.",
+            "banner_image": "https://www.marketbeat.com/logos/occidental-petroleum-logo-1200x675.jpg",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.913221"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.847572"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.709612"
+                }
+            ],
+            "overall_sentiment_score": 0.281739,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.346928",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.632092",
+                    "ticker_sentiment_score": "0.204560",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "WFC",
+                    "relevance_score": "0.638219",
+                    "ticker_sentiment_score": "0.321664",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.631115",
+                    "ticker_sentiment_score": "0.224381",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Chevron Corporation stock: Oil plunge creates timely buying chance",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/chevron-corporation-stock-oil-plunge-creates-timely-buying-chance/69105015",
+            "time_published": "20260408T134452",
+            "authors": [
+                "Elena Harper"
+            ],
+            "summary": "Chevron Corporation's stock dropped significantly following a diplomatic de-escalation in the Middle East, which caused oil prices to plunge. Despite the immediate setback, the article suggests this presents a timely buying opportunity due to Chevron's integrated business model, consistent shareholder returns, and strategic advantages like its unique position in Venezuela and Permian basin dominance. The company's resilience to volatility and long-term growth potential make it an attractive investment despite current market fluctuations.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2404993_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.946920"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.820022"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.709256"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.638477"
+                }
+            ],
+            "overall_sentiment_score": 0.208616,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.417345",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.607812",
+                    "ticker_sentiment_score": "0.100803",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.643574",
+                    "ticker_sentiment_score": "0.119239",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FANG",
+                    "relevance_score": "0.648625",
+                    "ticker_sentiment_score": "0.145264",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Perspective: Morning Commentary for April 8",
+            "url": "https://www.stonex.com/en/insights/perspective-morning-commentary-for-april-8-2026-04-08/",
+            "time_published": "20260408T134016",
+            "authors": [
+                "Mike Castle"
+            ],
+            "summary": "Global markets are reacting positively to a two-week ceasefire between the U.S. and Iran, leading to a significant drop in crude oil prices and a sharp rise in stock futures. Despite the market's optimism, underlying geopolitical tensions persist, with both sides maintaining their core demands and reports of continued skirmishes on the ground. Concerns also exist regarding the logistical challenges of clearing the Strait of Hormuz and potential issues with insurance premiums.",
+            "banner_image": "https://micms.stonex.com//sites/default/files/inline-images/Grains_Banner_v2.jpg",
+            "source": "StoneX",
+            "category_within_source": "General",
+            "source_domain": "StoneX",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.941898"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.826481"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.705658"
+                }
+            ],
+            "overall_sentiment_score": 0.291627,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNEX",
+                    "relevance_score": "0.912334",
+                    "ticker_sentiment_score": "0.129098",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.603335",
+                    "ticker_sentiment_score": "0.306007",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.615805",
+                    "ticker_sentiment_score": "0.339475",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.600684",
+                    "ticker_sentiment_score": "0.320362",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.647340",
+                    "ticker_sentiment_score": "0.349857",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Exxon, Chevron, more oil stocks fall. Get used to it.",
+            "url": "https://www.msn.com/en-us/money/markets/exxon-mobil-stock-is-falling-why-energy-is-going-from-record-gains-to-a-major-slump/ar-AA20pCTj",
+            "time_published": "20260408T133854",
+            "authors": [],
+            "summary": "The article discusses the recent decline in oil stock prices for companies like Exxon and Chevron. It suggests that investors should anticipate this trend to continue. The broader implication is that the market for oil stocks is undergoing a shift.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.944740"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.838597"
+                }
+            ],
+            "overall_sentiment_score": -0.60372,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.638570",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.924729",
+                    "ticker_sentiment_score": "-0.606538",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.700230",
+                    "ticker_sentiment_score": "-0.632948",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "0.638324",
+                    "ticker_sentiment_score": "-0.621440",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.620600",
+                    "ticker_sentiment_score": "-0.636394",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Exxon Mobil Stock Is Falling. Why Energy Is Going From Record Gains to a Major Slump.",
+            "url": "https://www.barrons.com/articles/exxon-stock-price-oil-energy-8ceafa42",
+            "time_published": "20260408T132558",
+            "authors": [
+                "Callum Keown and Nate Wolf"
+            ],
+            "summary": "The article discusses the potential for Exxon Mobil stock and the broader energy sector to face a significant downturn, despite recent gains. The market may experience a rally, but energy stocks are expected to tumble, potentially leading to a challenging quarter for the sector.",
+            "banner_image": "https://images.barrons.com/im-23457985?width=700&height=466",
+            "source": "Barron's",
+            "category_within_source": "General",
+            "source_domain": "Barron's",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.901000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.814241"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.709240"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.600868"
+                }
+            ],
+            "overall_sentiment_score": -0.356395,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.425517",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.645356",
+                    "ticker_sentiment_score": "-0.345284",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.623928",
+                    "ticker_sentiment_score": "-0.308563",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Zacks Downgrades DaVita Stock Rating",
+            "url": "https://nationaltoday.com/us/co/denver/news/2026/04/08/davita-stock-rating-lowered-by-zacks-research/",
+            "time_published": "20260408T130739",
+            "authors": [],
+            "summary": "Zacks Research has downgraded DaVita (NYSE:DVA) stock from 'strong-buy' to 'hold', citing recent financial results and future outlook. This downgrade reflects mixed views among analysts and ongoing uncertainty in the dialysis industry. Investors will be monitoring how DaVita responds to this rating change and its impact on stock performance.",
+            "banner_image": null,
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.902803"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.844500"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.710637"
+                }
+            ],
+            "overall_sentiment_score": -0.114067,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DVA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.227651",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.616803",
+                    "ticker_sentiment_score": "-0.144342",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ANET",
+                    "relevance_score": "0.647044",
+                    "ticker_sentiment_score": "-0.107943",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.640520",
+                    "ticker_sentiment_score": "-0.110990",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PFE",
+                    "relevance_score": "0.638209",
+                    "ticker_sentiment_score": "0.102011",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Analysts Have Conflicting Sentiments on These Energy Companies: Occidental Petroleum (OXY), Targa Resources (TRGP) and Solaris Energy Infrastructure (SEI)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/OXY/pressreleases/1191943/analysts-have-conflicting-sentiments-on-these-energy-companies-occidental-petroleum-oxy-targa-resources-trgp-and-solaris-energy-infrastructure-sei/",
+            "time_published": "20260408T083852",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "Analysts have provided varied ratings for three energy companies: Occidental Petroleum (OXY), Targa Resources (TRGP), and Solaris Energy Infrastructure (SEI). Occidental Petroleum received a \"Hold\" rating from Barclays with a $59.00 price target, while Targa Resources was rated \"Buy\" by Barclays with a $255.00 price target. Solaris Energy Infrastructure also received a \"Buy\" rating from Barclays, with a price target of $74.00, and holds an overall \"Strong Buy\" analyst consensus.",
+            "banner_image": "https://www.theglobeandmail.com/resizer/v2/EWAHHM5IBRHXZCJ5SQVQIKJY7A.JPG?auth=c396b7c5f37a1d530ad4fe0921ff9ba1808faddc620485a01c23f747f012734b&width=300&height=200&quality=80&smart=true",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.908655"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.846557"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.941783"
+                }
+            ],
+            "overall_sentiment_score": 0.247283,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TRGP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.441334",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.936699",
+                    "ticker_sentiment_score": "0.022864",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Analysts Have Conflicting Sentiments on These Energy Companies: Occidental Petroleum (OXY), Targa Resources (TRGP) and Solaris Energy Infrastructure (SEI)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/OXY-N/pressreleases/1191943/analysts-have-conflicting-sentiments-on-these-energy-companies-occidental-petroleum-oxy-targa-resources-trgp-and-solaris-energy-infrastructure-sei/",
+            "time_published": "20260408T081536",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "Barclays analysts recently provided ratings for three energy companies: Occidental Petroleum (OXY), Targa Resources (TRGP), and Solaris Energy Infrastructure (SEI). Occidental Petroleum received a Hold rating from Betty Jiang with a $59.00 price target, aligning with a general analyst consensus of Hold for the stock. Targa Resources was given a Buy rating by Theresa Chen with a $255.00 price target, contributing to a Strong Buy consensus. Solaris Energy Infrastructure also received a Buy rating from David Anderson with a $74.00 price target, supporting a Strong Buy consensus for the company.",
+            "banner_image": "https://www.theglobeandmail.com/resizer/v2/7GNWTL73AVFRJNS7GXCYZF6UL4.jpg?auth=b3cf5c855238bb9399892e75136304bee3ce8af5cbfa1dd4f120dac5bf10d1e&width=300&height=200&quality=80&focal=2679%2C540",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.823752"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.733146"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.642258"
+                }
+            ],
+            "overall_sentiment_score": 0.215477,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.941189",
+                    "ticker_sentiment_score": "0.007752",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TRGP",
+                    "relevance_score": "0.865506",
+                    "ticker_sentiment_score": "0.442657",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Analysts Have Conflicting Sentiments on These Energy Companies: Occidental Petroleum (OXY), Targa Resources (TRGP) and Solaris Energy Infrastructure (SEI)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/TRGP-N/pressreleases/1191943/analysts-have-conflicting-sentiments-on-these-energy-companies-occidental-petroleum-oxy-targa-resources-trgp-and-solaris-energy-infrastructure-sei/",
+            "time_published": "20260408T081119",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "Analysts from Barclays and Truist Financial have issued varied ratings for three energy companies: Occidental Petroleum (OXY), Targa Resources (TRGP), and Solaris Energy Infrastructure (SEI). Occidental Petroleum received a consensus Hold rating with a target price reflecting a slight downside. Targa Resources earned a Strong Buy consensus, indicating potential upside, while Solaris Energy Infrastructure also received a Strong Buy consensus with a significant upside from current levels.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.939605"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.820378"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.941585"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.624749"
+                }
+            ],
+            "overall_sentiment_score": 0.339415,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SEI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.426896",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.900487",
+                    "ticker_sentiment_score": "0.037539",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TRGP",
+                    "relevance_score": "0.805882",
+                    "ticker_sentiment_score": "0.525392",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Analysts Have Conflicting Sentiments on These Energy Companies: Occidental Petroleum (OXY), Targa Resources (TRGP) and Solaris Energy Infrastructure (SEI)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/TRGP/pressreleases/1191943/analysts-have-conflicting-sentiments-on-these-energy-companies-occidental-petroleum-oxy-targa-resources-trgp-and-solaris-energy-infrastructure-sei/",
+            "time_published": "20260408T080850",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "This article examines analyst ratings for three energy companies: Occidental Petroleum (OXY), Targa Resources (TRGP), and Solaris Energy Infrastructure (SEI). While Occidental Petroleum received a consensus \"Hold\" rating, Targa Resources and Solaris Energy Infrastructure both garnered \"Buy\" or \"Strong Buy\" recommendations, indicating varying sentiments within the sector. Key analysts from Barclays and Truist Financial provided price targets and ratings for each company.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.943814"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.935539"
+                }
+            ],
+            "overall_sentiment_score": 0.131801,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TRGP",
+                    "relevance_score": "0.951145",
+                    "ticker_sentiment_score": "0.394890",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.897286",
+                    "ticker_sentiment_score": "-0.200354",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "AI Investing Insights - Official Homepage - Intellectia AI™",
+            "url": "https://intellectia.ai/en/stock/PBT/news",
+            "time_published": "20260408T053908",
+            "authors": [],
+            "summary": "This page provides news and event information for Permian Basin Royalty Trust (PBT), including recent dividend declarations and details of a settlement agreement with Blackbeard Operating. It also highlights a forthcoming special meeting initiated by a unit holder, SoftVest, to seek judicial modification of the Trust's indenture. The stock PBT is listed with current pricing, and the page further presents various AI-powered tools and market resources offered by Intellectia AI.",
+            "banner_image": null,
+            "source": "Intellectia AI",
+            "category_within_source": "General",
+            "source_domain": "Intellectia AI",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.949051"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.824447"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.728733"
+                }
+            ],
+            "overall_sentiment_score": 0.077902,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PBT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.077282",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.623078",
+                    "ticker_sentiment_score": "0.126764",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.647496",
+                    "ticker_sentiment_score": "0.139134",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.611272",
+                    "ticker_sentiment_score": "0.128798",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.617132",
+                    "ticker_sentiment_score": "0.131715",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        }
+    ]
+}

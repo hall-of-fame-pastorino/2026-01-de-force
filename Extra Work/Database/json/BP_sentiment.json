@@ -1,0 +1,2016 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Crude Prices Stay Above $90: Are MTDR, SM and BP Poised for Gains?",
+            "url": "https://www.tradingview.com/news/zacks:242738815094b:0-crude-prices-stay-above-90-are-mtdr-sm-and-bp-poised-for-gains/",
+            "time_published": "20260410T190944",
+            "authors": [],
+            "summary": "Benchmark oil prices have surged above $90 due to geopolitical tensions in the Middle East, despite a recent ceasefire announcement. This elevated price environment is expected to benefit upstream oil and gas companies with oil-weighted production. Matador Resources (MTDR), SM Energy (SM), and BP plc (BP) are highlighted as companies poised for gains, each holding a Zacks Rank #1 (Strong Buy).",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.901521"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.819969"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.739675"
+                }
+            ],
+            "overall_sentiment_score": 0.368805,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.403102",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.561558",
+                    "ticker_sentiment_score": "0.311588",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.587809",
+                    "ticker_sentiment_score": "0.326268",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP says Richard Harding to replace Emma Delaney as BP customers & products chief",
+            "url": "https://www.reuters.com/legal/transactional/bp-says-richard-harding-replace-emma-delaney-bp-customers-products-chief-2026-04-10/",
+            "time_published": "20260410T105700",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "BP announced that Richard Harding will replace Emma Delaney as the interim head of its customers and products business starting April 13. This change follows Emma Delaney's appointment as the next CEO of OMV, effective in September. Harding, who joined BP in 1992, previously took charge of sales and marketing under Delaney in February after a two-year hiatus.",
+            "banner_image": "https://www.reuters.com/resizer/v2/FPB7QEXWRNJKNGCQLY6Z6ZASSA.jpg?auth=0d2a293e423a652770562d84cacf5427cb2ba8ca552424f670c26570032db8dc&width=1920&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.823022"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.712596"
+                }
+            ],
+            "overall_sentiment_score": 0.014627,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.006573",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Rep. Jonathan L. Jackson Buys BP p.l.c. (NYSE:BP) Stock",
+            "url": "https://www.marketbeat.com/instant-alerts/rep-jonathan-l-jackson-buys-bp-plc-nysebp-stock-2026-04-10/",
+            "time_published": "20260410T060920",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Representative Jonathan L. Jackson (D-IL) recently purchased shares of BP p.l.c. (NYSE:BP) in mid-March, disclosing trades ranging from $1,001 to $50,000 in his Morgan Stanley IRA. This comes as BP has beaten quarterly EPS estimates and pays a 4.4% annual dividend, despite facing governance scrutiny over its return to oil and gas. Analysts generally view the stock positively, with Morgan Stanley upgrading it to an \"overweight\" rating.",
+            "banner_image": "https://www.marketbeat.com/logos/bp-plc-logo-1200x675.jpg?v=2019",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.933737"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.803245"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.702080"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.649998"
+                }
+            ],
+            "overall_sentiment_score": 0.00443,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.337390",
+                    "ticker_sentiment_score": "0.036903",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Can Petrobras' Pre-Salt Dominance Keep Driving Strong Growth? (Revised)",
+            "url": "https://www.tradingview.com/news/zacks:0fb4a47ba094b:0-can-petrobras-pre-salt-dominance-keep-driving-strong-growth-revised/",
+            "time_published": "20260410T060920",
+            "authors": [],
+            "summary": "Petrobras continues to leverage its dominance in Brazil's pre-salt oil fields, expecting an 11% production increase in 2025 despite weaker oil prices, thanks to highly productive assets like Búzios and Mero. The company's pre-salt projects have breakeven costs below $40 per barrel and attract significant capital expenditure, reinforcing its position for sustained growth. Other oil giants like BP and Shell are also investing heavily in Brazil's pre-salt region, highlighting its strategic importance in long-term oil production and cash flow.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.910832"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.900641"
+                }
+            ],
+            "overall_sentiment_score": 0.047306,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.341407",
+                    "ticker_sentiment_score": "0.014552",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BP Stock (BP) Opinions on Oil Price Surge Amid Geopolitical Tensions",
+            "url": "https://www.moomoo.com/news/post/68120691/bp-stock-bp-opinions-on-oil-price-surge-amid-geopolitical",
+            "time_published": "20260410T000920",
+            "authors": [],
+            "summary": "The article discusses the impact of geopolitical tensions on oil prices and how these price surges affect BP stock. It suggests that while higher oil prices generally benefit oil companies like BP, the specific geopolitical context and market reactions are crucial for investors to consider. The article aims to provide insights into expert opinions on BP's performance in such volatile periods.",
+            "banner_image": null,
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.919291"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.813641"
+                }
+            ],
+            "overall_sentiment_score": 0.351791,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.367559",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Jim Cramer on BP p.l.c: “I Say Kaching Kaching”",
+            "url": "https://www.insidermonkey.com/blog/jim-cramer-on-bp-p-l-c-i-say-kaching-kaching-1735065/",
+            "time_published": "20260409T144010",
+            "authors": [
+                "Syeda Seirut Javed"
+            ],
+            "summary": "Jim Cramer commented on BP p.l.c. (NYSE: BP), suggesting that it might be a good time to sell the stock due to its recent \"parabolic move.\" Although acknowledging BP's potential, the article highlights the belief that certain AI stocks offer greater promise for higher and quicker returns. It recommends readers explore a report on a specific AI stock with high upside potential.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/ok79XsySpUnZ94OkgMVTjAqvP9LmJHMtkKFCxsKtDwQ/resize:fit:480:720:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2021/04/30060223/adam-nowakowski-MFms-wkv3Ow-unsplash.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.928648"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.839160"
+                }
+            ],
+            "overall_sentiment_score": -0.230839,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.230950",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "The debate over climate resolutions has reached a climax as major shareholders of BP PLC (BP.US) have intensified their calls for change.",
+            "url": "https://www.moomoo.com/news/post/68095771/the-debate-over-climate-resolutions-has-reached-a-climax-as",
+            "time_published": "20260409T114010",
+            "authors": [],
+            "summary": "Major shareholders of BP PLC have intensified their demands for changes to the company's climate resolutions, bringing the debate to a head. This indicates growing pressure on BP to address climate-related concerns from its key investors.",
+            "banner_image": null,
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.918100"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.718565"
+                }
+            ],
+            "overall_sentiment_score": 0.045966,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.304383",
+                    "ticker_sentiment_score": "0.002627",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wells Fargo Maintains BP PLC(BP.US) With Hold Rating, Raises Target Price to $54",
+            "url": "https://www.moomoo.com/news/post/68091241/wells-fargo-maintains-bp-plc-bpus-with-hold-rating-raises",
+            "time_published": "20260409T103855",
+            "authors": [],
+            "summary": "Wells Fargo has reiterated its Hold rating for BP PLC (BP.US) and increased its target price to $54. This adjustment reflects the firm's updated outlook on the oil major's valuation.",
+            "banner_image": null,
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.932839"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.741366"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.638793"
+                }
+            ],
+            "overall_sentiment_score": 0.429749,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.423570",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP Rises as Oil Prices Climb, ME Group Strikes Asda Deal",
+            "url": "https://nationaltoday.com/us/dc/washington/news/2026/04/09/bp-rises-as-oil-prices-climb-me-group-strikes-asda-deal/",
+            "time_published": "20260409T083936",
+            "authors": [],
+            "summary": "BP shares rose as crude oil prices climbed due to escalating tensions between the US and Iran. ME Group International also saw a significant jump in its stock after partnering with Asda to install up to 700 Wash.ME laundry machines in the grocer's stores. This mixed market performance highlights volatility in UK markets, with energy firms benefiting from commodity prices while other sectors face headwinds.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69d767cf14ce2.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.912168"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.821279"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.700861"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.615905"
+                }
+            ],
+            "overall_sentiment_score": 0.003812,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.321599",
+                    "ticker_sentiment_score": "0.025943",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Bp Announces Gas Discovery Offshore Egypt With Fast-track Potential",
+            "url": "https://www.moomoo.com/news/post/68024763/bp-announces-gas-discovery-offshore-egypt-with-fast-track-potential",
+            "time_published": "20260408T092549",
+            "authors": [],
+            "summary": "BP has announced a new gas discovery offshore Egypt within the North Damietta Offshore Concession. The Atoll-1 deepwater exploration well, located in the North Damietta Offshore Concession, encountered approximately 50 meters of gas pay and is expected to be fast-tracked for development. This discovery, situated near existing infrastructure, highlights BP's commitment to Egypt and its strategy of exploring in established basins.",
+            "banner_image": null,
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.920646"
+                }
+            ],
+            "overall_sentiment_score": 0.260039,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.341419",
+                    "ticker_sentiment_score": "0.048299",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BKR",
+                    "relevance_score": "0.572784",
+                    "ticker_sentiment_score": "0.334033",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SLB",
+                    "relevance_score": "0.643887",
+                    "ticker_sentiment_score": "0.351653",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "HAL",
+                    "relevance_score": "0.561218",
+                    "ticker_sentiment_score": "0.318296",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP, Shell and Centrica drop with crude in wake of new Iran 'ceasefire'",
+            "url": "https://uk.finance.yahoo.com/news/bp-shell-centrica-drop-crude-081900731.html",
+            "time_published": "20260408T081049",
+            "authors": [
+                "Proactive"
+            ],
+            "summary": "Shares of major UK energy companies BP, Shell, and Centrica dropped significantly following news of a two-week ceasefire agreement in the US-Iran conflict and potential reopening of the Strait of Hormuz. Crude oil prices, specifically Brent and WTI, slumped over 16% as the market reacted to the removal of geopolitical risk premium. Analysts, however, suggest that while a short-term drop is expected, crude oil prices are unlikely to return to pre-conflict levels due to persistent geopolitical risks and the time needed for industry operations to normalize in the Persian Gulf.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/qG2mj7k9UcTA0eFQ9WMf4g--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTU0MA--/https://media.zenfs.com/en/proactive_uk_164/0da09cf2bbfbcce775202637f6359f0e",
+            "source": "Yahoo Finance UK",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance UK",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.930357"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.817680"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.631320"
+                }
+            ],
+            "overall_sentiment_score": -0.368948,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.446462",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.617412",
+                    "ticker_sentiment_score": "-0.325523",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.606291",
+                    "ticker_sentiment_score": "-0.311196",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "BP Chair Manifold faces re-election battle as opposition mounts over blocked climate resolution",
+            "url": "https://seekingalpha.com/news/4573044-bp-chair-manifold-faces-re-election-battle-as-opposition-mounts-over-blocked-climate-resolution",
+            "time_published": "20260407T161200",
+            "authors": [
+                "Carl Surran"
+            ],
+            "summary": "BP's Chair, Albert Manifold, is facing opposition for re-election from proxy advisor Glass Lewis and investment group Legal & General. The dissent stems from BP's decision to block a climate-related resolution ahead of its April 23 annual general meeting. This development highlights growing pressure on the company regarding its climate policies.",
+            "banner_image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1355656134/image_1355656134.jpg?io=getty-c-w630",
+            "source": "Seeking Alpha",
+            "category_within_source": "General",
+            "source_domain": "Seeking Alpha",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.939029"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.748880"
+                }
+            ],
+            "overall_sentiment_score": -0.410171,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.406382",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "(BP) Volatility Zones as Tactical Triggers",
+            "url": "https://news.stocktradersdaily.com/news_release/39/BP_Volatility_Zones_as_Tactical_Triggers_040726111002_1775574602.html",
+            "time_published": "20260407T111000",
+            "authors": [
+                "Quantitative Research Desk"
+            ],
+            "summary": "This article from Stock Traders Daily analyzes Bp P.l.c. (NYSE: BP) using AI models to provide tactical triggers based on volatility zones. It identifies a near-term neutral sentiment amidst mid and long-term strength and outlines institutional trading strategies including position trading, momentum breakout, and risk hedging with specific entry, target, and stop-loss zones. The analysis also provides multi-timeframe signal strengths, support, and resistance levels for BP.",
+            "banner_image": "https://news.stocktradersdaily.com/media/767951_BP_graph.jpg",
+            "source": "Stock Traders Daily",
+            "category_within_source": "General",
+            "source_domain": "Stock Traders Daily",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.948531"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.731526"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.642087"
+                }
+            ],
+            "overall_sentiment_score": -0.083542,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.099988",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Aker BP Starts Production at Symra in Norwegian North Sea",
+            "url": "https://www.rigzone.com/news/aker_bp_starts_production_at_symra_in_norwegian_north_sea-07-apr-2026-183389-article/",
+            "time_published": "20260407T110915",
+            "authors": [
+                "Jov Onsat"
+            ],
+            "summary": "Aker BP has commenced production at the Symra field in the Norwegian North Sea, nine months ahead of schedule. This field is expected to contribute approximately 63 million barrels of oil equivalent to the Eiga area and represents a new reservoir type for the Norwegian shelf. Symra is the second tieback to the Ivar Aasen platform, with modifications made to process output at both Ivar Aasen and Edvard Grieg platforms.",
+            "banner_image": "https://images.rigzone.com/images/news/articles/Aker-BP-Starts-Production-at-Symra-in-Norwegian-North-Sea-183389-582x327.webp",
+            "source": "Rigzone",
+            "category_within_source": "General",
+            "source_domain": "Rigzone",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.917096"
+                }
+            ],
+            "overall_sentiment_score": 0.268726,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.949412",
+                    "ticker_sentiment_score": "0.322147",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "HAL",
+                    "relevance_score": "0.737190",
+                    "ticker_sentiment_score": "0.267946",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.607459",
+                    "ticker_sentiment_score": "0.206570",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DVN",
+                    "relevance_score": "0.591479",
+                    "ticker_sentiment_score": "0.185222",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Glass Lewis recommends vote against BP chair over blocked climate resolution",
+            "url": "https://www.marketscreener.com/news/glass-lewis-recommends-vote-against-bp-chair-over-blocked-climate-resolution-ce7e51d3dc8ff227",
+            "time_published": "20260407T110915",
+            "authors": [
+                "Shadia Nasralla",
+                "Stephanie Kelly"
+            ],
+            "summary": "Proxy advisor Glass Lewis has recommended BP shareholders vote against chairman Albert Manifold due to the company blocking a climate-related resolution from its annual general meeting. The resolution, filed by Follow This, called for BP to disclose its strategy under declining oil and gas demand scenarios. Legal & General Investment Management, a significant BP shareholder, also plans to vote against Manifold for similar reasons.",
+            "banner_image": "https://cdn.zonebourse.com/static/resize/768/432//images/reuters/2026-03/2026-03-16T185030Z_1_LYNXMPEM2F16T_RTROPTP_4_IRAN-CRISIS-BP.JPG",
+            "source": "marketscreener.com",
+            "category_within_source": "General",
+            "source_domain": "marketscreener.com",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.936392"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.849375"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.742273"
+                }
+            ],
+            "overall_sentiment_score": -0.444825,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.425736",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "BP 'Optimizes Portfolio' and Sells 13 Thorntons Stores to Giant Oil -- OPIS",
+            "url": "https://www.moomoo.com/news/post/67939764/bp-optimizes-portfolio-and-sells-13-thorntons-stores-to-giant",
+            "time_published": "20260406T214054",
+            "authors": [],
+            "summary": "BP has sold 13 Thorntons convenience stores and gas stations to Giant Oil, marking a strategic move to optimize its portfolio. This transaction is part of BP's broader efforts to streamline its assets and focus on core operations. The sale was confirmed by OPIS, highlighting the ongoing shifts in the retail fuel and convenience store market.",
+            "banner_image": null,
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.945110"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.742750"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.646637"
+                }
+            ],
+            "overall_sentiment_score": 0.327163,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.317719",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP names new deputy CEO, now has two women leading the supermajor",
+            "url": "https://www.bizjournals.com/houston/news/2026/04/06/bp-deputy-ceo-carol-howle-portfolio-strategy.html",
+            "time_published": "20260406T193938",
+            "authors": [
+                "Naomi Klinge"
+            ],
+            "summary": "BP has appointed Carol Howle as its new deputy CEO, a role revived to oversee the company's ongoing portfolio review and strategy development. Howle's appointment means BP now has two women in top leadership positions. The company is actively working to divest $20 billion in assets by the end of 2027.",
+            "banner_image": "https://media.bizj.us/view/img/13172784/carol-howle-bp*900xx2329-1310-3-0.webp",
+            "source": "The Business Journals",
+            "category_within_source": "General",
+            "source_domain": "The Business Journals",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.941722"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.741333"
+                }
+            ],
+            "overall_sentiment_score": 0.218664,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.216849",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Proxy Adviser Asks BP Shareholders to Oppose Cancelation of Certain Climate Reporting",
+            "url": "https://news.futunn.com/en/post/71111763/proxy-adviser-asks-bp-shareholders-to-oppose-cancelation-of-certain",
+            "time_published": "20260405T120957",
+            "authors": [
+                "MT Newswires"
+            ],
+            "summary": "A proxy adviser is urging BP shareholders to vote against the cancellation of certain climate reporting requirements. While the article headline signals this, the body content quickly shifts to Unity Software's fourth-quarter financial results, reporting revenue of $609 million and a loss of 66 cents per share. This suggests the article might be a combination of unrelated news snippets or a truncated report on BP.",
+            "banner_image": null,
+            "source": "富途牛牛",
+            "category_within_source": "General",
+            "source_domain": "富途牛牛",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.914959"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.835814"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.721923"
+                }
+            ],
+            "overall_sentiment_score": -0.338708,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.345373",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "BP (NYSE:BP) - Stock Analysis",
+            "url": "https://simplywall.st/stocks/us/energy/nyse-bp/bp",
+            "time_published": "20260405T094054",
+            "authors": [],
+            "summary": "This report provides a comprehensive stock analysis of BP (NYSE:BP), an integrated energy company. It covers valuation, future growth prospects, past performance, financial health, dividend information, and management. BP is currently trading at a premium compared to its fair value, with earnings projected to grow by 22.8% annually, and offers a dividend yield of 4.25%.",
+            "banner_image": "https://simplywall.st/cdn-cgi/image/format=auto,fit=cover,q=80,blur=0,metadata=none/https://images.simplywall.st/asset/logos/www.bp.com?size=150",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.926907"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.825949"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.938302"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.610646"
+                }
+            ],
+            "overall_sentiment_score": 0.01244,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.340139",
+                    "ticker_sentiment_score": "0.014560",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BP PLC Stock Intrinsic Values",
+            "url": "https://www.gurufocus.com/stock/LSE:BP.B.PFD/analysis/valuations",
+            "time_published": "20260404T090916",
+            "authors": [],
+            "summary": "This article from GuruFocus.com, while titled for \"BP PLC Stock Intrinsic Values,\" primarily presents an analysis of Apple Inc.'s intrinsic value using various valuation methods like Projected FCF, Graham Number, Peter Lynch Fair Value, and Earnings Power Value (EPV). It details the calculations for each method, explaining how factors such as free cash flow, book value, PS Ratio, earnings per share, and operating margins contribute to these valuations. The piece also briefly mentions BP PLC with its stock symbol and some basic financial data, but the bulk of the content serves as a preview using Apple Inc. as an example.",
+            "banner_image": "https://static.gurufocus.com/logos/0C000006ZW.png?14",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.901181"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.800602"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.702931"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.640998"
+                }
+            ],
+            "overall_sentiment_score": 0.099139,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.300622",
+                    "ticker_sentiment_score": "0.009355",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.705211",
+                    "ticker_sentiment_score": "0.146822",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Proxy adviser ISS recommends vote against BP board over attempt to scrap some climate reporting",
+            "url": "https://www.reuters.com/sustainability/cop/proxy-adviser-iss-recommends-vote-against-bp-board-over-attempt-scrap-some-2026-04-04/",
+            "time_published": "20260404T083550",
+            "authors": [
+                "Shadia Nasralla"
+            ],
+            "summary": "Influential proxy adviser ISS has recommended shareholders vote against BP's board over its proposal to revoke previous climate reporting resolutions from 2015 and 2019. ISS stated that BP's argument for retiring these resolutions, which passed with near 100% support, was not compelling enough to offset concerns. The adviser also opposed BP's plan to hold online-only shareholder meetings.",
+            "banner_image": "https://www.reuters.com/resizer/v2/54GNSRJBVJJ4JBTDAUHIUH5DAI.jpg?auth=26f08d84eedaf1d19b36948cda5918bfe6232351191f3d6f95e0c9bd911a327a&width=1920&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.938502"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.702416"
+                }
+            ],
+            "overall_sentiment_score": -0.440366,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.400526",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "BP CEO Meg O'Neill Navigates Oil Price Rally & Corporate Restructuring - News and Statistics",
+            "url": "https://www.indexbox.io/blog/bps-new-ceo-meg-oneill-faces-restructuring-challenge/",
+            "time_published": "20260403T161036",
+            "authors": [],
+            "summary": "BP's new CEO Meg O'Neill, the first female chief executive at a major oil firm, is tasked with restructuring the company amidst high crude prices. She faces challenges including substantial debt, a complex organizational structure, and underperforming business units following a problematic shift towards renewable energy. O'Neill aims to transform BP into a simpler, leaner, and more profitable entity, focusing on streamlining operations, reducing costs, and concentrating on high-performing upstream assets, a goal expected to take at least two years to show results.",
+            "banner_image": "https://www.indexbox.io/landing/img/blog/telegram-fallback/cbb4013e46d1966293dfa6786fb789b7.webp",
+            "source": "IndexBox",
+            "category_within_source": "General",
+            "source_domain": "IndexBox",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.919276"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.841235"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.730649"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.647971"
+                }
+            ],
+            "overall_sentiment_score": 0.085907,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.065746",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.622008",
+                    "ticker_sentiment_score": "0.110863",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.580358",
+                    "ticker_sentiment_score": "0.096414",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DVN",
+                    "relevance_score": "0.571821",
+                    "ticker_sentiment_score": "0.079912",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "EOG",
+                    "relevance_score": "0.585038",
+                    "ticker_sentiment_score": "0.090809",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "New bp CEO promises 'clear direction' as upstream reset looms",
+            "url": "https://www.worldoil.com/news/2026/4/2/new-bp-ceo-promises-clear-direction-as-upstream-reset-looms/",
+            "time_published": "20260403T083950",
+            "authors": [
+                "Mitchell Ferman and Kevin Crowley",
+                "Bloomberg"
+            ],
+            "summary": "Meg O’Neill, bp's first female CEO, takes charge facing significant challenges including high debt, an unwieldy organizational structure, and a portfolio with low-return assets. Shareholders and analysts expect an upstream reset, focusing on cost cutting, divesting legacy assets, and streamlining the company to improve its underperforming stock. O'Neill has assured staff of her commitment to providing \"clear direction and consistency\" to move the company forward.",
+            "banner_image": "https://www.worldoil.com/media/ydtfurfj/cropped-meg-o-neill-chief-executive-officer-of-woodside-photographer-nicky-loh-bloomberg.jpg?width=300",
+            "source": "World Oil",
+            "category_within_source": "General",
+            "source_domain": "World Oil",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.920859"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.922548"
+                }
+            ],
+            "overall_sentiment_score": 0.017555,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.258018",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.718620",
+                    "ticker_sentiment_score": "0.123289",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.595260",
+                    "ticker_sentiment_score": "0.166749",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Women Take Helm of BP",
+            "url": "https://www.rigzone.com/news/women_take_helm_of_bp-03-apr-2026-183370-article/",
+            "time_published": "20260403T083500",
+            "authors": [
+                "Jov Onsat",
+                "Rigzone Staff"
+            ],
+            "summary": "BP announced that Meg O'Neill has officially taken over as chief executive, with former interim CEO Carol Howle now serving as deputy CEO. With these appointments, five out of BP's nine leadership team members are now women, marking a significant shift in the company's executive structure. The leadership change comes as BP implements a \"reset\" strategy to increase investment in oil and gas while reducing focus on energy transition investments.",
+            "banner_image": "https://images.rigzone.com/images/news/articles/Women-Take-Helm-of-BP-183370-582x327.webp",
+            "source": "Rigzone",
+            "category_within_source": "General",
+            "source_domain": "Rigzone",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.944693"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.716046"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.631641"
+                }
+            ],
+            "overall_sentiment_score": 0.043494,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.309162",
+                    "ticker_sentiment_score": "0.003819",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BP Price Target Up as Berenberg Notes Higher Oil Prices, 'Manageable' Exposure to Middle East Conflict",
+            "url": "https://www.moomoo.com/news/post/67878688/bp-price-target-up-as-berenberg-notes-higher-oil-prices",
+            "time_published": "20260403T071349",
+            "authors": [],
+            "summary": "Berenberg has increased its price target for BP shares from 550 pence to 580 pence, maintaining a 'buy' rating. This adjustment reflects analyst Stuart Joyner's revised oil price assumptions and his view that BP's exposure to Middle East conflict risks is \"manageable.\" The firm believes BP's valuation remains attractive, trading at a discount compared to its European peers.",
+            "banner_image": null,
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.930935"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.823760"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.605379"
+                }
+            ],
+            "overall_sentiment_score": 0.19563,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.302806",
+                    "ticker_sentiment_score": "0.010261",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.742914",
+                    "ticker_sentiment_score": "0.346703",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.664304",
+                    "ticker_sentiment_score": "0.257931",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.613127",
+                    "ticker_sentiment_score": "0.244287",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MPC",
+                    "relevance_score": "0.583334",
+                    "ticker_sentiment_score": "0.226836",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Beaumont Financial Advisors LLC Cuts Stock Holdings in BP p.l.c. $BP",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-beaumont-financial-advisors-llc-cuts-stock-holdings-in-bp-plc-bp-2026-04-03/",
+            "time_published": "20260403T071036",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Beaumont Financial Advisors LLC significantly reduced its stake in BP p.l.c. by 65.4% during the fourth quarter, selling 171,419 shares and retaining 90,501 shares valued at approximately $3.14 million. Despite this, BP's shares are trading near their 52-week high, driven by geopolitical tensions, higher oil prices, and a positive earnings beat, though analysts maintain a \"Hold\" consensus rating. The company also announced a quarterly dividend, annualizing to a 4.2% yield.",
+            "banner_image": "https://www.marketbeat.com/logos/bp-plc-logo-1200x675.jpg?v=2019",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.904583"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.919234"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.816133"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.721525"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.602556"
+                }
+            ],
+            "overall_sentiment_score": 0.06314,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.988647",
+                    "ticker_sentiment_score": "0.084825",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Bank of America Securities Remains a Sell on BP p.l.c. (BP)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/BP/pressreleases/1124471/bank-of-america-securities-remains-a-sell-on-bp-plc-bp/",
+            "time_published": "20260402T211349",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "Bank of America Securities analyst Christopher Kuplent has maintained a Sell rating on BP p.l.c. (BP) with a price target of p450.00. This rating comes despite the company reporting quarterly revenue of p47.38 billion but a GAAP net loss of p3.42 billion for the quarter ending December 31. Analyst consensus for BP p.l.c. is currently a Moderate Buy with an average price target of p509.01, although corporate insider sentiment on the stock is negative due to increased insider selling.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.916040"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.803368"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.701929"
+                }
+            ],
+            "overall_sentiment_score": -0.135287,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.436582",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.749511",
+                    "ticker_sentiment_score": "-0.220672",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.625331",
+                    "ticker_sentiment_score": "0.314522",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "S&P Ratings Revises BP PLC Outlook To Positive On Deleveraging, 'A-/A-2' Ratings Affirmed",
+            "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN40L0IX:0-s-p-ratings-revises-bp-plc-outlook-to-positive-on-deleveraging-a-a-2-ratings-affirmed/",
+            "time_published": "20260402T161120",
+            "authors": [],
+            "summary": "S&P Ratings has revised its outlook for BP PLC to Positive, affirming its 'A-/A-2' ratings. This change is attributed to BP's ongoing deleveraging efforts. The announcement was made via Reuters and reported by Refinitiv.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.933243"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.726645"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.600801"
+                }
+            ],
+            "overall_sentiment_score": 0.036538,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.331556",
+                    "ticker_sentiment_score": "0.033322",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "bp appoints deputy chief executive officer | News and insights | Home",
+            "url": "https://www.bp.com/en/global/corporate/news-and-insights/press-releases/bp-appoints-deputy-chief-executive-officer.html",
+            "time_published": "20260402T131120",
+            "authors": [],
+            "summary": "BP has announced the appointment of Carol Howle as deputy chief executive officer, effective immediately. She will continue to lead supply, trading, and shipping (ST&S) and will also oversee the company’s portfolio review and strategy development, with the strategy and sustainability team reporting to her. CEO Meg O’Neill emphasized Howle's role in providing clear direction, consistency, and focusing on a simpler, stronger, and more valuable BP.",
+            "banner_image": "https://www.bp.com/content/dam/bp/business-sites/en/global/corporate/images-jpg-png/who-we-are/board-and-executive-team/carol-howle-thumbnail.jpg.img.50.medium.jpg",
+            "source": "BP",
+            "category_within_source": "General",
+            "source_domain": "BP",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.942700"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.815299"
+                }
+            ],
+            "overall_sentiment_score": 0.385047,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.399762",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Investors Heavily Search BP p.l.c. (BP): Here is What You Need to Know",
+            "url": "https://au.finance.yahoo.com/news/investors-heavily-search-bp-p-130003257.html",
+            "time_published": "20260402T130000",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "BP p.l.c. (BP) has been a highly searched stock, with shares returning +18.9% over the past month. The company holds a Zacks Rank #2 (Buy), indicating potential near-term outperformance, driven by strong earnings estimate revisions. Forecasts show anticipated positive earnings and revenue growth for the current quarter and fiscal year.",
+            "banner_image": null,
+            "source": "Yahoo Finance Australia",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance Australia",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.917085"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.806971"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.644818"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.709803"
+                }
+            ],
+            "overall_sentiment_score": 0.414686,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.392053",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Lng As A Bunker Fuel Market Is Going to Boom | BP P.L.C.,",
+            "url": "https://www.openpr.com/news/4451825/lng-as-a-bunker-fuel-market-is-going-to-boom-bp-p-l-c",
+            "time_published": "20260402T085400",
+            "authors": [
+                "Alice Mutum"
+            ],
+            "summary": "The LNG as a bunker fuel market is projected to grow significantly, from US$ 484.9 million in 2025 to US$ 1,621.8 million by 2032, at a CAGR of 19.1%. This growth is driven by rapid innovation, increasing investment, and shifting regional dynamics in the global business landscape. A new report provides insights into market structure, segmentation, regional trends,",
+            "banner_image": "https://cdn.open-pr.com/L/4/L402303810_g.jpg",
+            "source": "openPR.com",
+            "category_within_source": "General",
+            "source_domain": "openPR.com",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.922919"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.743498"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.607330"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.603170"
+                }
+            ],
+            "overall_sentiment_score": 0.320059,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.327354",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.931319",
+                    "ticker_sentiment_score": "0.326309",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.948667",
+                    "ticker_sentiment_score": "0.327091",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.811781",
+                    "ticker_sentiment_score": "0.311027",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP, Shell and Centrica climb as Trump speech sends oil and gas higher",
+            "url": "https://www.proactiveinvestors.com.au/companies/news/1089983/bp-shell-and-centrica-climb-as-trump-speech-sends-oil-and-gas-higher-1089983.html",
+            "time_published": "20260402T074624",
+            "authors": [
+                "Oliver Haill"
+            ],
+            "summary": "Shares in BP, Shell, and Centrica rose after Donald Trump's speech about taking strong action against Iran, which led to an increase in oil and gas prices. Brent crude and US West Texas Intermediate oil prices climbed, as did UK natural gas prices. Trump stated that US strategic objectives in Iran were \"nearing completion\" and threatened to hit Iran \"extremely hard\" if the Strait of Hormuz is not reopened.",
+            "banner_image": "https://cdn.proactiveinvestors.com/eyJidWNrZXQiOiJwYS1jZG4iLCJrZXkiOiJ1cGxvYWRcL05ld3NcL0ltYWdlXC8yMDI2XzA0XC9zaHV0dGVyc3RvY2stMTA4MjA4MDk4OC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyODAsImhlaWdodCI6NzIwLCJmaXQiOiJjb3ZlciJ9fX0=",
+            "source": "Proactive financial news",
+            "category_within_source": "General",
+            "source_domain": "Proactive financial news",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.914269"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.874471"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.703625"
+                }
+            ],
+            "overall_sentiment_score": 0.357353,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.446885",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.702751",
+                    "ticker_sentiment_score": "0.340372",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.615986",
+                    "ticker_sentiment_score": "0.328954",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.614861",
+                    "ticker_sentiment_score": "0.323513",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP plc Stock: Approaching Q1 2026 Earnings with Strong EPS Projections and Dividend Continuity for N",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/bp-plc-stock-approaching-q1-2026-earnings-with-strong-eps-projections-and/69054330",
+            "time_published": "20260402T061024",
+            "authors": [
+                "Elena Hargrove"
+            ],
+            "summary": "BP plc is preparing for its Q1 2026 earnings release on April 28, with analysts projecting significant EPS growth and a 20.74% increase in revenue. The company maintains a progressive dividend policy, offering a current yield of around 4.29% that appeals to North American investors via NYSE:BP ADS. BP continues to balance traditional hydrocarbon operations with strategic investments in renewables and net-zero initiatives, all while navigating volatile energy markets.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405024_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927188"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.830874"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.744176"
+                }
+            ],
+            "overall_sentiment_score": 0.532113,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.519856",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP falls Wednesday, underperforms market",
+            "url": "https://www.marketwatch.com/data-news/bp-falls-wednesday-underperforms-market-10f0815a-1c15ede5db9d?mod=marketwatch-automation&gaa_at=eafs&gaa_n=AWEtsqd9cNhhdlPhcOVCBcZGSYD1Qo-Vs45l_76wJ1DOqWDpsSqPAmSezMNG&gaa_ts=69ce27f3&gaa_sig=Gx2T1MT5LqOyH8oyqhY92dqNlAlGGpue9MVkoRTHzW5uuJxtsI2DxrWtJc3IR8NZV9bPpQy9vryk8SuFSdqg9g%3D%3D",
+            "time_published": "20260401T120600",
+            "authors": [
+                "MarketWatch Automation"
+            ],
+            "summary": "BP PLC's shares dropped 5.00% to £5.76 on Wednesday, despite an overall positive trading session for the stock market, which saw the FTSE 100 Index rise by 1.85%. The company's stock closed 5.48% below its 52-week high of £6.09, reached on March 31st.",
+            "banner_image": "https://images.mktw.net/im-220105?width=700&height=466",
+            "source": "MarketWatch",
+            "category_within_source": "General",
+            "source_domain": "MarketWatch",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.808998"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.736749"
+                }
+            ],
+            "overall_sentiment_score": -0.366973,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.389775",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "BP p.l.c. (LON:BP) Given Average Rating of \"Moderate Buy\" by Brokerages",
+            "url": "https://www.marketbeat.com/instant-alerts/bp-plc-lonbp-given-average-rating-of-moderate-buy-by-brokerages-2026-03-31/",
+            "time_published": "20260401T074047",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Eight brokerages have given BP p.l.c. (LON:BP) a consensus rating of \"Moderate Buy,\" with five recommending a buy and three a hold. The average one-year target price for the stock is GBX 493. BP's shares recently traded up 3.1% to GBX 602 on heavy volume, and insiders collectively own approximately 0.26% of the company.",
+            "banner_image": "https://www.marketbeat.com/logos/bp-plc-logo-1200x675.png",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.913714"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.903726"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.828800"
+                }
+            ],
+            "overall_sentiment_score": 0.305363,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.337938",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP should be ‘simpler, stronger and more valuable’, new CEO tells staff",
+            "url": "https://www.ft.com/content/5510fc9b-e336-4c69-a428-4a843acc1839?syn-25a6b1a6=1",
+            "time_published": "20260401T070942",
+            "authors": [
+                "Malcolm Moore"
+            ],
+            "summary": "BP's new CEO, Meg O'Neill, has outlined her vision for the company to be \"simpler, stronger and more valuable\" in her first message to staff. Her appointment follows a period of significant strategic reversal and leadership changes at the oil major, prompted in part by activist investor pressure and a struggling debt pile. O'Neill aims to provide clear direction and consistency to accelerate performance improvements amid a complex geopolitical and energy environment, with higher oil prices due to the Iran war offering some financial relief.",
+            "banner_image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F668acf7d-fe5e-41c7-89f3-23a57035edb6.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+            "source": "Financial Times",
+            "category_within_source": "General",
+            "source_domain": "Financial Times",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.832580"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.929738"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.746271"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.629525"
+                }
+            ],
+            "overall_sentiment_score": 0.264876,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.312989",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COP",
+                    "relevance_score": "0.622549",
+                    "ticker_sentiment_score": "0.343492",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.581676",
+                    "ticker_sentiment_score": "0.270607",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "VLO",
+                    "relevance_score": "0.560904",
+                    "ticker_sentiment_score": "0.221058",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MPC",
+                    "relevance_score": "0.546798",
+                    "ticker_sentiment_score": "0.214242",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Victory Global Equity Income Fund's BP PLC(LSE:BP.) Holding History",
+            "url": "https://www.gurufocus.com/guru-portfolio/Victory%20Global%20Equity%20Income%20Fund/LSE:BP.",
+            "time_published": "20260401T050942",
+            "authors": [],
+            "summary": "The Victory Global Equity Income Fund holds 40,298 shares of BP PLC (LSE:BP.), valued at £241,980. This investment represents 0.34% of their portfolio. The fund initiated its position in 2019Q3 with a single purchase at an average price of £4.72 per share, resulting in an estimated gain of £54,194.91, or 28.50%.",
+            "banner_image": "https://static.gurufocus.com/cdn-cgi/image/width=250,quality=100/logos/0C000006ZW.png?20",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.936065"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.714086"
+                }
+            ],
+            "overall_sentiment_score": 0.339384,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.303422",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.637094",
+                    "ticker_sentiment_score": "0.325248",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP plc Stock: Strategic Pivot to Oil Boosts Appeal Amid High Prices and Analyst Upgrades",
+            "url": "https://www.ad-hoc-news.de/boerse/ueberblick/bp-plc-stock-strategic-pivot-to-oil-boosts-appeal-amid-high-prices-and/69041930",
+            "time_published": "20260331T194047",
+            "authors": [
+                "Eleanor Hayes"
+            ],
+            "summary": "BP plc is gaining analyst attention due to its strategic pivot back to hydrocarbons, which positions the company favorably amid oil prices exceeding $100 per barrel. The company plans significant upstream investments and focuses on improving its balance sheet, making it an attractive option for North American income investors seeking energy exposure. Despite some risks, analysts highlight BP's undervaluation compared to U.S. peers and strong market momentum.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405050_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.910152"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.942821"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.915819"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.730933"
+                }
+            ],
+            "overall_sentiment_score": 0.356989,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.432415",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.626549",
+                    "ticker_sentiment_score": "0.333574",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.614456",
+                    "ticker_sentiment_score": "0.347334",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Evercore Maintains BP PLC(BP.US) With Hold Rating, Raises Target Price to $52",
+            "url": "https://www.moomoo.com/news/post/67719095/evercore-maintains-bp-plc-bpus-with-hold-rating-raises-target",
+            "time_published": "20260331T164102",
+            "authors": [],
+            "summary": "Evercore has reiterated its Hold rating on BP PLC (BP.US) shares, indicating a neutral stance on the company's stock. The firm also increased its target price for BP, raising it to $52, which suggests a slightly more optimistic outlook on the stock's potential future value while still advising against immediate buying or selling.",
+            "banner_image": null,
+            "source": "Moomoo",
+            "category_within_source": "General",
+            "source_domain": "Moomoo",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.910767"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.709565"
+                }
+            ],
+            "overall_sentiment_score": 0.264896,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.261976",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP upgraded to ‘overweight’, price target raised to $49.40",
+            "url": "https://www.msn.com/en-us/money/markets/bp-upgraded-to-overweight-price-target-raised-to-49-40/ar-AA1ZHphj?ocid=finance-verthp-feeds",
+            "time_published": "20260330T181024",
+            "authors": [],
+            "summary": "BP has received an upgrade to an 'overweight' rating with a new price target of $49.40. This positive outlook suggests analysts anticipate the company's stock to outperform in the near future. The improved rating reflects confidence in BP's financial prospects and market position.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.918892"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.701579"
+                }
+            ],
+            "overall_sentiment_score": 0.82151,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.815566",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP PLC ADR outperforms competitors on strong trading day",
+            "url": "https://www.marketwatch.com/data-news/bp-plc-adr-outperforms-competitors-on-strong-trading-day-9eed8f14-48c3181a7ba7?mod=mw_quote_news&gaa_at=eafs&gaa_n=AWEtsqdnbZVtWEMR5F2iRwfdEnEzBpo3Q4y3VaVZOnZPjjoYuuJdlKhZuC5H&gaa_ts=69cb770e&gaa_sig=qOrZdvxB1RRnTOJB1XSTJd7Ah-CGNRfRxtrdGmoAo1OrqLVPk53sLZdLxDhWt-J-t_mfZguAdpy2CKnv-zfFqw%3D%3D",
+            "time_published": "20260330T172000",
+            "authors": [
+                "MarketWatch Automation"
+            ],
+            "summary": "BP PLC ADR (BP) advanced 1.44% to $47.35 on Monday, outperforming its competitors during a mixed trading session. The Dow Jones Industrial Average rose while the NASDAQ Composite Index fell, marking BP ADR's fifth consecutive day of gains.",
+            "banner_image": "https://images.mktw.net/im-220105?width=700&height=466",
+            "source": "MarketWatch",
+            "category_within_source": "General",
+            "source_domain": "MarketWatch",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.908677"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.744847"
+                }
+            ],
+            "overall_sentiment_score": 0.497704,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.493611",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BP rallies Monday, outperforms market",
+            "url": "https://www.marketwatch.com/data-news/bp-rallies-monday-outperforms-market-4995f48a-a9d0fb462a4c?mod=marketwatch-automation&gaa_at=eafs&gaa_n=AWEtsqdpN-vsQk3S-BHoQvynkos4D1EDNXxcQemfgMGNOhgD7x0dkV5FR4GJ&gaa_ts=69cace22&gaa_sig=Y9Td_DDprBdirh-ouVmmduytwqvciIGzscDiKQFRS7F4iCQjA97faK3Y_bLlJBn4uCve1ZgQfK1ZKytS0nGzVw%3D%3D",
+            "time_published": "20260330T120600",
+            "authors": [
+                "MarketWatch Automation"
+            ],
+            "summary": "BP PLC shares rallied 3.06% to £6.02 on Monday, outperforming the broader market as the FTSE 100 Index rose by 1.61%. The company's stock reached a new 52-week high, surpassing its previous peak of £5.84 set just days earlier.",
+            "banner_image": "https://images.mktw.net/im-220105?width=700&height=466",
+            "source": "MarketWatch",
+            "category_within_source": "General",
+            "source_domain": "MarketWatch",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.902715"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.708736"
+                }
+            ],
+            "overall_sentiment_score": 0.483575,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.493585",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Net income before discontinued operations of BP PLC – BSESOF:BPE5",
+            "url": "https://www.tradingview.com/symbols/BSESOF-BPE5/financials-income-statement/net-income-bef-disc-oper/",
+            "time_published": "20260330T071108",
+            "authors": [],
+            "summary": "This article provides financial data for BP PLC (BPE5 on BSESOF), specifically focusing on its net income before discontinued operations. It indicates the latest financial period's value, change, and percentage change. The content appears to be a stub or snippet from a financial data platform.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/bp--big.svg",
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.909705"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.737466"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.641516"
+                }
+            ],
+            "overall_sentiment_score": 0.006995,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.335128",
+                    "ticker_sentiment_score": "0.009497",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BP Upgraded to ‘Overweight’, Price Target Raised to $49.40",
+            "url": "https://www.insidermonkey.com/blog/bp-upgraded-to-overweight-price-target-raised-to-49-40-1727451/",
+            "time_published": "20260330T061318",
+            "authors": [
+                "Sultan Khalid"
+            ],
+            "summary": "Morgan Stanley upgraded BP p.l.c. (NYSE: BP) from 'Equal Weight' to 'Overweight' and raised its price target from $36.20 to $49.40, indicating a 7% upside. The British energy company expects to reduce structural costs by $5.5-6.5 billion by the end of 2027 and has seen its stock surge by almost 29% since the beginning of 2026, despite a projected slight decrease in FY 2026 upstream production.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/VnZDa7qbEeK69wQ5iDL53k4m4X4fz8GnKyl8qQGkzD4/resize:fit:480:269:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2023/12/09075037/PED-insidermonkey-1702126235467.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.928010"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.809845"
+                }
+            ],
+            "overall_sentiment_score": 0.005033,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.346162",
+                    "ticker_sentiment_score": "0.018927",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BP p.l.c. Stock: Strong March 2026 Performance Amid Energy Transition and Portfolio Optimization",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/bp-p-l-c-stock-strong-march-2026-performance-amid-energy-transition-and/69022095",
+            "time_published": "20260329T123938",
+            "authors": [
+                "Elena Hargrove"
+            ],
+            "summary": "BP p.l.c. shares saw an 18.27% gain in March 2026, driven by strong oil prices, strategic divestments like the Gelsenkirchen Refinery, and disciplined cost management. The company is balancing traditional hydrocarbon strengths with investments in lower-carbon solutions, appealing to North American investors via NYSE:BP ADRs. Its performance outpaced peers, highlighting its ability to capitalize on market dynamics while pursuing long-term diversification.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405041_1200_675.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.936665"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.934742"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.907563"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.628748"
+                }
+            ],
+            "overall_sentiment_score": 0.374704,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.467862",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.642450",
+                    "ticker_sentiment_score": "0.313481",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.604085",
+                    "ticker_sentiment_score": "0.326424",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Wedge Capital Management L L P NC Trims Stock Position in BP p.l.c. $BP",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-wedge-capital-management-l-l-p-nc-trims-stock-position-in-bp-plc-bp-2026-03-29/",
+            "time_published": "20260329T113938",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Wedge Capital Management L L P NC reduced its stake in BP p.l.c. by 22.8% in the fourth quarter of 2025, selling 84,679 shares, though its remaining holdings are still valued at nearly $10 million. Despite the reduction, BP exceeded quarterly earnings and revenue estimates and offers a strong dividend yield of approximately 4.3%. Analysts currently hold a \"Hold\" rating on BP, with an average target price of $40.18, and the company trades near its 12-month high.",
+            "banner_image": "https://www.marketbeat.com/logos/bp-plc-logo-1200x675.jpg?v=20191031125221",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.908550"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.835741"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.724746"
+                }
+            ],
+            "overall_sentiment_score": 0.125157,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.114072",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BP plc Stock: Navigating Energy Transition and Strong March Performance for North American Investors",
+            "url": "https://www.ad-hoc-news.de/boerse/ueberblick/bp-plc-stock-navigating-energy-transition-and-strong-march-performance/69020335",
+            "time_published": "20260329T105055",
+            "authors": [
+                "Elena Hargrove"
+            ],
+            "summary": "BP plc achieved robust gains in March 2026, with an 18.27% increase, driven by its integrated energy model and strategic focus on lower-carbon solutions while maintaining strong hydrocarbon assets. North American investors are presented with exposure to BP's resilient operations, including significant U.S. presence and a progressive dividend policy. The company's active portfolio management, such as a recent refinery sale and investments in renewables, underscores its commitment to disciplined capital allocation and energy transition, despite ongoing risks like commodity price volatility and geopolitical tensions.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405055_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.909754"
+                }
+            ],
+            "overall_sentiment_score": 0.274706,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.423540",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.631631",
+                    "ticker_sentiment_score": "0.148301",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BP plc Stock: Navigating Energy Transition and Strong March Performance for North American Investors",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/bp-plc-stock-navigating-energy-transition-and-strong-march-performance/69020335",
+            "time_published": "20260329T105055",
+            "authors": [
+                "Elena Hargrove"
+            ],
+            "summary": "BP plc (ISIN: GB0007980591) exhibited strong performance in March 2026 with an 18.27% gain, driven by its balanced approach to traditional hydrocarbon strengths and growing investments in lower-carbon solutions. North American investors are keen on BP's transition strategy, portfolio optimization, and its robust U.S. presence, particularly in Gulf of Mexico oil and gas production and renewables. While the company actively manages its portfolio through divestments and strategic property deals, it faces risks such as commodity price swings, regulatory shifts, and execution challenges in its transition to net zero.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405055_1200_675.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.902188"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.846377"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.919698"
+                }
+            ],
+            "overall_sentiment_score": 0.011287,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.331992",
+                    "ticker_sentiment_score": "0.008669",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BP PLC (HAM:BSU) Dividend",
+            "url": "https://www.gurufocus.com/stock/HAM:BSU/dividend",
+            "time_published": "20260327T191025",
+            "authors": [],
+            "summary": "This GuruFocus page provides a stock summary for BP PLC (HAM:BSU), including its dividend information, key financial metrics like P/E, P/B, Market Cap, and Enterprise Value. It also notes \"3 Severe warning signs\" detected by GuruFocus and offers a 7-day free trial to access more detailed analysis. The stock is listed under Energy Oil & Gas, with its current price and daily change.",
+            "banner_image": null,
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.937986"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.700457"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.601602"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.634045"
+                }
+            ],
+            "overall_sentiment_score": 0.016382,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.047722",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Price-Driven Insight from (BP) for Rule-Based Strategy",
+            "url": "https://news.stocktradersdaily.com/news_release/40/Price-Driven_Insight_from_BP_for_Rule-Based_Strategy_032726100202_1774620122.html",
+            "time_published": "20260327T094014",
+            "authors": [
+                "Quantitative Research Desk - Contributor"
+            ],
+            "summary": "This article provides a price-driven insight for BP (Bp P.l.c.) for a rule-based trading strategy, indicating a near-term neutral sentiment amidst mid and long-term strength. Institutional trading strategies including position, momentum breakout, and risk hedging are presented with specific entry, target, and stop-loss levels. The analysis, generated by AI models, also includes multi-timeframe signal analysis with support and resistance levels.",
+            "banner_image": "https://news.stocktradersdaily.com/media/759997_BP_graph.jpg",
+            "source": "Stock Traders Daily",
+            "category_within_source": "General",
+            "source_domain": "Stock Traders Daily",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.917594"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.716619"
+                }
+            ],
+            "overall_sentiment_score": 0.049318,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BP",
+                    "relevance_score": "0.325425",
+                    "ticker_sentiment_score": "0.014016",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,2284 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "U.S. Capital Wealth Advisors LLC Cuts Position in International Business Machines Corporation $IBM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-us-capital-wealth-advisors-llc-cuts-position-in-international-business-machines-corporation-ibm-2026-04-12/",
+            "time_published": "20260412T123653",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "U.S. Capital Wealth Advisors LLC reduced its stake in International Business Machines (IBM) by 4.6% in Q4 2025, selling 2,532 shares and ending with 52,856 shares valued at $15.66 million. Despite a consensus \"Moderate Buy\" rating and an average price target of $309.63, IBM's stock is trading below this target at around $230. The company reported strong Q4 earnings, beating estimates and declaring a quarterly dividend, but also faced a $17 million DOJ settlement related to hiring practices.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.923768"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.800129"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.744521"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.638860"
+                }
+            ],
+            "overall_sentiment_score": -0.13041,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.148830",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Sumitomo Mitsui Trust Group Inc. Lowers Stake in Simon Property Group, Inc. $SPG",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-sumitomo-mitsui-trust-group-inc-lowers-stake-in-simon-property-group-inc-spg-2026-04-12/",
+            "time_published": "20260412T110823",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Sumitomo Mitsui Trust Group Inc. reduced its stake in Simon Property Group (NYSE:SPG) by 0.8% in the fourth quarter of 2025, selling 12,056 shares and ending with 1,517,119 shares valued at $280.8 million. Simon Property Group exceeded quarterly revenue and EPS expectations, provided strong FY2026 guidance, and is returning capital through a $2.0 billion share buyback and a $2.20 quarterly dividend. Despite the stake reduction, analysts generally hold a \"Hold\" rating with an average price target of $199.57, with some recent upgrades and price target increases.",
+            "banner_image": "https://www.marketbeat.com/logos/simon-property-group-inc-logo-1200x675.png?v=20231227090428",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.948134"
+                },
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "0.907589"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.840522"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.707577"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.645037"
+                }
+            ],
+            "overall_sentiment_score": 0.166576,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SPG",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.221754",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.627076",
+                    "ticker_sentiment_score": "0.149398",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.555775",
+                    "ticker_sentiment_score": "-0.096599",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.607167",
+                    "ticker_sentiment_score": "0.274350",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Sumitomo Mitsui Trust Group Inc. Lowers Stock Position in International Business Machines Corporation $IBM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-sumitomo-mitsui-trust-group-inc-lowers-stock-position-in-international-business-machines-corporation-ibm-2026-04-12/",
+            "time_published": "20260412T110251",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Sumitomo Mitsui Trust Group Inc. reduced its stake in International Business Machines Corporation (IBM) by 4.6% in the fourth quarter, selling 116,525 shares and now owning 2,439,930 shares valued at over $722 million. Other institutional investors have also adjusted their positions in IBM, with hedge funds and institutional investors collectively owning 58.96% of the company's stock. The article also provides recent insider transactions, analyst ratings, IBM's financial performance, and a summary of recent news affecting the company, including both positive and negative sentiments.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.930117"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.815582"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.712793"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.649393"
+                }
+            ],
+            "overall_sentiment_score": 0.0711,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.092974",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Alphabet Inc. $GOOGL Stock Holdings Lessened by Marino Stram & Associates LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-alphabet-inc-googl-stock-holdings-lessened-by-marino-stram-associates-llc-2026-04-12/",
+            "time_published": "20260412T091649",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Marino Stram & Associates LLC significantly reduced its stake in Alphabet Inc. ($GOOGL) by 33.0% in Q4, selling 5,239 shares and retaining 10,621 shares valued at $3.33 million. Despite this, other institutions largely increased their positions, and overall institutional ownership stands at 40.03%. Alphabet recently surpassed EPS and revenue estimates, boasts a market cap of $3.84 trillion, and offers a quarterly dividend of $0.21, with analysts maintaining a \"Moderate Buy\" rating and an average target price near $366.92.",
+            "banner_image": "https://www.marketbeat.com/logos/google-inc-logo-1200x675.png",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928750"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.934749"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.817099"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.613382"
+                }
+            ],
+            "overall_sentiment_score": 0.243471,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.969590",
+                    "ticker_sentiment_score": "0.224467",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.631523",
+                    "ticker_sentiment_score": "0.341158",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.644458",
+                    "ticker_sentiment_score": "0.312715",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.582220",
+                    "ticker_sentiment_score": "0.140557",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "CFLT SEC Filings - Confluent, Inc. 10-K, 10-Q, 8-K Forms",
+            "url": "https://www.stocktitan.net/sec-filings/CFLT/page-6.html",
+            "time_published": "20260411T160900",
+            "authors": [],
+            "summary": "This page provides access to Confluent, Inc. (CFLT) SEC filings, including annual 10-K, quarterly 10-Q, and material event 8-K reports, along with insider trading forms. It details recent filings such as specific director stock sales under 10b5-1 plans and, most significantly, an agreement for IBM to acquire Confluent for $31.00 cash per share, expected to close by mid-2026. The platform also offers AI-powered summaries, impact scoring, and sentiment analysis for these regulatory documents.",
+            "banner_image": "https://static.stocktitan.net/company-logo/cflt-sm.png?v=3ffba71a27",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.907090"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.816683"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.722575"
+                }
+            ],
+            "overall_sentiment_score": 0.285311,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CFLT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.332303",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.810392",
+                    "ticker_sentiment_score": "0.294370",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Jim Cramer on IBM: “I Think the Buy on This Mild Pullback Is The Right Thing to Do”",
+            "url": "https://www.insidermonkey.com/blog/jim-cramer-on-ibm-i-think-the-buy-on-this-mild-pullback-is-the-right-thing-to-do-1736219/",
+            "time_published": "20260411T154447",
+            "authors": [
+                "Syeda Seirut Javed"
+            ],
+            "summary": "Jim Cramer discussed International Business Machines Corporation (NYSE: IBM) in the context of an Iran ceasefire relief rally, referring to the company as a \"mystery.\" He suggested that a \"mild pullback\" presents a buying opportunity, despite a recent 13% decline influenced by concerns about AI competitor Anthropic. Cramer noted that IBM's business is complex, but its underlying performance is strong, even as competition from AI innovations raises questions for investors.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/jYCLvv_FISW7lrFpuk9y0HxN4EAmHQNNIeXm1L8qgZA/resize:fit:480:320:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2024/12/30232541/pexels-jakubzerdzicki-26575862.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.928397"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.812804"
+                }
+            ],
+            "overall_sentiment_score": 0.292,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.269645",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Tech giant reaches multimillion-dollar deal after federal scrutiny of workplace practices",
+            "url": "https://www.cleveland.com/news/2026/04/tech-giant-reaches-multimillion-dollar-deal-after-federal-scrutiny-of-workplace-practices.html",
+            "time_published": "20260411T143100",
+            "authors": [
+                "Kaylee Remington"
+            ],
+            "summary": "IBM has agreed to pay over $17 million to settle federal accusations of discriminatory employment practices tied to diversity initiatives in federal contracts. The settlement, which does not admit liability, is the first resolution under the DOJ's Civil Rights Fraud Initiative and acknowledges IBM's cooperation in the investigation and modification of challenged programs. Federal officials had accused IBM of using employment practices that considered race or sex in hiring, promotion, and compensation decisions, including bonus incentives and specific training opportunities.",
+            "banner_image": "https://www.cleveland.com/resizer/v2/WT3R7MTF4RFGJMMCXJKMTFO6CI.jpg?auth=35581e53da9187f770b868f4ee2926c31e27ad7350685bcf17c30221f9c2fc0d&width=1280&smart=true&quality=90",
+            "source": "Cleveland.com",
+            "category_within_source": "General",
+            "source_domain": "Cleveland.com",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.800994"
+                }
+            ],
+            "overall_sentiment_score": -0.410835,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.401338",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Dear IBM Stock Fans, Mark Your Calendars for April 22",
+            "url": "https://markets.financialcontent.com/stocks/article/barchart-2026-4-11-dear-ibm-stock-fans-mark-your-calendars-for-april-22",
+            "time_published": "20260411T123745",
+            "authors": [
+                "Barchart.com"
+            ],
+            "summary": "IBM is preparing for its Q1 fiscal 2026 earnings report on April 22, with analysts fine-tuning expectations despite near-term stock uncertainty. The company, a key player in enterprise AI and cloud, continues to lay groundwork for long-term relevance through strategic collaborations and initiatives. Despite marginal stock performance over the past year and recent declines, IBM maintains a strong dividend history and significant market presence, with analysts holding a \"Moderate Buy\" rating and projecting notable upside.",
+            "banner_image": "https://barchart-news-media-prod.aws.barchart.com/EXCLSV/297c580e9d497b873187a978751b349a/0qhwmna4ji9sartc.png",
+            "source": "FinancialContent",
+            "category_within_source": "General",
+            "source_domain": "FinancialContent",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928073"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.804040"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.732011"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.617049"
+                }
+            ],
+            "overall_sentiment_score": 0.123388,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.149530",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wpp Plc (NYSE:WPP) Receives Consensus Rating of \"Hold\" from Analysts",
+            "url": "https://www.marketbeat.com/instant-alerts/wpp-plc-nysewpp-receives-consensus-rating-of-hold-from-analysts-2026-04-11/",
+            "time_published": "20260411T083936",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Wpp Plc (NYSE:WPP) has received a consensus \"Hold\" rating from analysts, with six analysts covering the stock (one sell, four hold, one buy). Recent strategic actions include the appointment of Anne‑Isabelle Choueiri as Chief Transformation Officer and reports of a sale process for its PR arm. However, WPP experienced a setback by losing IBM's global media account to Omnicom, which could impact new-business momentum.",
+            "banner_image": "https://www.marketbeat.com/logos/wpp-plc-logo-1200x675.png?v=20221109132933",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.919002"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.833701"
+                }
+            ],
+            "overall_sentiment_score": -0.150229,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WPP",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.038876",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.617660",
+                    "ticker_sentiment_score": "-0.311111",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "IBM to Pay $17 Million in DOJ Discrimination Settlement",
+            "url": "https://mb.ntd.com/ibm-to-pay-17-million-in-doj-discrimination-settlement_1138009.html",
+            "time_published": "20260411T063848",
+            "authors": [
+                "Kelly McBride Ni"
+            ],
+            "summary": "IBM will pay over $17 million to settle allegations from the U.S. Department of Justice (DOJ) that it violated federal anti-discrimination rules related to government contracts. The DOJ claims IBM used protected characteristics like race and sex in hiring, promotions, and pay decisions, including a \"diversity modifier\" tied to bonus compensation, which the company denied. This settlement marks the first under the DOJ’s Civil Rights Fraud Initiative, launched in May 2025, aimed at combating fraud in federal funding related to civil rights laws.",
+            "banner_image": "https://i.ntd.com/assets/uploads/2025/04/id1063458-IBM-1091444622_20.jpg-856x506.webp",
+            "source": "NTD News",
+            "category_within_source": "General",
+            "source_domain": "NTD News",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.800139"
+                }
+            ],
+            "overall_sentiment_score": -0.61111,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.629142",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "IBM Pays $17 Million To Settle DEI Allegations In DOJ's First False Claims Act Win",
+            "url": "https://www.benzinga.com/news/legal/26/04/51768179/ibm-pays-17-million-to-settle-dei-allegations-in-dojs-first-false-claims-act-win",
+            "time_published": "20260411T062448",
+            "authors": [
+                "Mohd Haider"
+            ],
+            "summary": "IBM has agreed to a $17.07 million settlement with the Department of Justice over allegations of illegal diversity, equity, and inclusion (DEI) hiring practices. This marks the first resolution under the DOJ's Civil Rights Fraud Initiative, which uses the False Claims Act to address discriminatory employment in federal contracting. While IBM denies liability, the settlement highlights increasing scrutiny of corporate DEI programs, with other major companies also facing challenges to their practices.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/07/24/article-header-background-image.png?quality=85&auto=webp&width=1300",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.836435"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.602094"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.642413"
+                }
+            ],
+            "overall_sentiment_score": -0.170752,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.407380",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.731410",
+                    "ticker_sentiment_score": "-0.223332",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NKE",
+                    "relevance_score": "0.632664",
+                    "ticker_sentiment_score": "-0.239718",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.630157",
+                    "ticker_sentiment_score": "0.106222",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "IBM to Pay $17 Million to Settle DOJ’s DEI False Claim Probe",
+            "url": "https://news.bloomberglaw.com/esg/ibm-to-pay-17-million-to-settle-dojs-dei-false-claim-probe",
+            "time_published": "20260411T000745",
+            "authors": [
+                "Bloomberg Law Automation",
+                "Quinn Wilson"
+            ],
+            "summary": "IBM will pay over $17 million to settle False Claims Act allegations from the Justice Department. The settlement addresses claims that IBM violated anti-discrimination requirements in federal contracts by engaging in discriminatory employment practices based on race, color, national origin, or sex. These practices allegedly included using a diversity modifier for bonus compensation tied to demographic targets and altering interview criteria based on race or sex.",
+            "banner_image": "https://news-api.bloomberglaw.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2Fab%2F68%2Fb8381ec543cb8ad58444936f02d7%2Fbli-automated-stories-cover-5.png&width=1240&height=480&fit=cover&crop=2000x771%2B0%2B0",
+            "source": "Bloomberg Law News",
+            "category_within_source": "General",
+            "source_domain": "Bloomberg Law News",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.802742"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.726043"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.604387"
+                }
+            ],
+            "overall_sentiment_score": -0.624352,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.638283",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Why BrightSpring Health Services (BTSG) Is Up 5.2% After Leadership Change And New EBITDA Targets",
+            "url": "https://finance.yahoo.com/sectors/healthcare/articles/why-brightspring-health-services-btsg-221349982.html",
+            "time_published": "20260410T223917",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "BrightSpring Health Services (BTSG) saw a 5.2% increase in its stock price following a leadership change and the announcement of new long-term organic EBITDA growth targets of 15% to 20% through 2028, coupled with AI-driven efficiency plans. The company's investment narrative is centered on its home and community-based care platform, integrated pharmacy, and ability to manage leverage and regulatory exposure while achieving ambitious growth. Analysts anticipate significant revenue and earnings growth, projecting a fair value of $51.00 per share.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/vKblhpP2.8oeWSCNpC2iNQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI4MjtoPTQ4/https://s.yimg.com/uu/api/res/1.2/pGNKZXU0xTlugUxQWymR8w--~B/aD00OTY7dz0yOTIwO2FwcGlkPXl0YWNoeW9u/https://d29szjachogqwa.cloudfront.net/images/user-uploaded/gray-horizontal-text_8328.png",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.925373"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.802364"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.723044"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.622671"
+                }
+            ],
+            "overall_sentiment_score": 0.20594,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BTSGU",
+                    "relevance_score": "0.988501",
+                    "ticker_sentiment_score": "0.337596",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.647184",
+                    "ticker_sentiment_score": "0.145299",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.561503",
+                    "ticker_sentiment_score": "0.135252",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.590290",
+                    "ticker_sentiment_score": "0.242288",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "IBM to Settle False Claims Allegations for Over $17 Million",
+            "url": "https://www.gurufocus.com/news/8788105/ibm-to-settle-false-claims-allegations-for-over-17-million",
+            "time_published": "20260410T221445",
+            "authors": [],
+            "summary": "IBM has agreed to pay over $17 million to settle allegations under the False Claims Act, specifically for failing to comply with anti-discrimination mandates in its federal contracts. This resolution, part of the Civil Rights Fraud Initiative, highlights corporate accountability in maintaining fair workplace practices. Despite these challenges, IBM, a long-standing technology giant, shows strong profitability and growth, with a GF Score™ of 83/100 and recent insider buying activity.",
+            "banner_image": "https://static.gurufocus.com/cdn-cgi/image/width=600,quality=100/logos/0C00000BDL.png?20",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.930845"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.835295"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.730832"
+                }
+            ],
+            "overall_sentiment_score": -0.230973,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.246677",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "International Business Machines (NYSE:IBM) Shares Down 2.7% - Should You Sell?",
+            "url": "https://www.marketbeat.com/instant-alerts/international-business-machines-nyseibm-shares-down-27-should-you-sell-2026-04-10/",
+            "time_published": "20260410T212237",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "International Business Machines (NYSE:IBM) shares dropped 2.7% to $230.68 on Friday with above-average volume, influenced by recent analyst target adjustments, institutional rebalancing, and short-term selling. While analyst sentiment is mixed but leans bullish with a \"Moderate Buy\" consensus and a $309.63 price target, the company's fundamentals remain strong, supported by an EPS and revenue beat, a 2.9% dividend yield, and growth initiatives in AI and quantum computing. Recent insider purchases by Director Michael Miebach and David N. Farr also indicate confidence in the company's future.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.917555"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.815321"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.731525"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.627841"
+                }
+            ],
+            "overall_sentiment_score": 0.081182,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.954300",
+                    "ticker_sentiment_score": "0.066298",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "IBM to pay $17 million to settle discrimination allegations, DOJ says",
+            "url": "https://www.reuters.com/world/ibm-pay-17-million-settle-discrimination-allegations-doj-says-2026-04-10/",
+            "time_published": "20260410T212100",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "IBM has agreed to pay $17 million to resolve allegations of discrimination related to its diversity, equity, and inclusion practices, according to the U.S. Acting Attorney General Todd Blanche. This settlement addresses claims that IBM's DEI initiatives constituted illegal discrimination. The Department of Justice announced the agreement following an investigation into the technology company's policies.",
+            "banner_image": "https://www.reuters.com/resizer/v2/53LGRVF7GRKZPA5KMFGA6B6OVE.jpg?auth=c3229f04cfe84546feae7ba0cd0e218fbaf21bdef1efbb51c83fcb118bd9620d&width=1920&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.842827"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.716634"
+                }
+            ],
+            "overall_sentiment_score": -0.395905,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.415276",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trident Digital Tech Holdings and Ripple Strategy Holding Sign Strategic Cooperation Agreement to Co-Build a Stablecoin Payment System for Africa Market",
+            "url": "https://www.bitget.com/amp/news/detail/12560605356013",
+            "time_published": "20260410T193858",
+            "authors": [
+                "Finviz"
+            ],
+            "summary": "Trident Digital Tech Holdings (TDTH) and Ripple Strategy Holding have signed a strategic cooperation agreement to develop a stablecoin payment system for the African market, specifically Ghana. Ripple Strategy will provide its Ripple USD (RLUSD) technology to support TDTH's initiative to rebuild Ghana's payment infrastructure, focusing on Micro, Small, and Medium Enterprises (MSMEs) and tax collection through a blockchain-powered system. This partnership aims to enhance cross-border payments, reduce transaction costs, and integrate informal businesses into the formal financial system, promoting economic growth in the region.",
+            "banner_image": null,
+            "source": "Bitget",
+            "category_within_source": "General",
+            "source_domain": "Bitget",
+            "topics": [
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.919136"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.811531"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.721623"
+                }
+            ],
+            "overall_sentiment_score": 0.339704,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TDTH",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.403454",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.581726",
+                    "ticker_sentiment_score": "0.227928",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Jim Cramer Reviewed 5 Stocks, Including IBM and Caterpillar, After the Relief Rally",
+            "url": "https://www.insidermonkey.com/blog/jim-cramer-reviewed-5-stocks-including-ibm-and-caterpillar-after-the-relief-rally-1735332/",
+            "time_published": "20260410T174647",
+            "authors": [
+                "Syeda Seirut Javed"
+            ],
+            "summary": "Jim Cramer reviewed five stocks, including IBM and Caterpillar, following a relief rally triggered by the Iran ceasefire. Cramer expressed some uncertainty about IBM, calling it a \"mystery\" but suggested buying on mild pullbacks despite a recent significant decline due to an AI competitor, Anthropic. The article focuses on his analysis of International Business Machines Corporation (IBM), detailing his concerns about its complex business structure and the impact of new AI technologies on its software and hardware sales.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/fcYhDqlSuE2O_ioF1t9HAPlg6AWdPlc6YiWDLNMD3uo/resize:fit:480:320:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2026/03/09034548/Jim-Cramer_IM.png",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.822099"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.711241"
+                }
+            ],
+            "overall_sentiment_score": -0.092506,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.244942",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CAT",
+                    "relevance_score": "0.643448",
+                    "ticker_sentiment_score": "0.138375",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "IBM vs. Arista Networks: Which AI Infrastructure Stock to Buy Now?",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/MSFT/pressreleases/1245495/ibm-vs-arista-networks-which-ai-infrastructure-stock-to-buy-now/",
+            "time_published": "20260410T170305",
+            "authors": [
+                "Zacks Investment Research"
+            ],
+            "summary": "This article compares IBM (IBM) and Arista Networks (ANET) as AI infrastructure stocks, detailing their strengths, weaknesses, and financial outlooks. While both benefit from increased AI and cloud computing demand, Arista holds an edge due to its strong performance, better estimate revisions, and more focused approach on emerging AI and cloud infrastructure growth opportunities, despite being more expensive by valuation metrics. IBM, though facing tougher competition and a challenging business model transition, offers a broad, resilient tech play with a more attractive valuation.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/articles/main/55/148598.webp",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.840558"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.921889"
+                }
+            ],
+            "overall_sentiment_score": 0.043638,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ANET",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.193434",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.913266",
+                    "ticker_sentiment_score": "0.052834",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.607553",
+                    "ticker_sentiment_score": "-0.218965",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.627482",
+                    "ticker_sentiment_score": "-0.226131",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.648535",
+                    "ticker_sentiment_score": "0.334357",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Citi Initiates Coverage on IBM (IBM) with Buy Rating and $285 Ta",
+            "url": "https://www.gurufocus.com/news/8787496/citi-initiates-coverage-on-ibm-ibm-with-buy-rating-and-285-target",
+            "time_published": "20260410T152149",
+            "authors": [
+                "GuruFocus News"
+            ],
+            "summary": "Citi has initiated coverage on IBM with a Buy rating and a $285 price target, citing the company's defensive positioning, benefits from AI trends, and potential acquisition synergies. Analysts emphasize IBM's resilience and strong presence in IT infrastructure as key growth drivers. Despite a recent slight share decline, steady revenue growth is anticipated due to AI demand and improved operational efficiency, making IBM an attractive investment with a strong GF Score™ of 83/100.",
+            "banner_image": "https://static.gurufocus.com/cdn-cgi/image/width=600,quality=100/logos/0C00000BDL.png?20",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.806775"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.714334"
+                }
+            ],
+            "overall_sentiment_score": 0.612749,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.646840",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "American Century U.S. Quality Value ETF (VALQ) Stock Price, Holdings, Dividend Yield",
+            "url": "https://www.gurufocus.com/etf/VALQ/summary?search=TOX",
+            "time_published": "20260410T140918",
+            "authors": [],
+            "summary": "This article provides a detailed overview of the American Century U.S. Quality Value ETF (VALQ), including its current stock price, key financial metrics like PE Ratio and Dividend Yield, and its top holdings as of November 30, 2025. It also details the ETF's performance, asset allocation, and historical data, making it a comprehensive resource for potential investors.",
+            "banner_image": null,
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.932695"
+                }
+            ],
+            "overall_sentiment_score": 0.190803,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VALQ",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.145427",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "LOW",
+                    "relevance_score": "0.882294",
+                    "ticker_sentiment_score": "0.214840",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MRK",
+                    "relevance_score": "0.839338",
+                    "ticker_sentiment_score": "0.236500",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CSCO",
+                    "relevance_score": "0.835264",
+                    "ticker_sentiment_score": "0.210571",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.827855",
+                    "ticker_sentiment_score": "0.248811",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Mental Health Screening Market to Reach USD 2.78 Billion by 2033",
+            "url": "https://www.openpr.com/news/4464783/mental-health-screening-market-to-reach-usd-2-78-billion-by-2033",
+            "time_published": "20260410T131000",
+            "authors": [],
+            "summary": "The global mental health screening market is projected to reach USD 2.78 billion by 2033, growing at a CAGR of 12.1% from USD 0.90 billion in 2023. This growth is driven by increasing awareness of mental health issues, the prevalence of mental health disorders, and advancements in digital screening tools and AI. North America currently leads the market with a 40% share, supported by strong digital health infrastructure and government initiatives.",
+            "banner_image": "https://cdn.open-pr.com/L/4/L410859418_g.jpg",
+            "source": "openPR.com",
+            "category_within_source": "General",
+            "source_domain": "openPR.com",
+            "topics": [
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.807608"
+                }
+            ],
+            "overall_sentiment_score": 0.336691,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TDOC",
+                    "relevance_score": "0.960996",
+                    "ticker_sentiment_score": "0.339214",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.718346",
+                    "ticker_sentiment_score": "0.333836",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.614783",
+                    "ticker_sentiment_score": "0.301706",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.594867",
+                    "ticker_sentiment_score": "0.312194",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "International Business Machines Corporation $IBM Stock Holdings Cut by Ridgecrest Wealth Partners LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-international-business-machines-corporation-ibm-stock-holdings-cut-by-ridgecrest-wealth-partners-llc-2026-04-10/",
+            "time_published": "20260410T104953",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Ridgecrest Wealth Partners LLC significantly cut its holdings in International Business Machines (IBM) by 34.5% in the fourth quarter of the prior year. Despite this reduction, IBM remains a notable holding for the firm and the company has shown strong earnings, beating analyst estimates with EPS of $4.52 and revenue of $19.69 billion. The article also notes recent insider buying and analyst ratings, which currently average a \"Moderate Buy\" with a consensus price target of $311.27.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.907421"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.805071"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.739658"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.615626"
+                }
+            ],
+            "overall_sentiment_score": -0.080983,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.078678",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DOW",
+                    "relevance_score": "0.573593",
+                    "ticker_sentiment_score": "-0.171906",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Microsoft Corporation (MSFT): Israel Englander Trims Position",
+            "url": "https://www.insidermonkey.com/blog/microsoft-corporation-msft-israel-englander-trims-position-1735612/",
+            "time_published": "20260410T102600",
+            "authors": [
+                "Usman Kabir"
+            ],
+            "summary": "Israel Englander's Millennium Management significantly reduced its position in Microsoft (NASDAQ:MSFT) by 33% in Q4 2025, holding 2.3 million shares. Despite this trim, hedge funds remain optimistic about Microsoft's long-term prospects, particularly its aggressive move into AI deployment, which is expected to generate billions in additional revenue by 2027. The company's stock experienced a 30% drawdown in early 2026, resetting its valuation to 22x forward earnings, making it attractive to value-oriented investors.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/lz4_bGnhoFfIyuRihlwvjwwoi4Vpiro61w8mZ0HliHg/resize:fit:480:269:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2023/09/19152304/MSFT-insidermonkey-1695151382226.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.910022"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.843637"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.734536"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.607216"
+                }
+            ],
+            "overall_sentiment_score": 0.182358,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.264118",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CTSH",
+                    "relevance_score": "0.637278",
+                    "ticker_sentiment_score": "0.134819",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ACN",
+                    "relevance_score": "0.635429",
+                    "ticker_sentiment_score": "0.104979",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.628201",
+                    "ticker_sentiment_score": "0.124470",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Apple Outperforms In Tough Q1 Even As Memory Crunch Drags Global Smartphone Shipments",
+            "url": "https://stocktwits.com/news-articles/markets/equity/apple-outperforms-in-tough-q1-even-as-memory-crunch-drags-global-smartphone-shipments/cZJ0a2PRIte",
+            "time_published": "20260410T083658",
+            "authors": [
+                "Shivani Kumaresan"
+            ],
+            "summary": "Despite a global decline in smartphone shipments by 6% in Q1 2026, primarily due to a memory component crunch and geopolitical uncertainties, Apple (AAPL) notably increased its shipments by 5% and secured a 21% market share, taking the lead for the first time. The company's success is attributed to strong demand for its latest iPhone models and efficient supply chain management. Other major brands like Samsung and Xiaomi experienced declines, while rising component costs are being passed to consumers, leading to increased interest in refurbished devices.",
+            "banner_image": "https://news.stocktwits-cdn.com/large_Getty_Images_2267657790_jpg_2719c7e096.webp",
+            "source": "Stocktwits",
+            "category_within_source": "General",
+            "source_domain": "Stocktwits",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.942336"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.835829"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.706327"
+                }
+            ],
+            "overall_sentiment_score": 0.182776,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.479523",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "SBUX",
+                    "relevance_score": "0.561701",
+                    "ticker_sentiment_score": "0.129874",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.620749",
+                    "ticker_sentiment_score": "-0.127546",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.614595",
+                    "ticker_sentiment_score": "0.100384",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Douglas Lane & Associates LLC Sells 18,849 Shares of International Business Machines Corporation $IBM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-douglas-lane-associates-llc-sells-18849-shares-of-international-business-machines-corporation-ibm-2026-04-10/",
+            "time_published": "20260410T081857",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Douglas Lane & Associates LLC reduced its stake in International Business Machines (IBM) by 11.2% in Q4 2025, selling 18,849 shares and now owning 149,189 shares valued at $44.19 million. Despite this, insider buying activity by directors Michael Miebach and David N. Farr, totaling 1,484 shares, suggests confidence in the company. IBM exceeded Q4 EPS expectations and holds a \"Moderate Buy\" consensus rating with an average price target of $311.27, although analysts have recently trimmed price targets due to currency and geopolitical headwinds.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.907263"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.821262"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.717505"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.630480"
+                }
+            ],
+            "overall_sentiment_score": 0.071248,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.953815",
+                    "ticker_sentiment_score": "0.060530",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Fiduciary Alliance LLC Grows Position in International Business Machines Corporation $IBM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-fiduciary-alliance-llc-grows-position-in-international-business-machines-corporation-ibm-2026-04-10/",
+            "time_published": "20260410T073752",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Fiduciary Alliance LLC increased its stake in International Business Machines Corporation (IBM) by 15.0% in Q4, acquiring an additional 3,898 shares, bringing their total holdings to 29,878 shares valued at $8.85 million. Insiders have also recently purchased shares, with Director David N. Farr buying 1,000 shares and Michael Miebach buying 434 shares. Analysts maintain a \"Moderate Buy\" rating for IBM with an average target price of $311.27, following the company's Q4 earnings beat.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928496"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.801169"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.710689"
+                }
+            ],
+            "overall_sentiment_score": 0.305589,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.329917",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Omnicom secures IBM global media mandate, WPP Media stays out of pitch",
+            "url": "https://www.storyboard18.com/agency-news/omnicom-secures-ibm-global-media-mandate-wpp-media-stays-out-of-pitch-94712.htm",
+            "time_published": "20260410T061821",
+            "authors": [
+                "Storyboard18"
+            ],
+            "summary": "Omnicom has won IBM’s global media account after a competitive review, outbidding Publicis. The mandate covers key global regions including the Americas, EMEA, and APAC, with IBM's global media spend estimated at $190 million in 2025. WPP Media, the previous holder, did not participate in the pitch, marking another significant shift following Ogilvy's exit from IBM's creative duties in March.",
+            "banner_image": "https://images.storyboard18.com/storyboard18/2026/04/Vis-2026-04-10T114705.898-2026-04-8e7009857d3a61448be7dbaa47e41264-1019x573.png",
+            "source": "Storyboard18",
+            "category_within_source": "General",
+            "source_domain": "Storyboard18",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.933391"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.701218"
+                }
+            ],
+            "overall_sentiment_score": 0.278254,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OMC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.408125",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.912524",
+                    "ticker_sentiment_score": "0.234998",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IPG",
+                    "relevance_score": "0.713847",
+                    "ticker_sentiment_score": "0.109904",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Akamai Technologies Inc. stock underperforms Thursday when compared to competitors",
+            "url": "https://www.msn.com/en-us/money/topstocks/akamai-technologies-inc-stock-underperforms-thursday-when-compared-to-competitors/ar-AA20wJj1",
+            "time_published": "20260410T040701",
+            "authors": [],
+            "summary": "Akamai Technologies Inc. shares experienced a decline on Thursday, underperforming relative to its competitors and the broader market. Despite the daily loss, the stock remains above its 52-week low.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.902469"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.803746"
+                }
+            ],
+            "overall_sentiment_score": 0.092246,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AKAM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.239219",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.641995",
+                    "ticker_sentiment_score": "0.146775",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.617471",
+                    "ticker_sentiment_score": "0.116169",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.602780",
+                    "ticker_sentiment_score": "0.230012",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SMC Corp stock: Why this Japanese automation leader merits your watchlist now",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/smc-corp-stock-why-this-japanese-automation-leader-merits-your-watchlist/69115131",
+            "time_published": "20260409T231021",
+            "authors": [
+                "Elena Harper"
+            ],
+            "summary": "SMC Corp, a Japanese leader in industrial automation pneumatics, is highlighted as a compelling investment due to its integral role in smart factories and global manufacturing trends. The company boasts robust financial health, consistent profitability, and a strong market position despite potential risks like electrification and geopolitical tensions. Investors are encouraged to consider SMC for its stable growth, shareholder-friendly policies, and diversification benefits in a balanced portfolio.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405028_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.947741"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.846574"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.724234"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.627516"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.645534"
+                }
+            ],
+            "overall_sentiment_score": 0.35813,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SMCC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.502089",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "PH",
+                    "relevance_score": "0.649570",
+                    "ticker_sentiment_score": "0.271473",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.575510",
+                    "ticker_sentiment_score": "0.229222",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "International Business Machines (NYSE:IBM) Shares Down 1.8% After Analyst Downgrade",
+            "url": "https://www.marketbeat.com/instant-alerts/international-business-machines-nyseibm-shares-down-18-after-analyst-downgrade-2026-04-09/",
+            "time_published": "20260409T210746",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "International Business Machines (NYSE:IBM) saw its shares drop 1.8% after Stifel Nicolaus lowered its price target from $340 to $290, with the stock trading as low as $233.76. Despite this downgrade, IBM beat Q1 estimates with stronger-than-expected EPS and revenue, and the company maintains a \"Moderate Buy\" consensus rating with an average target of $311.27. Recent insider buying and increased institutional ownership by firms like Vanguard and State Street also signal some positive sentiment for the stock, though mixed institutional flows and concerns over macro factors are also present.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.901448"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.825290"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.721335"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.602533"
+                }
+            ],
+            "overall_sentiment_score": 0.07723,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.223570",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "V",
+                    "relevance_score": "0.625545",
+                    "ticker_sentiment_score": "0.338552",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Abra to Go Public via SPAC (NPAC) — $750M Valuation, $300M Trust",
+            "url": "https://www.stocktitan.net/sec-filings/NPAC/425-new-providence-acquisition-corp-iii-cayman-business-combination-c-2c218c650ad2.html",
+            "time_published": "20260409T200843",
+            "authors": [],
+            "summary": "Abra Financial Holdings, Inc. will go public through a SPAC merger with New Providence Acquisition Corp. III, valuing Abra at $750 million. The SPAC currently holds $300 million in trust, and Abra intends to continue holding digital assets, including a potential allocation of $100-$150 million to Bitcoin. The transaction involves filing a Registration Statement on Form S-4 to seek shareholder approval and emphasizes Abra's strategy as a wealth manager in the crypto space, including holding Bitcoin on its balance sheet.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.928534"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.830239"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.700834"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.644638"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.611281"
+                }
+            ],
+            "overall_sentiment_score": 0.143629,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NPAC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.282383",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.606940",
+                    "ticker_sentiment_score": "0.148736",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.611873",
+                    "ticker_sentiment_score": "0.121709",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.586192",
+                    "ticker_sentiment_score": "0.131042",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.595266",
+                    "ticker_sentiment_score": "0.106306",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Measure Twice, Cut Once: AI for E-Discovery in Public Sector Disputes",
+            "url": "https://www.fticonsulting.com/insights/articles/measure-twice-cut-once-ai-e-discovery-public-sector-disputes",
+            "time_published": "20260409T180927",
+            "authors": [],
+            "summary": "The article discusses the growing use of AI in e-discovery within the public sector, differentiating between \"traditional\" AI methods like predictive coding and the emerging role of generative AI. It highlights how these AI tools can enhance efficiency in legal processes, particularly in early case assessment and document processing, while emphasizing the importance of human oversight, rigorous testing, and adherence to principles of proportionality, transparency, and accuracy. The piece concludes by suggesting best practices for implementing AI in e-discovery workflows to ensure defensibility and reliability.",
+            "banner_image": null,
+            "source": "FTI Consulting",
+            "category_within_source": "General",
+            "source_domain": "FTI Consulting",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.811187"
+                }
+            ],
+            "overall_sentiment_score": 0.331423,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FCN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.438909",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.636512",
+                    "ticker_sentiment_score": "0.321211",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.566598",
+                    "ticker_sentiment_score": "0.252664",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Omnicom wins IBM’s global media account",
+            "url": "https://adage.com/agencies/accounts-in-review/aa-omnicom-wins-ibm-media-account/",
+            "time_published": "20260409T164110",
+            "authors": [
+                "Ewan Larkin",
+                "Brian Bonilla"
+            ],
+            "summary": "Omnicom has secured IBM's global media account, though the tech giant's creative review is still in progress. The article confirms the partnership between Omnicom and IBM.",
+            "banner_image": "https://adage.com/resizer/v2/YUYQP7WMY5B3XAYPN5YLTA3IBE.jpg?smart=true&auth=bc0603895bd2837f1b4e9252a4e5d92cacee45c78041dfa741a1322b1fe3c228&width=1920&height=1080",
+            "source": "Ad Age",
+            "category_within_source": "General",
+            "source_domain": "Ad Age",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.809215"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.605373"
+                }
+            ],
+            "overall_sentiment_score": 0.333231,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OMC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.317233",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.819590",
+                    "ticker_sentiment_score": "0.311419",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "International Business Machines Corp. stock underperforms Thursday when compared to competitors",
+            "url": "https://www.marketwatch.com/data-news/international-business-machines-corp-stock-underperforms-thursday-when-compared-to-competitors-22f9b48b-9787939c5bde?mod=mw_quote_news",
+            "time_published": "20260409T163400",
+            "authors": [
+                "MarketWatch Automation"
+            ],
+            "summary": "International Business Machines Corp. (IBM) shares fell by 1.89% on Thursday, closing at $237.18. This underperformance occurred on a generally positive trading day, with both the S&P 500 Index and the Dow Jones Industrial Average posting gains. This marked the fourth consecutive day of losses for IBM stock.",
+            "banner_image": "https://images.mktw.net/im-220105?width=700&height=466",
+            "source": "MarketWatch",
+            "category_within_source": "General",
+            "source_domain": "MarketWatch",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.918168"
+                }
+            ],
+            "overall_sentiment_score": -0.435223,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.400084",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "BMO launches AI, quantum computing institute",
+            "url": "https://www.bankingdive.com/news/bmo-launches-ai-quantum-computing-institute/817076/",
+            "time_published": "20260409T153948",
+            "authors": [
+                "Gabrielle Saulsbery"
+            ],
+            "summary": "Bank of Montreal (BMO) has launched an institute dedicated to the responsible innovation and application of artificial intelligence and the development of quantum computing capabilities. Led by Kristin Milchanowski, BMO's chief AI and data officer, the institute aims to embed an enterprise-wide AI agenda and advance its quantum strategy. While BMO has utilized AI for decades, quantum computing is in its experimental stages, with the bank having joined the IBM Quantum Network last year to explore its potential.",
+            "banner_image": "https://imgproxy.divecdn.com/8O_cgPgYxO6tOGy0sZTzyacuCgReKIvuuG1rLBS75e8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjMwNjI2ODI1LmpwZw==.webp",
+            "source": "Banking Dive",
+            "category_within_source": "General",
+            "source_domain": "Banking Dive",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.812946"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": 0.396767,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NRGD",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.404148",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.717440",
+                    "ticker_sentiment_score": "0.347994",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Rep. Lloyd Doggett Buys International Business Machines Corporation (NYSE:IBM) Shares",
+            "url": "https://www.marketbeat.com/instant-alerts/rep-lloyd-doggett-buys-international-business-machines-corporation-nyseibm-shares-2026-04-09/",
+            "time_published": "20260409T151459",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Representative Lloyd Doggett (Democratic-Texas) recently purchased between $1,001 and $15,000 worth of International Business Machines (NYSE: IBM) shares on March 10th, as disclosed in an April 6th filing. Doggett also made smaller purchases in Home Depot, PPG Industries, Johnson & Johnson, and Procter & Gamble around the same period. IBM's recent earnings report exceeded expectations with $4.52 EPS and a 12.2% year-over-year revenue increase, and the company maintains a \"Moderate Buy\" consensus rating from analysts with an average target price near $311.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.805356"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.707343"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.944979"
+                }
+            ],
+            "overall_sentiment_score": 0.146382,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.265408",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "HD",
+                    "relevance_score": "0.606083",
+                    "ticker_sentiment_score": "0.145103",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PPG",
+                    "relevance_score": "0.611760",
+                    "ticker_sentiment_score": "0.101049",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "JNJ",
+                    "relevance_score": "0.636249",
+                    "ticker_sentiment_score": "0.122530",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PG",
+                    "relevance_score": "0.615591",
+                    "ticker_sentiment_score": "0.104710",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Will TD Bank’s SAIL Role Reshape Toronto-Dominion Bank’s (TSX:TD) AI-Driven Innovation Narrative?",
+            "url": "https://simplywall.st/stocks/ca/banks/tsx-td/toronto-dominion-bank-shares/news/will-td-banks-sail-role-reshape-toronto-dominion-banks-tsxtd",
+            "time_published": "20260409T144008",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "TD Bank Group has joined the Shared AI License Foundation (SAIL) as a board observer, emphasizing its commitment to AI-driven innovation. While this aligns with TD's digital strategy and existing AI initiatives like TD AI Prism and Layer 6, it's not expected to alter the near-term focus on capital deployment and cost control. The bank still faces a projected earnings decline over the next three years, despite its AI advancements and strong dividend yield.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.907153"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.835608"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.708527"
+                }
+            ],
+            "overall_sentiment_score": 0.143644,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TD",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.133153",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "EBAY",
+                    "relevance_score": "0.612712",
+                    "ticker_sentiment_score": "0.147735",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.633544",
+                    "ticker_sentiment_score": "0.132816",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.608913",
+                    "ticker_sentiment_score": "0.126952",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.604649",
+                    "ticker_sentiment_score": "0.119083",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Harley-Davidson brings back bar and shield logo in brand reset",
+            "url": "https://www.stocktitan.net/news/HOG/harley-davidson-launches-mmwwy83v9ohl.html",
+            "time_published": "20260409T143905",
+            "authors": [],
+            "summary": "Harley-Davidson has launched a new global brand platform called \"RIDE,\" resetting its brand identity and honoring its heritage. The initiative includes bringing back the historic bar and shield logo and a national advertising campaign featuring Willie Nelson's \"On the Road Again.\" This strategy aims to define riding as an action, feeling, and way of life, appealing to both long-time enthusiasts and new riders.",
+            "banner_image": "https://mma.prnewswire.com/media/2952597/Harley_Davidson_Motor_Company_RIDE.jpg",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.833027"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.722467"
+                }
+            ],
+            "overall_sentiment_score": 0.240744,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HOG",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.515588",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.564375",
+                    "ticker_sentiment_score": "0.125945",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.559694",
+                    "ticker_sentiment_score": "0.105734",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "SAIC expands board to 13, adds AI founder and former NSA chief",
+            "url": "https://www.stocktitan.net/news/SAIC/saic-appoints-ai-expert-paul-eremenko-and-cybersecurity-leader-urswsoxpv2v3.html",
+            "time_published": "20260409T130919",
+            "authors": [],
+            "summary": "Science Applications International Corp. (SAIC) has expanded its Board of Directors from 11 to 13 members with the appointment of Paul Eremenko, an AI expert, and retired Navy Adm. Michael Rogers, a cybersecurity and intelligence leader. Both new members will serve on the Audit Committee and the Technology Committee, bringing crucial expertise in AI, aerospace, cybersecurity, and national security to support SAIC's federal mission alignment and innovation-led growth. These appointments are expected to enhance SAIC's strategic direction in a rapidly evolving technological landscape.",
+            "banner_image": "https://ml.globenewswire.com/media/NWI1YWI4YTAtNjcxYy00ZmMwLWJhODAtMDA5YjU4ODRjZTEwLTEwMTU5MDItMjAyNi0wNC0wOS1lbg==/tiny/SAIC-Inc-.png",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.826562"
+                }
+            ],
+            "overall_sentiment_score": 0.115864,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SAIC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.276837",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CTSH",
+                    "relevance_score": "0.559113",
+                    "ticker_sentiment_score": "0.034186",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.589062",
+                    "ticker_sentiment_score": "0.023814",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Weaver Capital Management LLC Boosts Stake in International Business Machines Corporation $IBM",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-weaver-capital-management-llc-boosts-stake-in-international-business-machines-corporation-ibm-2026-04-09/",
+            "time_published": "20260409T125854",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Weaver Capital Management LLC significantly increased its stake in International Business Machines (IBM) by 139.4% in the fourth quarter, now holding 4,409 shares valued at $1.306 million. Company insiders also made purchases, with directors acquiring 1,484 shares worth approximately $417,157. IBM outperformed earnings estimates with Q4 EPS of $4.52 and revenues of $19.69 billion, while maintaining a \"Moderate Buy\" analyst consensus with an average target price of $311.27.",
+            "banner_image": "https://www.marketbeat.com/logos/international-business-machines-co-logo-1200x675.png?v=20221020160751",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927949"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.838395"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.713940"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.625614"
+                }
+            ],
+            "overall_sentiment_score": 0.383414,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.391344",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Kyndryl Holdings Inc stock: Legal Clouds Over IT Services Giant – What Investors Need to Know",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/kyndryl-holdings-inc-stock-legal-clouds-over-it-services-giant-what/69111823",
+            "time_published": "20260409T121038",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Kyndryl Holdings Inc is facing a class action lawsuit alleging issues with financial reporting, free cash flow metrics, and internal controls, compounded by executive departures and an SEC probe. This has led to a significant drop in its stock price and increased volatility. Despite these challenges, analysts maintain cautious optimism, believing in Kyndryl's strong market position and long-term contracts in the IT services sector.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405002_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.935752"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.815835"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.700898"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.608209"
+                }
+            ],
+            "overall_sentiment_score": -0.180337,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "KD",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.452543",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.615741",
+                    "ticker_sentiment_score": "0.123982",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Harmonic's new streaming system uses AI to shift video and cut costs",
+            "url": "https://www.stocktitan.net/news/HLIT/harmonic-extends-hybrid-streaming-leadership-with-ai-and-cloud-y7rhziz0s5gy.html",
+            "time_published": "20260409T120945",
+            "authors": [],
+            "summary": "Harmonic (NASDAQ: HLIT) has announced significant AI and cloud enhancements to its hybrid streaming solution, including Model Context Protocol (MCP) for AI agent connectivity and deployment on Red Hat OpenShift. These updates aim to simplify video operations, reduce total cost of ownership through intelligent asset orchestration, and enable next-generation streaming across both on-premises and cloud environments. The company will showcase these innovations at the 2026 NAB Show, demonstrating how service providers can achieve greater efficiency and deliver improved viewer experiences.",
+            "banner_image": "https://mma.prnewswire.com/media/455698/HARMONIC_Inc_logo.jpg",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.925528"
+                }
+            ],
+            "overall_sentiment_score": 0.203521,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HLIT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.509594",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.597024",
+                    "ticker_sentiment_score": "0.145835",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.542946",
+                    "ticker_sentiment_score": "0.048596",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Harmonic Extends Hybrid Streaming Leadership with AI and Cloud Innovations",
+            "url": "https://www.prnewswire.com/news-releases/harmonic-extends-hybrid-streaming-leadership-with-ai-and-cloud-innovations-302737415.html",
+            "time_published": "20260409T120945",
+            "authors": [],
+            "summary": "Harmonic announced significant advancements to its hybrid streaming solution, incorporating Model Context Protocol (MCP) for AI connectivity, cloud-native deployment on Red Hat OpenShift, and intelligent video asset orchestration. These innovations aim to simplify video operations, reduce ownership costs, and enhance the delivery of streaming services across various environments. The company will demonstrate these enhancements at the 2026 NAB Show.",
+            "banner_image": "https://mma.prnewswire.com/media/455698/HARMONIC_Inc_logo.jpg?w=300",
+            "source": "PR Newswire",
+            "category_within_source": "General",
+            "source_domain": "PR Newswire",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.914276"
+                }
+            ],
+            "overall_sentiment_score": 0.539289,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HLIT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.819828",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.575596",
+                    "ticker_sentiment_score": "0.206680",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Security and Vulnerability Management Market to Grow at 7.4% CAGR (2026-2033) Cloud Deployment Dominates 55% Top Players: IBM, Tenable, Qualys",
+            "url": "https://www.openpr.com/news/4462553/security-and-vulnerability-management-market-to-grow-at-7-4",
+            "time_published": "20260409T120924",
+            "authors": [
+                "DataM Intelligence 4Market Research LLP"
+            ],
+            "summary": "The Global Security and Vulnerability Management Market is projected to grow at a CAGR of 7.40% from 2026 to 2033, driven by increasing cybercrime, digital transformation, and the need for robust cybersecurity. Cloud deployment is a major trend, and key players include IBM, Tenable, and Qualys. The market faces challenges such as high implementation costs and a shortage of skilled professionals but is propelled by advancements in AI, ML, and regulatory compliance.",
+            "banner_image": "https://cdn.open-pr.com/L/4/L409962113_g.jpg",
+            "source": "openPR.com",
+            "category_within_source": "General",
+            "source_domain": "openPR.com",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.949332"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.708529"
+                }
+            ],
+            "overall_sentiment_score": 0.239752,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "QLYS",
+                    "relevance_score": "0.937810",
+                    "ticker_sentiment_score": "0.314585",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.744008",
+                    "ticker_sentiment_score": "0.291662",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "T",
+                    "relevance_score": "0.619645",
+                    "ticker_sentiment_score": "0.157095",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CSCO",
+                    "relevance_score": "0.569387",
+                    "ticker_sentiment_score": "0.150788",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Analysts Offer Insights on Technology Companies: SailPoint, Inc. (SAIL) and CoreWeave (CRWV)",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/SAIL/pressreleases/1217926/analysts-offer-insights-on-technology-companies-sailpoint-inc-sail-and-coreweave-crwv/",
+            "time_published": "20260409T113922",
+            "authors": [
+                "Tipranks"
+            ],
+            "summary": "BMO Capital maintained a Buy rating on SailPoint, Inc. (SAIL) with a $17.00 price target, noting a Strong Buy consensus among analysts with a $19.42 average target. Conversely, Bernstein maintained a Sell rating on CoreWeave (CRWV) with a $56.00 price target, despite a Moderate Buy consensus with a $114.20 average target. This article summarizes analyst perspectives and price targets for these two technology companies.",
+            "banner_image": null,
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.937429"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.815789"
+                }
+            ],
+            "overall_sentiment_score": 0.308321,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SAIL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.458243",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CRWD",
+                    "relevance_score": "0.590552",
+                    "ticker_sentiment_score": "0.341973",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PANW",
+                    "relevance_score": "0.599578",
+                    "ticker_sentiment_score": "0.339714",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.559510",
+                    "ticker_sentiment_score": "0.134398",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BIP Wealth LLC Makes New $1.08 Million Investment in ASML Holding N.V. $ASML",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-bip-wealth-llc-makes-new-108-million-investment-in-asml-holding-nv-asml-2026-04-09/",
+            "time_published": "20260409T104003",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "BIP Wealth LLC has initiated a new position in ASML Holding N.V. (NASDAQ:ASML) during the fourth quarter, purchasing 1,007 shares valued at approximately $1.08 million. This investment comes as ASML faces potential risks from the proposed MATCH Act, which could expand export controls on DUV tools and services to China, potentially impacting ASML's revenue. Despite these geopolitical concerns, ASML continues to receive positive sentiment from some analysts and is increasing its quarterly dividend.",
+            "banner_image": "https://www.marketbeat.com/logos/asml-holding-nv-logo-1200x675.png?v=20191022182407",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.917073"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.828852"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.704546"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.619059"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.644531"
+                }
+            ],
+            "overall_sentiment_score": 0.149988,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ASML",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.098386",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.574191",
+                    "ticker_sentiment_score": "0.313848",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Meta, Oracle and Qualcomm share details on layoffs across California",
+            "url": "https://www.latimes.com/business/story/2026-04-09/meta-oracle-qualcomm-share-details-on-layoffs-across-california",
+            "time_published": "20260409T100830",
+            "authors": [
+                "Queenie Wong"
+            ],
+            "summary": "Oracle, Meta Platforms, and Qualcomm have collectively laid off hundreds of workers in California, a move attributed to increased investments in artificial intelligence and cost-cutting measures. Oracle shed over 700 jobs across several California cities, while Meta cut around 200 positions in its Bay Area offices. Qualcomm also laid off more than 60 employees in San Diego, fueling anxieties among tech workers about automation replacing human tasks.",
+            "banner_image": "https://ca-times.brightspotcdn.com/dims4/default/62d6d65/2147483647/strip/true/crop/3683x2381+0+0/resize/1200x776!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F02%2Fcb%2Fdc8795754ed7add2d36cdc90cdb9%2F2076193393.jpg",
+            "source": "Los Angeles Times",
+            "category_within_source": "General",
+            "source_domain": "Los Angeles Times",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.917384"
+                }
+            ],
+            "overall_sentiment_score": -0.136426,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "QCOM",
+                    "relevance_score": "0.969549",
+                    "ticker_sentiment_score": "-0.322806",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.961114",
+                    "ticker_sentiment_score": "-0.302449",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.941783",
+                    "ticker_sentiment_score": "0.278064",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.612425",
+                    "ticker_sentiment_score": "-0.129443",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRM",
+                    "relevance_score": "0.614268",
+                    "ticker_sentiment_score": "-0.126650",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Using storytellers in a digital age",
+            "url": "https://www.techtarget.com/searchcio/feature/Using-storytellers-digital-age",
+            "time_published": "20260409T090929",
+            "authors": [
+                "Griffin LaFleur"
+            ],
+            "summary": "As AI-generated content increases distrust, the demand for skilled storytellers is rising, making effective storytelling a strategic asset for IT leaders. The article emphasizes that storytelling is crucial for bridging technical complexity and business results, building trust, aligning teams, and securing resources, especially given that many organizations lack sufficient storytelling capabilities. It highlights how IT leaders can incorporate storytelling by building competencies, using data and technology to enhance narratives, and fostering a storytelling culture to drive transformation and secure a competitive edge.",
+            "banner_image": "https://www.techtarget.com/rms/onlineimages/books_g1067137620_searchsitetablet_520X173.jpg",
+            "source": "TechTarget",
+            "category_within_source": "General",
+            "source_domain": "TechTarget",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.835249"
+                }
+            ],
+            "overall_sentiment_score": 0.336011,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TTGT",
+                    "relevance_score": "0.853150",
+                    "ticker_sentiment_score": "0.409763",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.631153",
+                    "ticker_sentiment_score": "0.337022",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.591782",
+                    "ticker_sentiment_score": "0.285096",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "EPAM Systems Inc. stock outperforms competitors on strong trading day",
+            "url": "http://www.msn.com/en-us/money/topstocks/epam-systems-inc-stock-outperforms-competitors-on-strong-trading-day/ar-AA1THlWo?ocid=BingNewsVerp&apiversion=v2&domshim=1&noservercache=1&noservertelemetry=1&batchservertelemetry=1&renderwebcomponents=1&wcseo=1",
+            "time_published": "20260409T040731",
+            "authors": [],
+            "summary": "EPAM Systems Inc. (EPAM) stock recorded a strong trading day, gaining 2.19% to close at $273.71, outperforming its competitors. The stock also surpassed the S&P 500's daily gain of 1.25% and extended its winning streak to three consecutive days.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.938706"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.843478"
+                }
+            ],
+            "overall_sentiment_score": 0.25026,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "EPAM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.376746",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "IBM",
+                    "relevance_score": "0.637423",
+                    "ticker_sentiment_score": "0.166328",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        }
+    ]
+}

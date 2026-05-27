@@ -1,0 +1,39 @@
+#Aurthor : Tim Force
+webserverSecretKey: "da84b46ced3719fbedc19132f454b886"
+env:
+  - name: AIRFLOW__CORE__LOAD_EXAMPLES
+    value: "False"
+
+dags:
+  persistence:
+    enabled: false
+
+  gitSync:
+    enabled: true
+    repo: https://gitlab.oit.duke.edu/tmf48/de_cluster_repo
+    branch: main
+    rev: HEAD
+    depth: 1
+    subPath: "dags"
+    period: 10s
+    credentialsSecret: airflow-git-credentials
+
+logs:
+  persistence:
+    enabled: false
+
+workers:
+  env:
+    - name: _PIP_ADDITIONAL_REQUIREMENTS
+      value: "matplotlib pandas"
+  livenessProbe:
+    initialDelaySeconds: 300
+
+api:
+  service:
+    type: NodePort
+    ports:
+      - name: airflow-api
+        port: 8080
+        targetPort: 8080
+        nodePort: 32080

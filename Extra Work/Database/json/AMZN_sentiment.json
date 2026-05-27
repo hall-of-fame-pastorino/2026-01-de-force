@@ -1,0 +1,2658 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Equinix Inc. stock (US29444U7033): Is data center demand strong enough to drive sustained U.S. investor gains?",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/equinix-inc-stock-us29444u7033-is-data-center-demand-strong-enough-to/69133754",
+            "time_published": "20260412T213135",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Equinix Inc. (US29444U7033) is positioned as a pivotal player in the digital economy, providing global data centers essential for AI and cloud growth. The company's core business model focuses on colocation and interconnection, generating stable recurring revenue through long-term leases, with a significant portion of its operations and growth driven by U.S. demand. Despite potential risks like power availability and interest rate fluctuations, analysts generally view Equinix favorably due to its market leadership, pricing power, and exposure to the expanding AI-driven data center market.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2404993_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.924144"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.820644"
+                },
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "0.711587"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.635502"
+                }
+            ],
+            "overall_sentiment_score": 0.277536,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "EQIX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.480846",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.693045",
+                    "ticker_sentiment_score": "0.265466",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.690287",
+                    "ticker_sentiment_score": "0.290110",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.681934",
+                    "ticker_sentiment_score": "0.257734",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DLR",
+                    "relevance_score": "0.648083",
+                    "ticker_sentiment_score": "0.136183",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Microsoft Corporation stock (US5949181045): Is AI dominance strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/microsoft-corporation-stock-us5949181045-is-ai-dominance-strong-enough/69133184",
+            "time_published": "20260412T192008",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Microsoft's AI integration across its cloud services and software, particularly with Azure and Copilot, positions it for significant growth, especially within the U.S. market, benefiting from enterprise AI adoption and strategic partnerships. Despite strong competitive advantages and positive analyst outlooks, investors should consider risks such as high AI capital expenditure, potential antitrust scrutiny, and competition from other tech giants. The article suggests monitoring Azure growth, AI monetization, and regulatory developments to assess the company's sustained momentum.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405002_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.930910"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.832673"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.732766"
+                }
+            ],
+            "overall_sentiment_score": 0.192862,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.468868",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.713748",
+                    "ticker_sentiment_score": "0.102532",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.611247",
+                    "ticker_sentiment_score": "0.146067",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRM",
+                    "relevance_score": "0.601506",
+                    "ticker_sentiment_score": "0.126586",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.602548",
+                    "ticker_sentiment_score": "0.208847",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Ascendis Pharma (ASND) to List Ordinary Shares Directly on Nasdaq",
+            "url": "https://www.insidermonkey.com/blog/ascendis-pharma-asnd-to-list-ordinary-shares-directly-on-nasdaq-1736748/?amp=1",
+            "time_published": "20260412T191003",
+            "authors": [
+                "Jeff Lewis"
+            ],
+            "summary": "Ascendis Pharma A/S (NASDAQ:ASND) announced plans to list its ordinary shares directly on The Nasdaq Global Select Market, effective April 20, with all ADSs converting to ordinary shares. The company also reported positive Week 52 data from its Phase 2 COACH trial for achondroplasia and that its TransCon CNP therapy, Yuviwel, received orphan drug exclusivity and is now commercially available in the U.S.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.921481"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.800018"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.723787"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.624600"
+                }
+            ],
+            "overall_sentiment_score": 0.342317,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ASND",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.451310",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.631977",
+                    "ticker_sentiment_score": "0.332927",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.582542",
+                    "ticker_sentiment_score": "0.310541",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.595911",
+                    "ticker_sentiment_score": "0.309790",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.568600",
+                    "ticker_sentiment_score": "0.344703",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AI-Heavy BELT ETF Sees 14× Volume Surge Amid Microsoft Pullback",
+            "url": "https://www.tipranks.com/news/analysts/ai-heavy-belt-etf-sees-14x-volume-surge-amid-microsoft-pullback",
+            "time_published": "20260412T163915",
+            "authors": [
+                "TipRanks ETF Auto-Generated Newsdesk"
+            ],
+            "summary": "The BlackRock Long-Term U.S. Equity ETF (BELT), which holds significant stakes in mega-cap tech companies, experienced a 14x surge in trading volume. This surge occurred as Microsoft, a top holding, saw a share-price pullback due to concerns about AI spending and regulatory scrutiny. Other key holdings like Broadcom, ASML, Intel, and Amazon are also highlighted for their roles in the AI landscape.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2025/06/c3e89c38d378ff6e0afd7aec34d27e5f-750x406.png",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.916799"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.800318"
+                }
+            ],
+            "overall_sentiment_score": 0.159284,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BELT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.115762",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.948238",
+                    "ticker_sentiment_score": "-0.264116",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.738706",
+                    "ticker_sentiment_score": "0.429404",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.620401",
+                    "ticker_sentiment_score": "0.335890",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.612196",
+                    "ticker_sentiment_score": "0.208339",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "As the Cybersecurity Selloff Continues, Palo Alto Just Scored a New Deal with Anthropic. Should You Buy the Dip in PANW Stock?",
+            "url": "https://www.barchart.com/story/news/1263799/as-the-cybersecurity-selloff-continues-palo-alto-just-scored-a-new-deal-with-anthropic-should-you-buy-the-dip-in-panw-stock",
+            "time_published": "20260412T143820",
+            "authors": [
+                "Subhasree Kar"
+            ],
+            "summary": "Palo Alto Networks (PANW) stock has experienced a significant selloff despite its involvement in Anthropic's Project Glasswing, an AI-driven cybersecurity initiative. The project aims to leverage advanced AI models to identify software vulnerabilities, bringing together major tech players. While analysts remain optimistic with a \"Strong Buy\" rating and a potential upside of over 33.58%, investors are looking for clearer evidence of monetization and margin expansion from AI integration before the stock fully rebounds.",
+            "banner_image": "https://media.barchart.com/contributors-admin/common-images/images/S%26P%20500%20Companies/Technology%20(names%20J%20-%20Z)/Palo%20Alto%20Networks%20Inc%20HQ%20sign-by%20Sundry%20Photography%20via%20Shutterstock.jpg",
+            "source": "Barchart.com",
+            "category_within_source": "General",
+            "source_domain": "Barchart.com",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.906281"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.801167"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.735044"
+                }
+            ],
+            "overall_sentiment_score": 0.111032,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PANW",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.120251",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.620762",
+                    "ticker_sentiment_score": "0.142269",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.642581",
+                    "ticker_sentiment_score": "0.149434",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.615724",
+                    "ticker_sentiment_score": "0.104585",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.632446",
+                    "ticker_sentiment_score": "0.127027",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Northland Securities Turns Incrementally Bullish on Ambarella (AMBA)",
+            "url": "https://www.insidermonkey.com/blog/northland-securities-turns-incrementally-bullish-on-ambarella-amba-1736594/?amp=1",
+            "time_published": "20260412T143300",
+            "authors": [
+                "Talha Qureshi"
+            ],
+            "summary": "Northland Securities has become more positive on Ambarella (AMBA), maintaining a Buy rating and a $101 price target. The firm noted that geopolitical tensions and supply chain disruptions will impact the semiconductor industry, but Ambarella's Q4 2026 results were strong, with revenue and EPS exceeding expectations. The article also mentions a separate optimistic view on an unnamed AI stock with 10,000% upside potential.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.815814"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.732695"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.647535"
+                }
+            ],
+            "overall_sentiment_score": 0.151081,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMBA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.314890",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.604575",
+                    "ticker_sentiment_score": "0.104276",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.645539",
+                    "ticker_sentiment_score": "0.141293",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.633316",
+                    "ticker_sentiment_score": "0.146879",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.647127",
+                    "ticker_sentiment_score": "0.124944",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "United Parcel Service, Inc. Class B Trade Ideas — BVL:UPS",
+            "url": "https://www.tradingview.com/symbols/BVL-UPS/ideas/page-6/",
+            "time_published": "20260412T130858",
+            "authors": [
+                "SpecialeAnalysis",
+                "nicktussing77",
+                "RS3175",
+                "Essendy",
+                "p4917",
+                "fibonacci6180",
+                "xTraderEyes",
+                "RizeSenpai",
+                "HayeTrading",
+                "ContraryTrader",
+                "TopgOptions",
+                "Exness_Official",
+                "timtrice",
+                "legacyFXofficial",
+                "emperius",
+                "vf_investment",
+                "EMC2PRoPheT",
+                "et20tradeview",
+                "ajoenamedjoe"
+            ],
+            "summary": "This article compiles various trade ideas and analyses for United Parcel Service, Inc. (UPS) stock from multiple contributors on TradingView. The analyses present diverse perspectives, ranging from potential bullish recoveries and long-term investment opportunities based on technical indicators like Fibonacci retracements and support levels, to bearish outlooks predicting significant drops due to market conditions, labor issues, and competition from Amazon. Several authors highlight critical support and resistance levels, gaps in the chart, and the impact of upcoming earnings reports and labor disputes on UPS's stock performance.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/united-parcel--big.svg",
+            "source": "TradingView — Track All Markets",
+            "category_within_source": "General",
+            "source_domain": "TradingView — Track All Markets",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928366"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.936803"
+                }
+            ],
+            "overall_sentiment_score": -0.212232,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UPS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.239985",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.632088",
+                    "ticker_sentiment_score": "-0.203751",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "FDX",
+                    "relevance_score": "0.610030",
+                    "ticker_sentiment_score": "-0.203738",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Cambiar Investors Reduces Stake in Weyerhaeuser",
+            "url": "https://nationaltoday.com/us/wa/seattle/news/2026/04/12/cambiar-investors-reduces-stake-in-weyerhaeuser/",
+            "time_published": "20260412T123554",
+            "authors": [],
+            "summary": "Cambiar Investors LLC reduced its stake in Weyerhaeuser Company (NYSE: WY) by 15.8% during the fourth quarter of 2025, selling nearly 188,000 shares. The institutional investment firm now holds over one million shares valued at $23.7 million. This move is significant as Weyerhaeuser is a major timber and wood products company, and changes in institutional ownership can indicate broader trends in the forestry and real estate markets.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69db6c76b3be9.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.907642"
+                },
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "0.828454"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.722870"
+                }
+            ],
+            "overall_sentiment_score": -0.098828,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.208723",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.625486",
+                    "ticker_sentiment_score": "0.130258",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "AI Cyber Risks Trigger White House Talks with Microsoft, Alphabet, and Major Banks",
+            "url": "https://www.tipranks.com/news/ai-cyber-risks-trigger-white-house-talks-with-microsoft-alphabet-and-major-banks",
+            "time_published": "20260412T120814",
+            "authors": [
+                "Ran Melamed"
+            ],
+            "summary": "The White House is actively engaging with major tech companies like Microsoft and Alphabet, along with leading banks, to address the growing cybersecurity risks posed by advanced AI models. This urgent initiative is prompted by concerns that new AI tools could be exploited for cyberattacks, as evidenced by Anthropic's decision to restrict access to an AI model capable of finding software flaws. The discussions involve national security officials, cybersecurity firms, and financial institutions, highlighting AI's critical role in national security and financial stability.",
+            "banner_image": "https://blog.tipranks.com/wp-content/uploads/2026/04/0d3b9c7cc4-750x406.png",
+            "source": "TipRanks",
+            "category_within_source": "General",
+            "source_domain": "TipRanks",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.817989"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.718241"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.616753"
+                }
+            ],
+            "overall_sentiment_score": 0.108364,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.910644",
+                    "ticker_sentiment_score": "0.112028",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.867663",
+                    "ticker_sentiment_score": "0.053217",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.713448",
+                    "ticker_sentiment_score": "0.059365",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.674555",
+                    "ticker_sentiment_score": "0.060365",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRWD",
+                    "relevance_score": "0.633771",
+                    "ticker_sentiment_score": "0.151138",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Sumitomo Mitsui Trust Group Inc. Trims Stock Holdings in Uber Technologies, Inc. $UBER",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-sumitomo-mitsui-trust-group-inc-trims-stock-holdings-in-uber-technologies-inc-uber-2026-04-12/",
+            "time_published": "20260412T103841",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Sumitomo Mitsui Trust Group Inc. reduced its stake in Uber Technologies by 9.0% in Q4, selling over 650,000 shares but still owning 6.6 million shares valued at $541.1 million. The article details recent insider transactions, including a CFO stock purchase and an SVP stock sale, alongside analyst ratings, which currently average a \"Moderate Buy\" with a target price of $105.14. Despite a Q4 adjusted EPS miss, Uber's revenue slightly beat estimates, and the company is pursuing AI integration, business expansion, and robotaxi initiatives.",
+            "banner_image": "https://www.marketbeat.com/logos/uber-technologies-inc-logo-1200x675.png?v=2019",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.917746"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.829592"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.700186"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.628413"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.609486"
+                }
+            ],
+            "overall_sentiment_score": 0.062198,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UBER",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.076016",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.642302",
+                    "ticker_sentiment_score": "0.124559",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Walmart Inc. stock (US9311421039): Is e-commerce acceleration strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/walmart-inc-stock-us9311421039-is-e-commerce-acceleration-strong/69130603",
+            "time_published": "20260412T101440",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Walmart Inc. is leveraging its hybrid retail model, combining extensive physical stores with a rapidly growing e-commerce and advertising segment, to maintain its position as a U.S. consumer bellwether. While facing challenges like rising costs and competition, its focus on American consumers, digital innovation, and strong supply chain efficiency provides stability and growth opportunities for U.S. investors, appealing to both income-focused and growth-oriented portfolios. Analysts generally view the stock positively, emphasizing its defensive qualities and digital momentum for moderate growth potential.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405038_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.929961"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.828825"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.708433"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.722911"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.612638"
+                }
+            ],
+            "overall_sentiment_score": 0.226141,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WMT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.427033",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.700495",
+                    "ticker_sentiment_score": "0.110112",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DG",
+                    "relevance_score": "0.580032",
+                    "ticker_sentiment_score": "0.085467",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Walmart Inc. stock (US9311421039): Is e-commerce acceleration strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/ueberblick/walmart-inc-stock-us9311421039-is-e-commerce-acceleration-strong/69130603",
+            "time_published": "20260412T100835",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Walmart Inc. continues to drive significant revenue through its hybrid retail model, combining massive physical stores with rapidly expanding online channels. The company's push into e-commerce and advertising, leveraging its vast shopper data, is poised to unlock new growth opportunities despite rising costs and competitive pressures from rivals like Amazon. For U.S. investors, Walmart serves as a key indicator of American consumer health and offers a stable investment with potential for moderate growth through dividends and strategic investments.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405038_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.949733"
+                }
+            ],
+            "overall_sentiment_score": 0.224334,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WMT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.451958",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.672230",
+                    "ticker_sentiment_score": "0.129761",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DG",
+                    "relevance_score": "0.552165",
+                    "ticker_sentiment_score": "0.114964",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Beacon Investment Trims Amazon Stake",
+            "url": "https://nationaltoday.com/us/wa/seattle/news/2026/04/12/beacon-investment-trims-amazon-stake/",
+            "time_published": "20260412T100702",
+            "authors": [],
+            "summary": "Beacon Investment Advisory Services Inc. reduced its stake in Amazon.com, Inc. by 11.6% in the fourth quarter of 2025, now holding 35,947 shares valued at $8.3 million. This adjustment in holdings by a major institutional investor can offer insights into the broader market sentiment surrounding the e-commerce giant. Other large investors also modified their Amazon positions during the same quarter.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69db58d2ae655.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.944868"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.824474"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.702159"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.611046"
+                }
+            ],
+            "overall_sentiment_score": -0.201287,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.233044",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Diversify Advisory Services LLC Takes $3.01 Million Position in Dimensional Core Fixed Income ETF $DFCF",
+            "url": "https://www.defenseworld.net/2026/04/12/diversify-advisory-services-llc-takes-3-01-million-position-in-dimensional-core-fixed-income-etf-dfcf.html",
+            "time_published": "20260412T090928",
+            "authors": [
+                "Defense World Staff"
+            ],
+            "summary": "Diversify Advisory Services LLC has acquired a new stake of 70,641 shares, valued at approximately $3.01 million, in the Dimensional Core Fixed Income ETF (DFCF) during the fourth quarter. Several other hedge funds also established new positions in DFCF, which tracks the Bloomberg U.S. Aggregate Bond index and seeks income and capital appreciation from global investment-grade fixed income securities. The ETF opened at $42.43 on Friday and has a 50-day moving average price of $42.64.",
+            "banner_image": "https://www.marketbeat.com/logos/dimensional-core-fixed-income-etf-logo-1200x675.png?v=20220706142039",
+            "source": "Defense World",
+            "category_within_source": "General",
+            "source_domain": "Defense World",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.919274"
+                }
+            ],
+            "overall_sentiment_score": -0.057249,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DFCF",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.199800",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "JNJ",
+                    "relevance_score": "0.638196",
+                    "ticker_sentiment_score": "0.153243",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.628398",
+                    "ticker_sentiment_score": "-0.210370",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "ACN",
+                    "relevance_score": "0.585206",
+                    "ticker_sentiment_score": "-0.220196",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Microsoft Corporation $MSFT is PineStone Asset Management Inc.'s 3rd Largest Position",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-microsoft-corporation-msft-is-pinestone-asset-management-incs-3rd-largest-position-2026-04-12/",
+            "time_published": "20260412T090808",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "PineStone Asset Management Inc. increased its stake in Microsoft Corporation (MSFT) by 0.8% in Q4, making it their third-largest holding with a value of over $1.4 billion. Microsoft reported strong Q4 earnings, beating analyst expectations for EPS and revenue, and announced a quarterly dividend. Major institutional investors hold a significant portion of the stock, and analysts maintain a \"Moderate Buy\" rating with an average price target of $586.26.",
+            "banner_image": "https://www.marketbeat.com/logos/microsoft-corporation-logo-1200x675.png",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.928041"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.816579"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.741057"
+                }
+            ],
+            "overall_sentiment_score": 0.126111,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.298158",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.640754",
+                    "ticker_sentiment_score": "0.021572",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.619333",
+                    "ticker_sentiment_score": "0.007716",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Applied Capital LLC FL Boosts Amazon Stake by 374%",
+            "url": "https://nationaltoday.com/us/wa/seattle/news/2026/04/12/applied-capital-llc-fl-boosts-amazon-stake-by-374/",
+            "time_published": "20260412T081202",
+            "authors": [],
+            "summary": "Applied Capital LLC FL significantly increased its stake in Amazon.com, Inc. (NASDAQ:AMZN) by 374.6% during the fourth quarter of 2025, now owning 6,554 shares valued at $1.51 million. This substantial increase indicates the institutional investor's confidence in Amazon's long-term growth potential in e-commerce and cloud computing. The move is seen as a potential indicator of broader institutional sentiment toward the tech giant.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69db4e45e2bd3.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.908044"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.808863"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.742047"
+                }
+            ],
+            "overall_sentiment_score": 0.483233,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.472017",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why Coterra Energy At $42 Might Signal More Than Just Higher Prices",
+            "url": "https://www.insidermonkey.com/blog/why-coterra-energy-at-42-might-signal-more-than-just-higher-prices-1734707/?amp=1",
+            "time_published": "20260412T030720",
+            "authors": [
+                "Sajjl Nooranne"
+            ],
+            "summary": "Citi and Morgan Stanley have both raised their price targets for Coterra Energy Inc. (NYSE: CTRA) to $42.00, citing a constructive outlook on commodity prices and a structural shift in global energy markets. This indicates improved revenue and cash flow potential for the upstream producer, bolstering its ability to return capital to shareholders. The company, formed from a merger of Cabot Oil & Gas and Cimarex Energy, is seen as a compelling investment due to its diversified asset base and high-margin operations in a tightening energy market and accelerating AI-driven industrial demand.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.931063"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.867567"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.735864"
+                }
+            ],
+            "overall_sentiment_score": 0.171616,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CTRA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.452039",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.631052",
+                    "ticker_sentiment_score": "0.100124",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.600810",
+                    "ticker_sentiment_score": "0.137304",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.603515",
+                    "ticker_sentiment_score": "0.141532",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.622270",
+                    "ticker_sentiment_score": "0.101959",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Ulta Beauty Inc. stock (US90384S3031): Is its beauty retail dominance strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/ueberblick/ulta-beauty-inc-stock-us90384s3031-is-its-beauty-retail-dominance/69127075",
+            "time_published": "20260411T213836",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Ulta Beauty Inc. is a major player in the U.S. beauty retail market, offering a unique blend of prestige and mass-market products. The company's hybrid model, combining physical stores with a strong e-commerce presence, allows it to cater to a wide range of American shoppers and benefit from the resilient beauty sector. Ulta's market position, strategic initiatives, and domestic focus are key factors for U.S. investors looking for exposure to consumer spending trends, though macroeconomic pressures and competition present potential risks.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2404985_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.910834"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.802134"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.705089"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.610608"
+                }
+            ],
+            "overall_sentiment_score": 0.257304,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ULTA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.457732",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.649601",
+                    "ticker_sentiment_score": "0.149814",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TGT",
+                    "relevance_score": "0.574970",
+                    "ticker_sentiment_score": "0.217327",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "WMT",
+                    "relevance_score": "0.563837",
+                    "ticker_sentiment_score": "0.201607",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Ulta Beauty Inc. stock (US90384S3031): Is its beauty retail dominance strong enough to unlock new up",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/ulta-beauty-inc-stock-us90384s3031-is-its-beauty-retail-dominance/69127075",
+            "time_published": "20260411T211330",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Ulta Beauty Inc. (US90384S3031) is a key player in the U.S. beauty retail market, offering a unique blend of prestige and mass-market products. The company's hybrid model, combining physical stores with e-commerce, and its focus on salon services and exclusive private labels, positions it for growth in the resilient beauty sector. For U.S. investors, Ulta offers direct exposure to domestic consumer spending without international currency risks, with analysts generally viewing the company positively despite macroeconomic pressures and competition.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2404985_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.941558"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.746822"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.627468"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.705387"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.603643"
+                }
+            ],
+            "overall_sentiment_score": 0.226686,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ULTA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.543607",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TGT",
+                    "relevance_score": "0.647879",
+                    "ticker_sentiment_score": "0.215916",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.634358",
+                    "ticker_sentiment_score": "-0.129579",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Assessing Fabrinet’s Valuation After Record Q2 Results And New Amazon Web Services Partnership",
+            "url": "https://simplywall.st/stocks/us/tech/nyse-fn/fabrinet/news/assessing-fabrinets-valuation-after-record-q2-results-and-ne",
+            "time_published": "20260411T210943",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Fabrinet (FN) is experiencing significant market interest driven by record fiscal Q2 results, a new partnership with Amazon Web Services, and strong demand in high-performance computing. Despite a 250% one-year total shareholder return, Simply Wall St's analysis suggests the stock, trading at US$662, is overvalued compared to its fair value estimate of $492.67, raising questions about whether future growth is already priced in.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.914014"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.844147"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.722073"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.644096"
+                }
+            ],
+            "overall_sentiment_score": 0.255195,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.135021",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.740790",
+                    "ticker_sentiment_score": "0.316537",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.633701",
+                    "ticker_sentiment_score": "0.342497",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CSCO",
+                    "relevance_score": "0.619146",
+                    "ticker_sentiment_score": "0.314146",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Best Buy Co. Inc. stock (US0865161014): Is its consumer electronics moat strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/ueberblick/best-buy-co-inc-stock-us0865161014-is-its-consumer-electronics-moat/69126638",
+            "time_published": "20260411T200708",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Best Buy Co. Inc. is positioned as a resilient investment in the U.S. consumer electronics market, leveraging its omnichannel model, membership programs, and focus on high-margin services. Despite potential risks from economic slowdowns and intense online competition, the company strategically invests in innovation, store remodels, and healthcare tech. Investors should monitor quarterly results, comparable sales, membership growth, and macroeconomic factors to assess Best Buy's performance.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2404982_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.949000"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.806477"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.718955"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.645900"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.604750"
+                }
+            ],
+            "overall_sentiment_score": 0.171373,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BBY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.430316",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.647749",
+                    "ticker_sentiment_score": "0.230518",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.613612",
+                    "ticker_sentiment_score": "-0.102251",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Ulta Beauty Extends Reach With Space NK Deal And Messi Fragrances",
+            "url": "https://simplywall.st/stocks/us/retail/nasdaq-ulta/ulta-beauty/news/ulta-beauty-extends-reach-with-space-nk-deal-and-messi-fragr",
+            "time_published": "20260411T191934",
+            "authors": [
+                "Simply Wall St",
+                "Bailey Pemberton"
+            ],
+            "summary": "Ulta Beauty has expanded its international footprint by acquiring UK retailer Space NK and is enhancing its omnichannel capabilities. The company is also broadening its product offerings with exclusive access to Messi Fragrances and expanding brands like Virtue Labs. These strategic moves aim to diversify Ulta's growth beyond just increasing US store count, focusing instead on new geographies, a wider brand mix, and integrated service models to differentiate itself in the competitive beauty market.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.945675"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.808331"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.727232"
+                }
+            ],
+            "overall_sentiment_score": 0.003961,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ULTA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.423369",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TJX",
+                    "relevance_score": "0.598203",
+                    "ticker_sentiment_score": "-0.110835",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TGT",
+                    "relevance_score": "0.599956",
+                    "ticker_sentiment_score": "-0.146167",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WMT",
+                    "relevance_score": "0.597854",
+                    "ticker_sentiment_score": "-0.120172",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.552328",
+                    "ticker_sentiment_score": "-0.127932",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "AXT Inc. (AXT) Up 21.5% Ahead of Earnings",
+            "url": "https://www.insidermonkey.com/blog/axt-inc-axt-up-21-5-ahead-of-earnings-1736419/?amp=1",
+            "time_published": "20260411T174400",
+            "authors": [
+                "Angelica Ballesteros"
+            ],
+            "summary": "AXT Inc. (NASDAQ:AXT) saw its share prices rise by 21.46% ahead of its first-quarter earnings announcement, driven by an upbeat management forecast and progress on indium phosphide export permits. The company expects sequential revenue growth in Q1, primarily from indium phosphide for AI infrastructure, and plans to double its manufacturing capacity. Despite widening its net loss last year, AXT aims to capture a significant share in the growing artificial intelligence sector.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.944796"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.823579"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.705865"
+                }
+            ],
+            "overall_sentiment_score": 0.482818,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AXTI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.338505",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.600201",
+                    "ticker_sentiment_score": "0.510436",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.608375",
+                    "ticker_sentiment_score": "0.512078",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.628301",
+                    "ticker_sentiment_score": "0.500372",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.615159",
+                    "ticker_sentiment_score": "0.514123",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Synopsys Stock (SNPS) Opinions on AI Chip Design Tailwinds",
+            "url": "https://www.quiverquant.com/news/Synopsys+Stock+%28SNPS%29+Opinions+on+AI+Chip+Design+Tailwinds",
+            "time_published": "20260411T173822",
+            "authors": [
+                "Quiver DiscussionTracker"
+            ],
+            "summary": "Synopsys (SNPS) is seen as a key beneficiary of the AI chip design surge due to its essential electronic design automation software, with rising demand from companies like Amazon and Nvidia. Despite a dip in share prices amidst broader tech shifts, analysts and investors believe the company's EDA tools are resilient against AI disruption, especially with its integration of Ansys. Insider trading data shows more sales than purchases, but institutional investors like NVIDIA CORP have significantly increased holdings, while Wall Street analysts maintain \"Buy\" ratings with a median price target of $560.0.",
+            "banner_image": "https://quiverquant.com/images/snps_rect_new.png",
+            "source": "Quiver Quantitative",
+            "category_within_source": "General",
+            "source_domain": "Quiver Quantitative",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.905808"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.846108"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.829650"
+                }
+            ],
+            "overall_sentiment_score": 0.222355,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNPS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.456605",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.853298",
+                    "ticker_sentiment_score": "0.314596",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.629834",
+                    "ticker_sentiment_score": "0.212879",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.564220",
+                    "ticker_sentiment_score": "-0.146448",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Star Wars: The Black Series Darth Nihilus & Darth Traya action figure 2-pack unveiled by Hasbro",
+            "url": "https://www.flickeringmyth.com/star-wars-the-black-series-darth-nihilus-darth-traya-action-figure-2-pack-unveiled-by-hasbro/",
+            "time_published": "20260411T173739",
+            "authors": [
+                "Amie Cranswick"
+            ],
+            "summary": "Hasbro has revealed a new Star Wars: The Black Series Gaming Greats 2-pack featuring Darth Nihilus and Darth Traya from Star Wars: Knights of the Old Republic II. The 6-inch action figures are available for pre-order exclusively on Amazon for $59.99 and include premium design, articulation, and game-inspired accessories. This collectible set offers fans the opportunity to recreate galactic scenes with high-quality figures.",
+            "banner_image": "https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_webp,s_webp/www.flickeringmyth.com/wp-content/uploads/2026/04/star-wars-the-black-series-600x344.jpeg",
+            "source": "Flickering Myth",
+            "category_within_source": "General",
+            "source_domain": "Flickering Myth",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.834557"
+                }
+            ],
+            "overall_sentiment_score": 0.253777,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HAS",
+                    "relevance_score": "0.985125",
+                    "ticker_sentiment_score": "0.312908",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.693329",
+                    "ticker_sentiment_score": "0.230401",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "5 Best Mid Cap Defense Stocks to Invest In",
+            "url": "https://www.insidermonkey.com/blog/5-best-mid-cap-defense-stocks-to-invest-in-1736004/?amp=1",
+            "time_published": "20260411T163943",
+            "authors": [
+                "Ashar Jawad"
+            ],
+            "summary": "This article lists the 5 best mid-cap defense stocks to invest in, with an extended list available. It highlights Loar Holdings Inc. (NYSE: LOAR) as one of the top choices, detailing its strong analyst ratings, increasing hedge fund interest, record fiscal 2025 results, and upward revised guidance due to recent acquisitions. The company specializes in niche aerospace and defense components.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.803633"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.801331"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.747478"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.638137"
+                }
+            ],
+            "overall_sentiment_score": 0.292901,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LOAR",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.411708",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.639208",
+                    "ticker_sentiment_score": "0.118931",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.613847",
+                    "ticker_sentiment_score": "0.289694",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.610765",
+                    "ticker_sentiment_score": "0.314638",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.629501",
+                    "ticker_sentiment_score": "0.338135",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Amazon, Meta, Levi Strauss And More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
+            "url": "https://www.benzinga.com/markets/equities/26/04/51769376/amazon-meta-levi-strauss-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week",
+            "time_published": "20260411T130102",
+            "authors": [
+                "Rishabh Mishra"
+            ],
+            "summary": "This article highlights five stocks that garnered significant retail investor attention during the week of April 6-10: Amazon, Meta Platforms, Levi Strauss, Palantir Technologies, and Tesla. These companies were buzzed about due to factors such as AI developments, earnings reports, corporate news, and investor sentiment, with each company experiencing varying stock performance and analyst perspectives.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/07/24/article-header-background-image.png?quality=85&auto=webp&width=1300",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.939001"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.826941"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.718156"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.845453"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.617026"
+                }
+            ],
+            "overall_sentiment_score": -0.073307,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.411408",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.824985",
+                    "ticker_sentiment_score": "0.321148",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.711765",
+                    "ticker_sentiment_score": "-0.410703",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.625551",
+                    "ticker_sentiment_score": "-0.402517",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Tema Etfs LLC Reduces Amazon.com Stake",
+            "url": "https://nationaltoday.com/us/wa/seattle/news/2026/04/11/tema-etfs-llc-reduces-amazon-com-stake/",
+            "time_published": "20260411T123703",
+            "authors": [],
+            "summary": "Tema Etfs LLC, an investment management firm, decreased its stake in Amazon.com (NASDAQ:AMZN) by 5.4% in the fourth quarter of 2025. The firm now holds 70,805 shares valued at $16.3 million, representing 1.3% of its total portfolio. This move by a major institutional investor highlights ongoing market volatility and investment trends in large-cap technology stocks.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69da1aed5ac40.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.927169"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.721979"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.832319"
+                }
+            ],
+            "overall_sentiment_score": 0.079865,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.964147",
+                    "ticker_sentiment_score": "-0.215351",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "BA",
+                    "relevance_score": "0.682999",
+                    "ticker_sentiment_score": "0.200232",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "ABNB",
+                    "relevance_score": "0.578490",
+                    "ticker_sentiment_score": "0.116638",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UBER",
+                    "relevance_score": "0.582705",
+                    "ticker_sentiment_score": "0.137638",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "World Investment Advisors Grows Stock Position in Microsoft Corporation $MSFT",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-world-investment-advisors-grows-stock-position-in-microsoft-corporation-msft-2026-04-11/",
+            "time_published": "20260411T122605",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "World Investment Advisors significantly increased its stake in Microsoft Corporation (NASDAQ:MSFT) by 22.1% in Q4, making it their third-largest holding. The fund now owns 272,424 shares valued at $131.75 million. Analyst ratings are generally positive, with a \"Moderate Buy\" consensus and an average price target of $586.26, despite some recent target trims. Insider activity shows a director buying shares while an EVP sold some, and Microsoft announced a quarterly dividend of $0.91.",
+            "banner_image": "https://www.marketbeat.com/logos/microsoft-corporation-logo-1200x675.png",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.907972"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.839390"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.714410"
+                }
+            ],
+            "overall_sentiment_score": 0.098783,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.201367",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.531417",
+                    "ticker_sentiment_score": "-0.128874",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.522100",
+                    "ticker_sentiment_score": "-0.101474",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.539147",
+                    "ticker_sentiment_score": "0.287376",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "What's Going On With Ridgetech Stock Friday?",
+            "url": "https://www.sahmcapital.com/news/content/whats-going-on-with-ridgetech-stock-friday-2026-04-10",
+            "time_published": "20260411T120921",
+            "authors": [
+                "Benzinga News"
+            ],
+            "summary": "Ridgetech, Inc. (NASDAQ: RDGT) shares are experiencing a significant decline following a 1-for-150 reverse stock split that became effective earlier in the week. Despite appearing to surge initially due to price adjustments, the stock has retreated. The company recently announced a dual-engine growth strategy for 2026, focusing on expanding its digital platform, Allright, and enhancing supply chain integration to target a customer base exceeding 300,000 and a 30% year-on-year increase in new B2B clients.",
+            "banner_image": null,
+            "source": "Sahm",
+            "category_within_source": "General",
+            "source_domain": "Sahm",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.933742"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.847130"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.701194"
+                }
+            ],
+            "overall_sentiment_score": -0.188324,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "RDGT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.403099",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.628944",
+                    "ticker_sentiment_score": "0.114022",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Serve Robotics (SERV) Up Slightly Since Jim Cramer Advised Selling The Stock",
+            "url": "https://www.insidermonkey.com/blog/serve-robotics-serv-up-slightly-since-jim-cramer-advised-selling-the-stock-1735938/?amp=1",
+            "time_published": "20260411T110100",
+            "authors": [
+                "Ramish Cheema"
+            ],
+            "summary": "Serve Robotics Inc. (NASDAQ:SERV) has seen its shares increase slightly despite Jim Cramer's advice to sell the stock, which he reiterated in March 2025 and again earlier this year. Oppenheimer initiated coverage on SERV with an Outperform rating and a $20 price target, highlighting the company's pioneering role in physical AI. Cramer's bearish stance is due to the company losing money and operating in what he considers a \"complex time.\"",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.900489"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.824785"
+                }
+            ],
+            "overall_sentiment_score": 0.193332,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SERV",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.015783",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.613256",
+                    "ticker_sentiment_score": "0.324022",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.631372",
+                    "ticker_sentiment_score": "0.213769",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.638366",
+                    "ticker_sentiment_score": "0.213662",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.620706",
+                    "ticker_sentiment_score": "0.245337",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why Yext (YEXT) Could be a Top Performing Software Penny Stock",
+            "url": "https://www.insidermonkey.com/blog/why-yext-yext-could-be-a-top-performing-software-penny-stock-1736062/?amp=1",
+            "time_published": "20260411T100600",
+            "authors": [
+                "Muhammad Ali Khalid"
+            ],
+            "summary": "Yext Inc. (YEXT) is highlighted as a top performing software penny stock, with B. Riley reaffirming a Buy rating despite a reduced price target to $8. The company reported strong fourth-quarter results for 2026, showcasing operational success and increased free cash flows. Yext's new Scout launch and its cloud-based platform for agentic marketing are expected to drive future growth and define a new category in the industry.",
+            "banner_image": "https://www.insidermonkey.com/templates/dark/vector/resources-2.svg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.803894"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.911973"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.729878"
+                }
+            ],
+            "overall_sentiment_score": 0.35468,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "YEXT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.398826",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.629673",
+                    "ticker_sentiment_score": "0.300428",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.605150",
+                    "ticker_sentiment_score": "0.314719",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.638859",
+                    "ticker_sentiment_score": "0.340734",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.632502",
+                    "ticker_sentiment_score": "0.321621",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "NVIDIA Corporation $NVDA is LeConte Wealth Management LLC's 8th Largest Position",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-nvidia-corporation-nvda-is-leconte-wealth-management-llcs-8th-largest-position-2026-04-11/",
+            "time_published": "20260411T090806",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "LeConte Wealth Management LLC increased its stake in NVIDIA (NASDAQ:NVDA) by 15.7% in the fourth quarter, making it their 8th largest position with 28,524 shares valued at $5.32 million. Despite significant institutional investment from major funds, company insiders have sold over 1.2 million shares in the past 90 days. NVIDIA has demonstrated strong financial performance, beating quarterly revenue and EPS expectations, and analysts maintain a positive outlook with an average target price of $275.25.",
+            "banner_image": "https://www.marketbeat.com/logos/nvidia-co-logo-1200x675.jpg?v=20221020142916",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.940203"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.829892"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.843510"
+                }
+            ],
+            "overall_sentiment_score": 0.056663,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.261491",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.603051",
+                    "ticker_sentiment_score": "-0.212120",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Carnegie Investment Counsel Raises Holdings in IonQ, Inc. $IONQ",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-carnegie-investment-counsel-raises-holdings-in-ionq-inc-ionq-2026-04-11/",
+            "time_published": "20260411T083923",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Carnegie Investment Counsel has increased its stake in IonQ, Inc. (NYSE:IONQ) by 11.3%, bringing its total holdings to 298,959 shares valued at approximately $13.41 million. This increase comes as IonQ shows significant operational momentum, securing a strategic order for a 256-qubit system, receiving $20 million in state support, and exceeding $100 million in annual revenue. Despite a consensus \"Moderate Buy\" rating from analysts with an average price target of $69.45, concerns about valuation persist due to a high forward-revenue multiple and ongoing EBITDA losses.",
+            "banner_image": "https://www.marketbeat.com/logos/ionq-inc-logo-1200x675.png?v=20211203111404",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.910166"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.843633"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.746080"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.648060"
+                }
+            ],
+            "overall_sentiment_score": 0.066157,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IONQ",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.200935",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.637993",
+                    "ticker_sentiment_score": "-0.223918",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.618142",
+                    "ticker_sentiment_score": "0.136999",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.602758",
+                    "ticker_sentiment_score": "0.146651",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Uber Technologies, Inc. $UBER Shares Sold by Capital Investment Advisory Services LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-uber-technologies-inc-uber-shares-sold-by-capital-investment-advisory-services-llc-2026-04-11/",
+            "time_published": "20260411T075646",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Capital Investment Advisory Services LLC significantly reduced its stake in Uber Technologies (NYSE:UBER) by 80.8% in Q4, selling off 47,913 shares. Despite this institutional selling and mixed insider activity, analysts maintain a \"Moderate Buy\" rating with a consensus price target of $105.14 for Uber. The company's Q4 adjusted EPS missed estimates, while revenue surpassed expectations, and it continues to pursue new revenue streams through business expansion and AI investments.",
+            "banner_image": "https://www.marketbeat.com/logos/uber-technologies-inc-logo-1200x675.png?v=2019",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.924298"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.836000"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.610104"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.632634"
+                }
+            ],
+            "overall_sentiment_score": 0.081245,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UBER",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.060087",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.649571",
+                    "ticker_sentiment_score": "0.210168",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SCHX ETF | Schwab U.S. Large-Cap ETF",
+            "url": "https://www.gurufocus.com/etf/SCHX/current-portfolio/portfolio?portfolio_date=2023-08-31",
+            "time_published": "20260411T073901",
+            "authors": [],
+            "summary": "This page provides detailed information on the Schwab U.S. Large-Cap ETF (SCHX), including its current stock price, performance metrics like PE and PB ratios, dividend yield, and top holdings such as NVDA, AAPL, and MSFT. It also offers access to historical financial data, interactive charts, and tools for premium members. The ETF holds 750 stocks with a total value of $62.80 billion.",
+            "banner_image": null,
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": 0.138346,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SCHX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.101820",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.845987",
+                    "ticker_sentiment_score": "0.125749",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.772261",
+                    "ticker_sentiment_score": "0.118123",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.712513",
+                    "ticker_sentiment_score": "0.145661",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.681252",
+                    "ticker_sentiment_score": "0.149733",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "ALPS Active Equity Opportunity ETF (RFFC) Stock Price, Holdings, Dividend Yield",
+            "url": "https://www.gurufocus.com/etf/RFFC/summary?search=FLEX",
+            "time_published": "20260411T070958",
+            "authors": [],
+            "summary": "This article provides a detailed overview of the ALPS Active Equity Opportunity ETF (RFFC), including its current stock price, key statistics, top holdings, and dividend information. It highlights the ETF's portfolio composition, total assets, and recent trading activities, such as new buys and sold-out positions. The report also includes various financial metrics and performance data for RFFC.",
+            "banner_image": null,
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.915720"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.843190"
+                }
+            ],
+            "overall_sentiment_score": 0.229192,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "RFFC",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.239388",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.709804",
+                    "ticker_sentiment_score": "0.335895",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.620061",
+                    "ticker_sentiment_score": "0.219640",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.629474",
+                    "ticker_sentiment_score": "0.219678",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "This Week in Sustainability: Shein, Ball Corp & Coca-Cola",
+            "url": "https://sustainabilitymag.com/news/this-week-in-sustainability-shein-ball-corp-coca-cola",
+            "time_published": "20260411T070306",
+            "authors": [
+                "Lucy Potter"
+            ],
+            "summary": "This week in sustainability, Shein partners with DHL for sustainable aviation fuel to reduce its carbon footprint. Ball Corp reports strong 2025 results, highlighting its leadership in sustainable aluminum packaging with 74% recycled content. Coca-Cola advances water stewardship in Tanzania with a US$1.94 million investment in the Ruvu Basin.",
+            "banner_image": "https://assets.bizclikmedia.net/138/b004ee332c4c1910aa774d59bd809bc2:93890d28cf21bccfc5438b99a8f17d7e/salon-shein-w-galerii-mlociny-w-warszawie.webp",
+            "source": "Sustainability Magazine",
+            "category_within_source": "General",
+            "source_domain": "Sustainability Magazine",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.707018"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.705522"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.720721"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.631140"
+                }
+            ],
+            "overall_sentiment_score": 0.303266,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BALL",
+                    "relevance_score": "0.939773",
+                    "ticker_sentiment_score": "0.410679",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "KO",
+                    "relevance_score": "0.726777",
+                    "ticker_sentiment_score": "0.279614",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.596326",
+                    "ticker_sentiment_score": "0.210654",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Bartlett & CO. Wealth Management LLC Increases Stock Position in Uber Technologies, Inc. $UBER",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-bartlett-co-wealth-management-llc-increases-stock-position-in-uber-technologies-inc-uber-2026-04-11/",
+            "time_published": "20260411T033833",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Bartlett & CO. Wealth Management LLC significantly increased its stake in Uber Technologies ($UBER) by 6,846.5% in Q4, holding 432,835 shares valued at $35.37 million. This comes despite Uber missing Q4 EPS estimates, though revenue rose by approximately 20%. The article also discusses mixed sentiment for Uber, highlighting upside from AI and Eats expansion, alongside risks from regulatory scrutiny and recent insider trading.",
+            "banner_image": "https://www.marketbeat.com/logos/uber-technologies-inc-logo-1200x675.png?v=20191127154752",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.917491"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.800972"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.729432"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.633351"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.614236"
+                }
+            ],
+            "overall_sentiment_score": 0.207232,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UBER",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.139419",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.638755",
+                    "ticker_sentiment_score": "0.306811",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "OP Asset Management Ltd's iShares Core S&P 500 ETF(IVV) Holding History",
+            "url": "https://www.gurufocus.com/guru-portfolio/OP%20Asset%20Management%20Ltd/IVV",
+            "time_published": "20260411T023931",
+            "authors": [],
+            "summary": "This article details OP Asset Management Ltd's investment in the iShares Core S&P 500 ETF (IVV) as of March 31, 2026. The firm holds 570,878 shares valued at $372.90 million, representing 4.58% of its portfolio. Despite the significant holding, the estimated gain on this investment is currently a slight loss of -0.03%.",
+            "banner_image": "https://s3.amazonaws.com/gurufocus_userupload/2023898342190391296.png",
+            "source": "GuruFocus",
+            "category_within_source": "General",
+            "source_domain": "GuruFocus",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.945005"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.742069"
+                }
+            ],
+            "overall_sentiment_score": 0.237555,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IVV",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.066274",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.647034",
+                    "ticker_sentiment_score": "0.344175",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.641623",
+                    "ticker_sentiment_score": "0.328277",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.647628",
+                    "ticker_sentiment_score": "0.307588",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AZYY Options Volatility — NASDAQ:AZYY",
+            "url": "https://www.tradingview.com/symbols/NASDAQ-AZYY/options-volatility/",
+            "time_published": "20260411T014017",
+            "authors": [],
+            "summary": "This article from TradingView provides an overview of options volatility for GraniteShares YieldBoost AMZN ETF (AZYY) on NASDAQ. It highlights tools like implied volatility curves and ATM IV term structure, which are crucial for assessing market expectations, risks, and developing trading strategies. The content emphasizes using these metrics to identify potential trading opportunities based on market sentiment.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": 0.001121,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AZYY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.016563",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.745768",
+                    "ticker_sentiment_score": "0.020765",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NDAQ",
+                    "relevance_score": "0.639543",
+                    "ticker_sentiment_score": "0.007260",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Here's How Much You'd Have If You Invested $1000 in Netflix a Decade Ago",
+            "url": "https://qz.com/here-s-how-much-you-d-have-if-you-invested-1000-in-netflix-a-decade-ago",
+            "time_published": "20260411T003808",
+            "authors": [],
+            "summary": "An investment of $1000 in Netflix ten years ago would now be worth $9,830.46, representing an 883.05% gain, outperforming the S&P 500 and gold over the same period. Netflix has evolved from a DVD-rental service to a dominant streaming provider with over 325 million global paid memberships, driven by aggressive spending on original content and a fortified international presence. Despite strong growth and strategic acquisitions, concerns remain regarding regulatory hurdles for its proposed Warner Bros. Discovery acquisition, elevated debt, and intense competition.",
+            "banner_image": null,
+            "source": "qz.com",
+            "category_within_source": "General",
+            "source_domain": "qz.com",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.906899"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.839332"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.745556"
+                }
+            ],
+            "overall_sentiment_score": 0.174406,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NFLX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.418871",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "WBD",
+                    "relevance_score": "0.743600",
+                    "ticker_sentiment_score": "0.054517",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DIS",
+                    "relevance_score": "0.632178",
+                    "ticker_sentiment_score": "0.104668",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.574086",
+                    "ticker_sentiment_score": "0.139474",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "AMZN Stock Chart | AMAZON.COM INC (NASDAQ:AMZN)",
+            "url": "https://www.chartmill.com/stock/quote/AMZN/stock-chart",
+            "time_published": "20260410T233705",
+            "authors": [],
+            "summary": "This page provides the stock chart and current trading information for Amazon.com Inc. (NASDAQ: AMZN). It includes the current stock price, its daily change, and options to view different chart types and timeframes, along with links to various security analysis tools.",
+            "banner_image": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/AMZN.svg",
+            "source": "ChartMill",
+            "category_within_source": "General",
+            "source_domain": "ChartMill",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.903683"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.736902"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.604295"
+                }
+            ],
+            "overall_sentiment_score": 0.268197,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.251885",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "News | Amazon slows high-paying hiring at second headquarters near DC",
+            "url": "https://www.costar.com/article/1614981976/amazon-slows-high-paying-hiring-at-second-headquarters-near-dc",
+            "time_published": "20260410T230728",
+            "authors": [
+                "Jonathan Lehrfeld"
+            ],
+            "summary": "Amazon has significantly slowed high-paying job creation at its second headquarters (HQ2) in Northern Virginia. The company created no jobs in the last year that qualified for Virginia's job-creation incentives, reporting only 7,159 qualifying employees by the end of 2025, down from 7,232 in 2024. This slowdown comes amidst a broad workforce restructuring at Amazon and a pause in the second phase of HQ2 development.",
+            "banner_image": "https://www.costar.com/_next/image?url=https%3A%2F%2Fcostar.brightspotcdn.com%2Fdims4%2Fdefault%2F25df02d%2F2147483647%2Fstrip%2Ftrue%2Fcrop%2F4436x2957%2B0%2B0%2Fresize%2F2100x1400!%2Fquality%2F100%2F%3Furl%3Dhttp%253A%252F%252Fcostar-brightspot.s3.us-east-1.amazonaws.com%252F17%252F30%252F26269b234456923117eaadc50c02%252Fbuildingphoto-2026-04-07t095630.581.jpg&w=3840&q=75",
+            "source": "CoStar",
+            "category_within_source": "General",
+            "source_domain": "CoStar",
+            "topics": [
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "0.905079"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.903886"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.840188"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.732507"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.604977"
+                }
+            ],
+            "overall_sentiment_score": -0.096674,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CSGP",
+                    "relevance_score": "0.928779",
+                    "ticker_sentiment_score": "0.048460",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.284739",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CZR",
+                    "relevance_score": "0.632869",
+                    "ticker_sentiment_score": "0.047365",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Best Buy (BBY) Short Interest & Short Float | Updated Apr 2026 $BBY",
+            "url": "https://www.marketbeat.com/stocks/NYSE/BBY/short-interest/",
+            "time_published": "20260410T223712",
+            "authors": [],
+            "summary": "Best Buy (BBY) reported a short interest of 18.33 million shares as of March 31, 2026, which represents 8.81% of its public float and a 20.57% decrease from the previous month. The short interest ratio or \"days to cover\" stands at 3.5. This indicates a decrease in bearish sentiment among investors compared to the prior reporting period.",
+            "banner_image": "https://www.marketbeat.com/logos/thumbnail/best-buy-co-inc-logo.png?v=20221104134121",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.930534"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.726181"
+                }
+            ],
+            "overall_sentiment_score": 0.259223,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BBY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.294959",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.643697",
+                    "ticker_sentiment_score": "0.295082",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COST",
+                    "relevance_score": "0.610625",
+                    "ticker_sentiment_score": "0.263225",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "What will Amazon.com, Inc. (AMZN) hit Week of April 13 2026? Trading Odds & Predictions (Apr. 10, 2026)",
+            "url": "https://polymarket.com/event/will-amzn-hit-week-of-april-13-2026",
+            "time_published": "20260410T222601",
+            "authors": [],
+            "summary": "This Polymarket listing details a prediction market regarding Amazon.com, Inc. (AMZN) stock performance for the week of April 13, 2026. Traders can buy or sell shares based on whether AMZN's 1-minute candle high or low prices will reach specific targets within regular trading hours. The market resolves based on data from Pyth and includes rules for stock splits and data unavailability.",
+            "banner_image": "https://polymarket.com/_next/image?url=https%3A%2F%2Fpolymarket-upload.s3.us-east-2.amazonaws.com%2Famazon-logo-789c4334cc.png&w=1024&q=75",
+            "source": "Polymarket",
+            "category_within_source": "General",
+            "source_domain": "Polymarket",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.948088"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.718397"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.638439"
+                }
+            ],
+            "overall_sentiment_score": 0.010917,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.330283",
+                    "ticker_sentiment_score": "0.003972",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "H-1B visa demand falls: Walmart, Amazon, JPMorgan Chase cut hiring",
+            "url": "https://americanbazaaronline.com/2026/04/10/h-1b-visa-demand-falls-walmart-amazon-jpmorgan-chase-cut-hiring-478732/",
+            "time_published": "20260410T213949",
+            "authors": [
+                "Shubhangi Chowdhury"
+            ],
+            "summary": "A broader hiring slowdown across tech and corporate America is impacting H-1B visa demand, with major companies like Walmart, Amazon, and JPMorgan Chase significantly cutting their applications. This decline follows changes to the H-1B program by the Trump administration, making visas more expensive and harder to obtain. While some financial firms like Citi and Barclays increased their filings, overall H-1B registrations have fallen sharply across the board.",
+            "banner_image": "https://americanbazaaronline.com/wp-content/uploads/2025/09/H-1B-Visa-Document-Close-up-500x333.jpg",
+            "source": "The American Bazaar",
+            "category_within_source": "General",
+            "source_domain": "The American Bazaar",
+            "topics": [
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.906372"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.843631"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.827701"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.745929"
+                }
+            ],
+            "overall_sentiment_score": -0.199573,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "JPM-P-C",
+                    "relevance_score": "0.323840",
+                    "ticker_sentiment_score": "0.047567",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.259740",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "WMT",
+                    "relevance_score": "0.980048",
+                    "ticker_sentiment_score": "-0.314939",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.908546",
+                    "ticker_sentiment_score": "-0.228249",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.616593",
+                    "ticker_sentiment_score": "-0.118463",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Roundhill AMZN WeeklyPay ETF announces weekly distribution of $0.3305",
+            "url": "https://www.msn.com/en-us/money/news/roundhill-amzn-weeklypay-etf-announces-weekly-distribution-of-0-3305/ar-AA20Ci81",
+            "time_published": "20260410T212814",
+            "authors": [],
+            "summary": "The Roundhill AMZN WeeklyPay ETF (AMZW) has declared a weekly distribution of $0.3305 per share. This announcement provides investors with information regarding the regular payout from the ETF.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.916684"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.822250"
+                }
+            ],
+            "overall_sentiment_score": 0.150691,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZW",
+                    "relevance_score": "0.334895",
+                    "ticker_sentiment_score": "0.026068",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.302971",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "MercadoLibre Inc. stock (US58733R1023): Is its e-commerce dominance in Latin America strong enough f",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/mercadolibre-inc-stock-us58733r1023-is-its-e-commerce-dominance-in/69120703",
+            "time_published": "20260410T211834",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "MercadoLibre (MELI) leads Latin America's e-commerce and fintech sectors, offering U.S. investors exposure to high-growth emerging markets. The company's integrated platform, combining online marketplaces and financial services (Mercado Pago), thrives due to low traditional banking penetration and high mobile adoption in the region. Despite potential risks like currency volatility and competition, analysts view MELI as a strong conviction buy, highlighting its resilient growth and strategic expansion.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405029_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.814126"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.700991"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.643380"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.627919"
+                }
+            ],
+            "overall_sentiment_score": 0.236763,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MELI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.458482",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.614989",
+                    "ticker_sentiment_score": "0.137385",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PYPL",
+                    "relevance_score": "0.569486",
+                    "ticker_sentiment_score": "0.114151",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Alphabet Inc. Class A stock (US02079K3059): Is AI dominance strong enough to drive fresh upside now?",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/alphabet-inc-class-a-stock-us02079k3059-is-ai-dominance-strong-enough/69120521",
+            "time_published": "20260410T203935",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "This article examines Alphabet Inc. Class A stock, focusing on whether its AI dominance in areas like Search, Cloud, and YouTube can drive sustained growth for investors. It details Alphabet's business model, competitive position, and strategic outlook, highlighting its core advertising revenue, Google Cloud's expansion, and the impact of AI integration. The piece also discusses investor sentiment, analyst views, and potential risks, including regulatory scrutiny and competition, making it relevant for U.S. investors tracking tech leaders.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2404979_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.930469"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.821728"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.714488"
+                }
+            ],
+            "overall_sentiment_score": 0.348563,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.432403",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.619542",
+                    "ticker_sentiment_score": "0.429757",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.633370",
+                    "ticker_sentiment_score": "0.217627",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.623526",
+                    "ticker_sentiment_score": "0.231013",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        }
+    ]
+}

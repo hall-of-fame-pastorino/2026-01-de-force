@@ -1,0 +1,2741 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Microsoft Corporation stock (US5949181045): Is AI dominance strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/microsoft-corporation-stock-us5949181045-is-ai-dominance-strong-enough/69133184",
+            "time_published": "20260412T192008",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Microsoft's AI integration across its cloud services and software, particularly with Azure and Copilot, positions it for significant growth, especially within the U.S. market, benefiting from enterprise AI adoption and strategic partnerships. Despite strong competitive advantages and positive analyst outlooks, investors should consider risks such as high AI capital expenditure, potential antitrust scrutiny, and competition from other tech giants. The article suggests monitoring Azure growth, AI monetization, and regulatory developments to assess the company's sustained momentum.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2405002_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.913566"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.811273"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.727175"
+                }
+            ],
+            "overall_sentiment_score": 0.21351,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.481307",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.742905",
+                    "ticker_sentiment_score": "0.125830",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.615560",
+                    "ticker_sentiment_score": "0.106709",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRM",
+                    "relevance_score": "0.638192",
+                    "ticker_sentiment_score": "0.105866",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.615402",
+                    "ticker_sentiment_score": "0.230539",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Ascendis Pharma (ASND) to List Ordinary Shares Directly on Nasdaq",
+            "url": "https://www.insidermonkey.com/blog/ascendis-pharma-asnd-to-list-ordinary-shares-directly-on-nasdaq-1736748/?amp=1",
+            "time_published": "20260412T191003",
+            "authors": [
+                "Jeff Lewis"
+            ],
+            "summary": "Ascendis Pharma A/S (NASDAQ:ASND) announced plans to list its ordinary shares directly on The Nasdaq Global Select Market, effective April 20, with all ADSs converting to ordinary shares. The company also reported positive Week 52 data from its Phase 2 COACH trial for achondroplasia and that its TransCon CNP therapy, Yuviwel, received orphan drug exclusivity and is now commercially available in the U.S.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.906272"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.823538"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.715375"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.624015"
+                }
+            ],
+            "overall_sentiment_score": 0.339083,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ASND",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.468341",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.629644",
+                    "ticker_sentiment_score": "0.324801",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.570339",
+                    "ticker_sentiment_score": "0.301528",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.583495",
+                    "ticker_sentiment_score": "0.320204",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.587896",
+                    "ticker_sentiment_score": "0.338969",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Analysis of RTX's Performance Amid Iran War",
+            "url": "https://intellectia.ai/news/stock/analysis-of-rtxs-performance-amid-iran-war",
+            "time_published": "20260412T181330",
+            "authors": [
+                "Emily J. Thompson"
+            ],
+            "summary": "The ongoing war in Iran has surprisingly caused defense stock RTX to fall by 5.7% over the past month, despite an overall surge in energy stocks. However, analysts predict a potential boost for RTX due to estimated U.S. defense spending of $6 billion to restock munitions, and the company's upcoming Q1 earnings report on April 21st is highly anticipated given its competitive advantages across segments.",
+            "banner_image": "https://d5bp8bijhhba2.cloudfront.net/image/cover_image/20260413020423_3ccccca45ce621a9b6faddca68b37bff.jpeg",
+            "source": "Intellectia AI",
+            "category_within_source": "General",
+            "source_domain": "Intellectia AI",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.827891"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.911386"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.605179"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.728744"
+                }
+            ],
+            "overall_sentiment_score": 0.230609,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "RTX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.274857",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.622472",
+                    "ticker_sentiment_score": "0.122873",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.623629",
+                    "ticker_sentiment_score": "0.242178",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "As the Cybersecurity Selloff Continues, Palo Alto Just Scored a New Deal with Anthropic. Should You Buy the Dip in PANW Stock?",
+            "url": "https://www.barchart.com/story/news/1263799/as-the-cybersecurity-selloff-continues-palo-alto-just-scored-a-new-deal-with-anthropic-should-you-buy-the-dip-in-panw-stock",
+            "time_published": "20260412T143820",
+            "authors": [
+                "Subhasree Kar"
+            ],
+            "summary": "Palo Alto Networks (PANW) stock has experienced a significant selloff despite its involvement in Anthropic's Project Glasswing, an AI-driven cybersecurity initiative. The project aims to leverage advanced AI models to identify software vulnerabilities, bringing together major tech players. While analysts remain optimistic with a \"Strong Buy\" rating and a potential upside of over 33.58%, investors are looking for clearer evidence of monetization and margin expansion from AI integration before the stock fully rebounds.",
+            "banner_image": "https://media.barchart.com/contributors-admin/common-images/images/S%26P%20500%20Companies/Technology%20(names%20J%20-%20Z)/Palo%20Alto%20Networks%20Inc%20HQ%20sign-by%20Sundry%20Photography%20via%20Shutterstock.jpg",
+            "source": "Barchart.com",
+            "category_within_source": "General",
+            "source_domain": "Barchart.com",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.922521"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.830130"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.733306"
+                }
+            ],
+            "overall_sentiment_score": 0.137827,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PANW",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.148903",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.643162",
+                    "ticker_sentiment_score": "0.144198",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.614877",
+                    "ticker_sentiment_score": "0.124200",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.640266",
+                    "ticker_sentiment_score": "0.122680",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.606790",
+                    "ticker_sentiment_score": "0.136364",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Northland Securities Turns Incrementally Bullish on Ambarella (AMBA)",
+            "url": "https://www.insidermonkey.com/blog/northland-securities-turns-incrementally-bullish-on-ambarella-amba-1736594/?amp=1",
+            "time_published": "20260412T143300",
+            "authors": [
+                "Talha Qureshi"
+            ],
+            "summary": "Northland Securities has become more positive on Ambarella (AMBA), maintaining a Buy rating and a $101 price target. The firm noted that geopolitical tensions and supply chain disruptions will impact the semiconductor industry, but Ambarella's Q4 2026 results were strong, with revenue and EPS exceeding expectations. The article also mentions a separate optimistic view on an unnamed AI stock with 10,000% upside potential.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.812999"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.716021"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.605652"
+                }
+            ],
+            "overall_sentiment_score": 0.188685,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMBA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.315723",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.638026",
+                    "ticker_sentiment_score": "0.108455",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.632107",
+                    "ticker_sentiment_score": "0.135759",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.603495",
+                    "ticker_sentiment_score": "0.132371",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.646695",
+                    "ticker_sentiment_score": "0.145640",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Applied Materials, Inc. stock (US0382221051): Is semiconductor equipment demand strong enough to unlock new upside?",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/applied-materials-inc-stock-us0382221051-is-semiconductor-equipment/69131655",
+            "time_published": "20260412T134604",
+            "authors": [
+                "Elena Vargas"
+            ],
+            "summary": "Applied Materials Inc. (US0382221051) is a Nasdaq-listed leader in semiconductor manufacturing equipment, crucial for the booming AI and chip industries. The company supplies tools to major chipmakers like Intel and TSMC, benefiting from increased demand due to AI growth and U.S. domestic chip production initiatives like the CHIPS Act. Its strong market position, recurring service revenue, and significant R&D investments position it for long-term growth, despite cyclical risks inherent in the semiconductor industry.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2404993_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.919550"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.818737"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.745501"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.616799"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.633980"
+                }
+            ],
+            "overall_sentiment_score": 0.285285,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.478664",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.643442",
+                    "ticker_sentiment_score": "0.255904",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.564642",
+                    "ticker_sentiment_score": "0.223256",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.583802",
+                    "ticker_sentiment_score": "0.263093",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "iShares MSCI World ETF Navigates Earnings, Geopolitics, and Structural Shifts",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/ishares-msci-world-etf-navigates-earnings-geopolitics-and-structural/69131716",
+            "time_published": "20260412T133926",
+            "authors": [],
+            "summary": "The $110.9 billion iShares Core MSCI World UCITS ETF is facing significant tests due to the Q1 2026 earnings season, geopolitical tensions, and upcoming structural changes by MSCI. Its heavy allocation to U.S. tech and financial stocks makes it sensitive to factors like AI profitability, U.S.-China tariffs, and rising supply chain pressures. Despite increasing competitive fee pressure from other ETFs, the fund has maintained resilience in its price and seen increased institutional investment.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2383447_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.944701"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.916282"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.839202"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.808463"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.633696"
+                }
+            ],
+            "overall_sentiment_score": 0.071951,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "URTH",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.054891",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSCI",
+                    "relevance_score": "0.895244",
+                    "ticker_sentiment_score": "0.020926",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.604283",
+                    "ticker_sentiment_score": "0.146096",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.638210",
+                    "ticker_sentiment_score": "0.143599",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.725062",
+                    "ticker_sentiment_score": "0.141689",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Caterpillar Inc. $CAT Shares Purchased by U.S. Capital Wealth Advisors LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-caterpillar-inc-cat-shares-purchased-by-us-capital-wealth-advisors-llc-2026-04-12/",
+            "time_published": "20260412T123710",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "U.S. Capital Wealth Advisors LLC increased its stake in Caterpillar Inc. by 21.6% in Q4, acquiring an additional 2,734 shares to bring its total to 15,414 shares valued at $8.83 million. Other institutional investors also adjusted their positions, and now institutional investors and hedge funds collectively own 70.98% of the company. Despite strong Q4 earnings, a new dividend announcement, and a consensus \"Moderate Buy\" rating from analysts with an average target of $741.68, insiders have been selling shares, suggesting a mixed outlook for the stock with its elevated P/E ratio.",
+            "banner_image": "https://www.marketbeat.com/logos/Caterpillar-logo-web-1200x675.jpg",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.949649"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.838008"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.705394"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.641898"
+                }
+            ],
+            "overall_sentiment_score": 0.150013,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CAT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.236465",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.639618",
+                    "ticker_sentiment_score": "0.141186",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "U.S. Capital Wealth Advisors LLC Has $7.85 Million Position in Seagate Technology Holdings PLC $STX",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-us-capital-wealth-advisors-llc-has-785-million-position-in-seagate-technology-holdings-plc-stx-2026-04-12/",
+            "time_published": "20260412T123637",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "U.S. Capital Wealth Advisors LLC has increased its stake in Seagate Technology Holdings PLC (NASDAQ:STX) by 9.2% in the fourth quarter, bringing its total holdings to 28,503 shares valued at approximately $7.85 million. This increase comes amid positive sentiment for Seagate, driven by the sale of its Lyve Cloud business, a quarterly earnings beat, and multiple analyst price target raises due to strong demand for mass data storage. However, investors are cautioned by significant insider selling, which has reduced insider ownership to 0.79%.",
+            "banner_image": "https://www.marketbeat.com/logos/seagate-technology-holdings-plc-logo-1200x675.jpg?v=20221109121554",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.936019"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.848243"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.726816"
+                }
+            ],
+            "overall_sentiment_score": 0.305155,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "STX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.341950",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.630821",
+                    "ticker_sentiment_score": "0.331061",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Sumitomo Mitsui Trust Group Inc. Lowers Stock Position in Caterpillar Inc. $CAT",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-sumitomo-mitsui-trust-group-inc-lowers-stock-position-in-caterpillar-inc-cat-2026-04-12/",
+            "time_published": "20260412T112809",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Sumitomo Mitsui Trust Group Inc. reduced its stake in Caterpillar Inc. by 8.5% in the fourth quarter, selling 125,872 shares to hold a total of 1,352,474 shares valued at $774.8 million. Despite this, Caterpillar reported strong Q4 results, exceeding revenue and EPS expectations, and announced a quarterly dividend of $1.51. Analysts currently maintain a \"Moderate Buy\" consensus rating with a price target of $741.68, though concerns about high valuation and cyclical exposure persist.",
+            "banner_image": "https://www.marketbeat.com/logos/Caterpillar-logo-web-1200x675.jpg",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927188"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.819782"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.727818"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.610208"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.633707"
+                }
+            ],
+            "overall_sentiment_score": 0.079596,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CAT",
+                    "relevance_score": "0.962096",
+                    "ticker_sentiment_score": "0.222961",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.691801",
+                    "ticker_sentiment_score": "0.044574",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.635392",
+                    "ticker_sentiment_score": "0.002807",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "ASML Holding N.V. $ASML Shares Sold by Integrated Financial Solutions Inc.",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-asml-holding-nv-asml-shares-sold-by-integrated-financial-solutions-inc-2026-04-12/",
+            "time_published": "20260412T110827",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Integrated Financial Solutions Inc. significantly reduced its stake in ASML Holding N.V. in Q4, selling 3,768 shares and retaining 725 shares valued at $776,000. Despite this sale, Wall Street analysts maintain a \"Moderate Buy\" consensus for ASML, with several target price increases and reiterated \"Buy\" ratings. ASML also announced an increased quarterly dividend of $3.1771 per share, reflecting a $12.71 annualized payout and a 0.9% yield.",
+            "banner_image": "https://www.marketbeat.com/logos/asml-holding-nv-logo-1200x675.png?v=20191022182407",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.902161"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.838254"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.736643"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.628978"
+                }
+            ],
+            "overall_sentiment_score": 0.378158,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ASML",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.411397",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.614165",
+                    "ticker_sentiment_score": "0.343680",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Sumitomo Mitsui Trust Group Inc. Sells 14,965 Shares of Synopsys, Inc. $SNPS",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-sumitomo-mitsui-trust-group-inc-sells-14965-shares-of-synopsys-inc-snps-2026-04-12/",
+            "time_published": "20260412T110123",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Sumitomo Mitsui Trust Group Inc. has reduced its stake in Synopsys, Inc. by selling 14,965 shares, now holding 976,922 shares valued at approximately $458.9 million. This adjustment comes as Synopsys reported strong Q4 results, surpassing earnings estimates and projecting positive FY2026 guidance. Despite the institutional selling, Synopsys maintains a market capitalization of $75.14 billion and a MarketBeat consensus rating of \"Hold\" with a $531 price target.",
+            "banner_image": "https://www.marketbeat.com/logos/synopsys-inc-logo-1200x675.jpg?v=20231212201345",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928030"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.827618"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.701282"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.627378"
+                }
+            ],
+            "overall_sentiment_score": 0.254165,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNPS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.107457",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "KEYS",
+                    "relevance_score": "0.636155",
+                    "ticker_sentiment_score": "0.341819",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.646227",
+                    "ticker_sentiment_score": "0.304503",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Massachusetts Financial Services Co. MA Has $553.13 Million Position in Seagate Technology Holdings PLC $STX",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-massachusetts-financial-services-co-ma-has-55313-million-position-in-seagate-technology-holdings-plc-stx-2026-04-12/",
+            "time_published": "20260412T103226",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Massachusetts Financial Services Co. MA significantly increased its stake in Seagate Technology Holdings PLC (NASDAQ:STX) by 1,510.1% in Q4, raising its holdings to 2,008,516 shares valued at $553.13 million. Seagate reported strong Q4 earnings, surpassing estimates with an EPS of $3.11 and revenue of $2.83 billion, and provided optimistic Q3 2026 guidance. Analyst price targets have been raised due to factors like rising HDD prices, AI-driven data center demand, and the strategic sale of its Lyve Cloud business.",
+            "banner_image": "https://www.marketbeat.com/logos/seagate-technology-holdings-plc-logo-1200x675.jpg?v=20221109121554",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927215"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.914644"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.818040"
+                }
+            ],
+            "overall_sentiment_score": 0.347594,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "STX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.465696",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.611362",
+                    "ticker_sentiment_score": "0.309758",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "WDC",
+                    "relevance_score": "0.556095",
+                    "ticker_sentiment_score": "0.247683",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Micron Technology, Inc. Trade Ideas — TURQUOISE:MUN",
+            "url": "https://www.tradingview.com/symbols/TURQUOISE-MUN/ideas//page-4/",
+            "time_published": "20260412T100804",
+            "authors": [
+                "roberto600",
+                "TradingShot",
+                "Azeeez",
+                "SwingTraderPhil",
+                "DEXWireNews",
+                "redwingcoach",
+                "Swing_Trader_Saan",
+                "SteadyGainsCA",
+                "AlexeyWolf",
+                "TradeThePool",
+                "themoneyman80",
+                "quantsignals",
+                "IMRAN_96",
+                "The-Thief",
+                "SRNceo",
+                "SomeOne-LikeYou",
+                "MoxGo_Analytics"
+            ],
+            "summary": "This article compiles various trade ideas and analyses for Micron Technology (MU) from multiple contributors on TradingView. The perspectives range from immediate short-term bullish and bearish calls based on technical indicators and market events like earnings, to longer-term strategic analyses. Several analysts highlight Micron's pivot towards AI-centric memory (HBM) and enterprise solutions, leveraging the CHIPS Act and benefiting from Federal Reserve rate cuts, though some warn of potential overbought conditions and a significant long-term sell-off.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/micron-technology--big.svg",
+            "source": "TradingView — Track All Markets",
+            "category_within_source": "General",
+            "source_domain": "TradingView — Track All Markets",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.901417"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.814496"
+                }
+            ],
+            "overall_sentiment_score": 0.13036,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.075335",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.769174",
+                    "ticker_sentiment_score": "-0.309466",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.692711",
+                    "ticker_sentiment_score": "0.301348",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.602852",
+                    "ticker_sentiment_score": "0.327126",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.528251",
+                    "ticker_sentiment_score": "0.137396",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "iShares MSCI World ETF Braces for a Triple Threat of Change",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/ishares-msci-world-etf-braces-for-a-triple-threat-of-change/69130547",
+            "time_published": "20260412T093926",
+            "authors": [],
+            "summary": "The iShares MSCI World ETF (URTH) is facing substantial challenges in 2026, including a major index rebalance by MSCI, intense fee competition from Invesco, and potential market volatility from the upcoming SpaceX IPO. These pressures are compounded by a complex macroeconomic environment, characterized by rising US inflation and geopolitical tensions, all of which could significantly impact the fund's performance and composition.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2494017_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.944416"
+                },
+                {
+                    "topic": "economy_monetary",
+                    "relevance_score": "0.824505"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.714108"
+                }
+            ],
+            "overall_sentiment_score": -0.010428,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "URTH",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.225818",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "MSCI",
+                    "relevance_score": "0.707320",
+                    "ticker_sentiment_score": "-0.147174",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.620217",
+                    "ticker_sentiment_score": "0.124166",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.609606",
+                    "ticker_sentiment_score": "0.102197",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.606147",
+                    "ticker_sentiment_score": "0.112916",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Lumentum Stock Jumps As CEO Confirms Optical Products Are Booked Through 2027",
+            "url": "https://www.tikr.com/blog/lumentum-nasdaq-lite-stock-jumps-as-ceo-confirms-optical-products-are-booked-through-2027",
+            "time_published": "20260412T090857",
+            "authors": [
+                "Aditya Raghunath"
+            ],
+            "summary": "Lumentum (LITE) stock has more than doubled in 2026, with its CEO confirming strong demand for optical products, leading to bookings through 2027. Wall Street analysts have raised price targets, citing increased visibility and the company's critical role in powering AI data centers and cloud networks. A significant investment and purchase commitment from Nvidia through 2029 further solidify Lumentum's long-term prospects as a key AI infrastructure player.",
+            "banner_image": "https://res.cloudinary.com/tikr/images/w_2560,h_1707,c_scale/f_webp,q_auto/v1775902219/images/TIKR.com_LITE-Lumentum-Holdings-Inc_101194f5bc2/TIKR.com_LITE-Lumentum-Holdings-Inc_101194f5bc2.webp?_i=AA",
+            "source": "TIKR.com",
+            "category_within_source": "General",
+            "source_domain": "TIKR.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.907083"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.841544"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.811953"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.702169"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.605775"
+                }
+            ],
+            "overall_sentiment_score": 0.79282,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LITE",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.839666",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.730359",
+                    "ticker_sentiment_score": "0.735008",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Tema Etfs LLC Buys 5,829 Shares of NVIDIA Corporation $NVDA",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-tema-etfs-llc-buys-5829-shares-of-nvidia-corporation-nvda-2026-04-12/",
+            "time_published": "20260412T090806",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Tema Etfs LLC increased its stake in NVIDIA Corporation by 3.4% in the fourth quarter, adding 5,829 shares to hold a total of 176,274 shares valued at $32,875,000, making NVIDIA its largest position. Despite significant insider selling over the past 90 days, NVIDIA continues to show strong fundamentals with a recent earnings beat and a consensus \"Buy\" rating from Wall Street analysts. The company also recently announced a quarterly dividend.",
+            "banner_image": "https://www.marketbeat.com/logos/nvidia-co-logo-1200x675.jpg?v=20221020142916",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.907672"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.933667"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.841926"
+                }
+            ],
+            "overall_sentiment_score": 0.205043,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.205221",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Beacon Harbor Wealth Advisors Inc. Makes New $6.02 Million Investment in Flex Ltd. $FLEX",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-beacon-harbor-wealth-advisors-inc-makes-new-602-million-investment-in-flex-ltd-flex-2026-04-12/",
+            "time_published": "20260412T081037",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Beacon Harbor Wealth Advisors Inc. has made a new $6.02 million investment in Flex Ltd. (NASDAQ:FLEX) by acquiring 99,690 shares in the fourth quarter. Flex reported strong Q4 earnings, beating expectations with $0.87 EPS and $7.06 billion in revenue, and provided optimistic guidance for FY2026. The stock currently holds a \"Moderate Buy\" consensus rating from analysts, trading near its 1-year high.",
+            "banner_image": "https://www.marketbeat.com/logos/flex-ltd-logo-1200x675.jpg?v=20240125072456",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.925168"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.827286"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.747428"
+                }
+            ],
+            "overall_sentiment_score": 0.361223,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FLEX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.416241",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.602754",
+                    "ticker_sentiment_score": "0.300493",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Comfort Systems USA, Inc. $FIX Shares Sold by Beacon Harbor Wealth Advisors Inc.",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-comfort-systems-usa-inc-fix-shares-sold-by-beacon-harbor-wealth-advisors-inc-2026-04-12/",
+            "time_published": "20260412T081007",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Beacon Harbor Wealth Advisors Inc. significantly reduced its stake in Comfort Systems USA (NYSE:FIX) by 31.6% in Q4, selling 3,081 shares. This comes amidst broader insider selling, with directors Darcy Anderson and William J. Sandbrook also offloading substantial amounts of stock, totaling over $53 million in insider sales. Despite this, Comfort Systems USA reported strong Q4 earnings, surpassing analyst estimates with EPS of $9.37 and revenue up 41.7% year-over-year, and increased its quarterly dividend to $0.70.",
+            "banner_image": "https://www.marketbeat.com/logos/comfort-systems-usa-inc-logo-1200x675.png?v=20240424085012",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.909382"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.832772"
+                },
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "0.721978"
+                }
+            ],
+            "overall_sentiment_score": 0.361656,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FIX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.383543",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.566186",
+                    "ticker_sentiment_score": "0.346963",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.599644",
+                    "ticker_sentiment_score": "0.335993",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.602578",
+                    "ticker_sentiment_score": "0.308136",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Lumentum Holdings Inc. $LITE is Beacon Harbor Wealth Advisors Inc.'s 5th Largest Position",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-lumentum-holdings-inc-lite-is-beacon-harbor-wealth-advisors-incs-5th-largest-position-2026-04-12/",
+            "time_published": "20260412T080857",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Beacon Harbor Wealth Advisors Inc. reduced its stake in Lumentum Holdings Inc. (NASDAQ:LITE) by 13.7% in Q4, making LITE its fifth-largest holding valued at $14.6 million. Despite dilution from a convertible note conversion and a high P/E ratio, bullish sentiment is driven by strong AI-driven demand extending through 2027–2028, strategic attention from Nvidia, and several analyst price target increases. Insider selling and high valuation are noted risks.",
+            "banner_image": "https://www.marketbeat.com/logos/lumentum-holdings-inc-logo-1200x675.png?v=20240426105743",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.937141"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.812844"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.731475"
+                }
+            ],
+            "overall_sentiment_score": 0.28336,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LITE",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.200043",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.846609",
+                    "ticker_sentiment_score": "0.448459",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "JPM",
+                    "relevance_score": "0.652755",
+                    "ticker_sentiment_score": "0.240701",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.601714",
+                    "ticker_sentiment_score": "0.233451",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "NVYY Options Volatility — NASDAQ:NVYY",
+            "url": "https://www.tradingview.com/symbols/NASDAQ-NVYY/options-volatility/",
+            "time_published": "20260412T070925",
+            "authors": [],
+            "summary": "This article from TradingView provides an overview of options volatility for GraniteShares YieldBOOST NVDA ETF (NASDAQ: NVYY). It highlights implied volatility curves and ATM (at-the-money) implied volatility term structure as key tools for assessing market expectations, identifying trading opportunities, and crafting options strategies. The content includes a brief analysis of how these metrics can help traders evaluate risk.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/graniteshares--big.svg",
+            "source": "TradingView — Track All Markets",
+            "category_within_source": "General",
+            "source_domain": "TradingView — Track All Markets",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.919775"
+                }
+            ],
+            "overall_sentiment_score": 0.048037,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVYY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.019781",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.630810",
+                    "ticker_sentiment_score": "0.013610",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "NVYY Options Chain — NASDAQ:NVYY",
+            "url": "https://www.tradingview.com/symbols/NASDAQ-NVYY/options-chain/",
+            "time_published": "20260412T070924",
+            "authors": [],
+            "summary": "This article provides details on the options chain for GraniteShares YieldBOOST NVDA ETF (NVYY) on Nasdaq. It highlights where users can find information on call and put options data, contract overviews, volatility, and key metrics like Greeks and implied volatility to help track market movements and evaluate risks.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/graniteshares--big.svg",
+            "source": "TradingView — Track All Markets",
+            "category_within_source": "General",
+            "source_domain": "TradingView — Track All Markets",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.914010"
+                }
+            ],
+            "overall_sentiment_score": 0.014431,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVYY",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.013887",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NDAQ",
+                    "relevance_score": "0.634190",
+                    "ticker_sentiment_score": "0.009120",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.629695",
+                    "ticker_sentiment_score": "0.009704",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FDS",
+                    "relevance_score": "0.642128",
+                    "ticker_sentiment_score": "0.008186",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ICE",
+                    "relevance_score": "0.629731",
+                    "ticker_sentiment_score": "0.035630",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Micron Technology, Inc. Trade Ideas — BSESOF:MTE",
+            "url": "https://www.tradingview.com/symbols/BSESOF-MTE/ideas/page-2/",
+            "time_published": "20260412T063809",
+            "authors": [],
+            "summary": "This article compiles various trade ideas and analyses for Micron Technology (MTE / NASDAQ:MU), highlighting both bullish and bearish perspectives. Analysts discuss Micron's strong performance, driven by AI demand and HBM capacity being sold out through 2026, alongside technical evaluations pointing to potential consolidation, breakouts, or corrections. The contributions include fundamental analysis, technical charting, options strategies, and risk management considerations from multiple trading experts.",
+            "banner_image": "https://s3-symbol-logo.tradingview.com/micron-technology--big.svg",
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.824400"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.816868"
+                }
+            ],
+            "overall_sentiment_score": 0.300756,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.979009",
+                    "ticker_sentiment_score": "0.326138",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SMCI",
+                    "relevance_score": "0.582103",
+                    "ticker_sentiment_score": "0.287782",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.645767",
+                    "ticker_sentiment_score": "0.348698",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.637486",
+                    "ticker_sentiment_score": "0.312214",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.601309",
+                    "ticker_sentiment_score": "0.284867",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Assessing Himax Technologies (HIMX) Valuation After Strong Long Term Returns And Recent Share Price Rebound",
+            "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-himx/himax-technologies/news/assessing-himax-technologies-himx-valuation-after-strong-lon",
+            "time_published": "20260412T061011",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Himax Technologies (HIMX) has shown strong long-term returns but is currently deemed 7.9% overvalued at $9.21 relative to its fair value estimate of $8.54. Despite this, its P/E ratio of 36.6x is below the US Semiconductor average, suggesting potential for a margin of safety or underlying concerns. The article advises investors to consider both valuation aspects and potential risks before making investment decisions.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.911747"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.810583"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.733023"
+                }
+            ],
+            "overall_sentiment_score": 0.031013,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HIMX",
+                    "relevance_score": "0.950156",
+                    "ticker_sentiment_score": "-0.197552",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.640059",
+                    "ticker_sentiment_score": "0.125674",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.677214",
+                    "ticker_sentiment_score": "0.104704",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Li Auto (NASDAQ:LI) Rating Increased to Sell at Wall Street Zen",
+            "url": "https://www.marketbeat.com/instant-alerts/li-auto-nasdaqli-rating-increased-to-sell-at-wall-street-zen-2026-04-12/",
+            "time_published": "20260412T054017",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Wall Street Zen has upgraded Li Auto (NASDAQ:LI) from a \"strong sell\" to a \"sell\" rating, indicating a slightly less bearish outlook. Despite this, the analyst consensus remains cautious with an average \"Reduce\" rating and a price target of $18.55. Recent news for Li Auto includes reporting a Q1 EPS loss of ($0.06) on $545.6 million revenue and delivering 41,053 vehicles in March, though weakening China auto demand poses a risk.",
+            "banner_image": "https://www.marketbeat.com/logos/li-auto-inc-logo-1200x675.png?v=20231222092744",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.901018"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.826480"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.613151"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.724209"
+                }
+            ],
+            "overall_sentiment_score": 0.103892,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.213193",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.629961",
+                    "ticker_sentiment_score": "0.313307",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Fidelity Yield Enhanced Equity ETF ETF Price, Holdings, & News (BATS:FYEE)",
+            "url": "https://www.marketbeat.com/stocks/BATS/FYEE/",
+            "time_published": "20260412T050920",
+            "authors": [],
+            "summary": "This article provides an overview of the Fidelity Yield Enhanced Equity ETF (FYEE), detailing its current price, key statistics, expenses, and top holdings. It also includes recent news headlines related to the ETF and answers frequently asked questions about its performance and major shareholders.",
+            "banner_image": null,
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.923482"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.632676"
+                }
+            ],
+            "overall_sentiment_score": 0.274458,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FYEE",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.189278",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.863733",
+                    "ticker_sentiment_score": "0.416391",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.702514",
+                    "ticker_sentiment_score": "0.403680",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.610086",
+                    "ticker_sentiment_score": "0.401010",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why Coterra Energy At $42 Might Signal More Than Just Higher Prices",
+            "url": "https://www.insidermonkey.com/blog/why-coterra-energy-at-42-might-signal-more-than-just-higher-prices-1734707/?amp=1",
+            "time_published": "20260412T030720",
+            "authors": [
+                "Sajjl Nooranne"
+            ],
+            "summary": "Citi and Morgan Stanley have both raised their price targets for Coterra Energy Inc. (NYSE: CTRA) to $42.00, citing a constructive outlook on commodity prices and a structural shift in global energy markets. This indicates improved revenue and cash flow potential for the upstream producer, bolstering its ability to return capital to shareholders. The company, formed from a merger of Cabot Oil & Gas and Cimarex Energy, is seen as a compelling investment due to its diversified asset base and high-margin operations in a tightening energy market and accelerating AI-driven industrial demand.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.903598"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.854950"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.716247"
+                }
+            ],
+            "overall_sentiment_score": 0.175576,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CTRA",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.450296",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.606590",
+                    "ticker_sentiment_score": "0.140974",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.621707",
+                    "ticker_sentiment_score": "0.106273",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.636242",
+                    "ticker_sentiment_score": "0.134692",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.636764",
+                    "ticker_sentiment_score": "0.133787",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "IJT’s advancements powered by AI conceal disparities in performance across various sectors",
+            "url": "https://www.bitget.com/amp/news/detail/12560605359557",
+            "time_published": "20260412T003938",
+            "authors": [
+                "101 finance"
+            ],
+            "summary": "The iShares S&P Small-Cap 600 Growth ETF (IJT) is projected to experience robust growth in Q1 2026, primarily driven by AI advancements, despite some individual holdings facing challenges. AI-focused ETFs like the Global X Artificial Intelligence & Technology ETF (AIQ) have shown strong returns, highlighting investor confidence in AI. While IJT demonstrated solid financial health in Q4 2025, investors are advised to monitor individual stock performance for potential risks.",
+            "banner_image": "https://img.bgstatic.com/spider-data/1f83c70dd917bd6668b923f5cc4611591775954765637.png",
+            "source": "Bitget",
+            "category_within_source": "General",
+            "source_domain": "Bitget",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.803723"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.907319"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.828392"
+                }
+            ],
+            "overall_sentiment_score": 0.348881,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.317495",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.628197",
+                    "ticker_sentiment_score": "0.320707",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.636188",
+                    "ticker_sentiment_score": "0.316914",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Here is why Vista Energy (VIST) Is Among the Most Profitable Natural Gas Stocks to Buy Now",
+            "url": "https://www.insidermonkey.com/blog/here-is-why-vista-energy-vist-is-among-the-most-profitable-natural-gas-stocks-to-buy-now-1734721/?amp=1",
+            "time_published": "20260411T231600",
+            "authors": [
+                "Sajjl Nooranne"
+            ],
+            "summary": "Vista Energy (VIST) is highlighted as one of the most profitable natural gas stocks due to recent price target raises by UBS and Goldman Sachs, reflecting confidence in its production growth and asset quality. The company, based in Mexico City, focuses on unconventional resources in Argentina's Vaca Muerta formation, positioning it as a key beneficiary of rising global energy demand. Analysts note its strong operational execution and growth trajectory within attractive shale basins.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.917200"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.818607"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.733339"
+                }
+            ],
+            "overall_sentiment_score": 0.308959,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VIST",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.400114",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.629882",
+                    "ticker_sentiment_score": "0.311163",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.621614",
+                    "ticker_sentiment_score": "0.231222",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "A Look At Analog Devices (ADI) Valuation As Geopolitics Ease And AI Demand Supports Semiconductor Momentum",
+            "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-adi/analog-devices/news/a-look-at-analog-devices-adi-valuation-as-geopolitics-ease-a",
+            "time_published": "20260411T225005",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Analog Devices (ADI) is gaining attention due to eased geopolitical tensions and increased AI demand, driving its stock up 98.42% over the past year. Analysts see a fair value of $379.64, suggesting it is currently undervalued despite its recent rally. However, the company's high P/E ratio compared to the industry average raises concerns about valuation risk if future growth expectations are not met.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.829797"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.934603"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.904286"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.628269"
+                }
+            ],
+            "overall_sentiment_score": 0.337037,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ADI",
+                    "relevance_score": "0.951914",
+                    "ticker_sentiment_score": "0.414931",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.618435",
+                    "ticker_sentiment_score": "0.317987",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.607704",
+                    "ticker_sentiment_score": "0.332849",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Tech Valuations Back to Pre-AI Boom Levels",
+            "url": "https://www.apollo.com/wealth/the-daily-spark/tech-valuations-back-to-pre-ai-boom-levels",
+            "time_published": "20260411T223706",
+            "authors": [
+                "Torsten Slok"
+            ],
+            "summary": "Tech valuations, as measured by forward P/E ratios for the S&P 500 Information Technology sector, have compressed from 40x to 20x. This brings them back to levels last observed before the AI boom began. The analysis compares these valuations to the overall S&P 500, highlighting a significant shift in the tech market.",
+            "banner_image": "https://www.apollo.com/content/dam/apolloaem/images/insights/2023/marc-rowan-insights-1.jpg",
+            "source": "Apollo Global Management",
+            "category_within_source": "General",
+            "source_domain": "Apollo Global Management",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.915781"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.837246"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.747081"
+                }
+            ],
+            "overall_sentiment_score": 0.024479,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "APO",
+                    "relevance_score": "0.733012",
+                    "ticker_sentiment_score": "0.014254",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.928026",
+                    "ticker_sentiment_score": "0.027782",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.938422",
+                    "ticker_sentiment_score": "0.046447",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.916379",
+                    "ticker_sentiment_score": "0.026617",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.810061",
+                    "ticker_sentiment_score": "0.046779",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Assessing Fabrinet’s Valuation After Record Q2 Results And New Amazon Web Services Partnership",
+            "url": "https://simplywall.st/stocks/us/tech/nyse-fn/fabrinet/news/assessing-fabrinets-valuation-after-record-q2-results-and-ne",
+            "time_published": "20260411T210943",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Fabrinet (FN) is experiencing significant market interest driven by record fiscal Q2 results, a new partnership with Amazon Web Services, and strong demand in high-performance computing. Despite a 250% one-year total shareholder return, Simply Wall St's analysis suggests the stock, trading at US$662, is overvalued compared to its fair value estimate of $492.67, raising questions about whether future growth is already priced in.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.911577"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.840028"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.715983"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.615746"
+                }
+            ],
+            "overall_sentiment_score": 0.297392,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.147753",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.737883",
+                    "ticker_sentiment_score": "0.330849",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.610202",
+                    "ticker_sentiment_score": "0.346471",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CSCO",
+                    "relevance_score": "0.644702",
+                    "ticker_sentiment_score": "0.336712",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Should You Buy S&P Global (SPGI) Stock Right Now?",
+            "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA-Q/pressreleases/1265423/should-you-buy-sp-global-spgi-stock-right-now/",
+            "time_published": "20260411T210829",
+            "authors": [
+                "Motley Fool"
+            ],
+            "summary": "This article discusses whether investors should buy S&P Global (SPGI) stock, noting it was not among The Motley Fool Stock Advisor's top 10 recommended stocks. It highlights the potential for \"monster returns\" from the recommended stocks, citing past successes with Netflix and Nvidia. The piece emphasizes that Stock Advisor's average return significantly outperforms the S&P 500.",
+            "banner_image": "https://barchart-news-media-prod.aws.barchart.com/FC/8397d36c3b0153c20512621a64a90b09/pixel%3Fslug%3Dmotleyfoolgm-2026-4-12-should-you-buy-s-and-p-global-spgi-stock-right-now",
+            "source": "The Globe and Mail",
+            "category_within_source": "General",
+            "source_domain": "The Globe and Mail",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.931817"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.740908"
+                }
+            ],
+            "overall_sentiment_score": 0.240127,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SPGI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.068264",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NFLX",
+                    "relevance_score": "0.603754",
+                    "ticker_sentiment_score": "0.326627",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.605156",
+                    "ticker_sentiment_score": "0.418717",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AXT Inc. (AXT) Up 21.5% Ahead of Earnings",
+            "url": "https://www.insidermonkey.com/blog/axt-inc-axt-up-21-5-ahead-of-earnings-1736419/?amp=1",
+            "time_published": "20260411T174400",
+            "authors": [
+                "Angelica Ballesteros"
+            ],
+            "summary": "AXT Inc. (NASDAQ:AXT) saw its share prices rise by 21.46% ahead of its first-quarter earnings announcement, driven by an upbeat management forecast and progress on indium phosphide export permits. The company expects sequential revenue growth in Q1, primarily from indium phosphide for AI infrastructure, and plans to double its manufacturing capacity. Despite widening its net loss last year, AXT aims to capture a significant share in the growing artificial intelligence sector.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.943135"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.825311"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.736980"
+                }
+            ],
+            "overall_sentiment_score": 0.460838,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AXTI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.322056",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.602327",
+                    "ticker_sentiment_score": "0.510807",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.635343",
+                    "ticker_sentiment_score": "0.546736",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.621692",
+                    "ticker_sentiment_score": "0.511051",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.621366",
+                    "ticker_sentiment_score": "0.511095",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Cadence (CDNS), Nvidia (NVDA) Expand Agentic AI Collaboration",
+            "url": "https://www.insidermonkey.com/blog/cadence-cdns-nvidia-nvda-expand-agentic-ai-collaboration-1736294/",
+            "time_published": "20260411T174213",
+            "authors": [
+                "Maham Fatima"
+            ],
+            "summary": "Cadence Design Systems Inc. announced an expanded collaboration with Nvidia to launch a portfolio of agentic AI and physical AI-accelerated solutions. These new tools are designed to automate complex workflows and optimize for Nvidia Grace CPUs and Blackwell GPUs, offering significantly increased throughput and lower power consumption. Industry leaders like Honda and Micron are already utilizing these solutions to overcome design limitations and enhance efficiency in silicon and system development.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/-XKbjTG7pzw68NFnHoWc9h49yPNXfnWB4l6te-obw9E/resize:fit:480:319:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2017/01/17055741/40274083_m.jpg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.901380"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.809021"
+                },
+                {
+                    "topic": "life_sciences",
+                    "relevance_score": "0.618000"
+                },
+                {
+                    "topic": "manufacturing",
+                    "relevance_score": "0.641895"
+                }
+            ],
+            "overall_sentiment_score": 0.34937,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CDNS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.435901",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.838916",
+                    "ticker_sentiment_score": "0.326591",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.623718",
+                    "ticker_sentiment_score": "0.215130",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Synopsys Stock (SNPS) Opinions on AI Chip Design Tailwinds",
+            "url": "https://www.quiverquant.com/news/Synopsys+Stock+%28SNPS%29+Opinions+on+AI+Chip+Design+Tailwinds",
+            "time_published": "20260411T173822",
+            "authors": [
+                "Quiver DiscussionTracker"
+            ],
+            "summary": "Synopsys (SNPS) is seen as a key beneficiary of the AI chip design surge due to its essential electronic design automation software, with rising demand from companies like Amazon and Nvidia. Despite a dip in share prices amidst broader tech shifts, analysts and investors believe the company's EDA tools are resilient against AI disruption, especially with its integration of Ansys. Insider trading data shows more sales than purchases, but institutional investors like NVIDIA CORP have significantly increased holdings, while Wall Street analysts maintain \"Buy\" ratings with a median price target of $560.0.",
+            "banner_image": "https://quiverquant.com/images/snps_rect_new.png",
+            "source": "Quiver Quantitative",
+            "category_within_source": "General",
+            "source_domain": "Quiver Quantitative",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.924189"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.832962"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.818184"
+                }
+            ],
+            "overall_sentiment_score": 0.251712,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNPS",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.470386",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.884003",
+                    "ticker_sentiment_score": "0.309226",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.628803",
+                    "ticker_sentiment_score": "0.237674",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.593706",
+                    "ticker_sentiment_score": "-0.139876",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "5 Best Mid Cap Defense Stocks to Invest In",
+            "url": "https://www.insidermonkey.com/blog/5-best-mid-cap-defense-stocks-to-invest-in-1736004/?amp=1",
+            "time_published": "20260411T163943",
+            "authors": [
+                "Ashar Jawad"
+            ],
+            "summary": "This article lists the 5 best mid-cap defense stocks to invest in, with an extended list available. It highlights Loar Holdings Inc. (NYSE: LOAR) as one of the top choices, detailing its strong analyst ratings, increasing hedge fund interest, record fiscal 2025 results, and upward revised guidance due to recent acquisitions. The company specializes in niche aerospace and defense components.",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.805067"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.803883"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.748318"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.616116"
+                }
+            ],
+            "overall_sentiment_score": 0.274205,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LOAR",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.444369",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.643756",
+                    "ticker_sentiment_score": "0.108264",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.642685",
+                    "ticker_sentiment_score": "0.269674",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.634810",
+                    "ticker_sentiment_score": "0.309014",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.621011",
+                    "ticker_sentiment_score": "0.326834",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Analysis of Buffett's Investment in VeriSign",
+            "url": "https://intellectia.ai/news/stock/analysis-of-buffetts-investment-in-verisign",
+            "time_published": "20260411T162236",
+            "authors": [
+                "Emily J. Thompson"
+            ],
+            "summary": "VeriSign, a company dominating the domain registration market, reported strong financials in 2025 with $1.6 billion in revenue and $826 million in net income, but faces a cautious growth outlook for 2026. Despite its robust cash flow, VeriSign's forward P/E ratio of 27.7 suggests potential overvaluation compared to alternatives like Sirius XM Holdings, which offers a more attractive P/E of 7.4 and a 4.5% dividend yield, aligning more with traditional value investment strategies. Analysts generally maintain a \"Moderate Buy\" rating for VRSN, with Citi analysts recently adjusting price targets upwards due to accelerating domain growth.",
+            "banner_image": "https://d5bp8bijhhba2.cloudfront.net/image/cover_image/20260412000619_29622b31a66f577cb2ec38a8fa284888.jpeg",
+            "source": "Intellectia AI",
+            "category_within_source": "General",
+            "source_domain": "Intellectia AI",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.932376"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.925033"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.835788"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.715163"
+                }
+            ],
+            "overall_sentiment_score": 0.081555,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VRSN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.093490",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.634091",
+                    "ticker_sentiment_score": "0.099406",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMCR",
+                    "relevance_score": "0.555397",
+                    "ticker_sentiment_score": "0.025034",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Micron Technology, Inc. Trade Ideas — BSESOF:MTE",
+            "url": "https://www.tradingview.com/symbols/BSESOF-MTE/ideas/page-13/",
+            "time_published": "20260411T160803",
+            "authors": [
+                "themoneyman80",
+                "elka_graph",
+                "Nathan_The_Finance_Hydra",
+                "mike_volk",
+                "Mike_Trading_",
+                "paper_Trader1775",
+                "ArturoL",
+                "PaperBozz",
+                "trader06510",
+                "Esmail_from_Kuwait",
+                "BullishCanadianInvestor",
+                "KhanhC.Hoang",
+                "Equity_Research_Analyst-02",
+                "iBonZe0",
+                "Yusuke_Trading",
+                "AdvancedPlays"
+            ],
+            "summary": "This article compiles various trade ideas and technical analyses for Micron Technology (NASDAQ: MU, BSESOF: MTE) from multiple traders. Many analysts identify potential bullish reversal patterns such as double bottoms and hammer patterns, often citing upcoming earnings reports or key support levels as catalysts. Conversely, some maintain a bearish outlook, pointing to a death cross, trend breakdowns, or head and shoulders patterns, while others advise caution due to volatility or suggest waiting for confirmed breakouts.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.933142"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.827278"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.745707"
+                }
+            ],
+            "overall_sentiment_score": 0.110997,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.958261",
+                    "ticker_sentiment_score": "0.229783",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.612753",
+                    "ticker_sentiment_score": "0.129159",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.645324",
+                    "ticker_sentiment_score": "0.128497",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.605120",
+                    "ticker_sentiment_score": "-0.101324",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.643872",
+                    "ticker_sentiment_score": "0.124248",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "QUALCOMM Incorporated Trade Ideas — BSESOF:QCI",
+            "url": "https://www.tradingview.com/symbols/BSESOF-QCI/ideas/page-17/",
+            "time_published": "20260411T153817",
+            "authors": [
+                "RobertoTraderWithoutStress",
+                "UnknownUnicorn25477415",
+                "Thamizheniyan",
+                "ddcakez",
+                "Value-Invest",
+                "matiasleon98",
+                "lauralea",
+                "masiaroa",
+                "PaperBozz",
+                "jcrutcher",
+                "probabilityta",
+                "wanjebat",
+                "umaidsiddiqui786",
+                "misternico",
+                "ContraryTrader",
+                "gnovacco",
+                "sergiogurrola1",
+                "Test_Monkey",
+                "TheBullishMan",
+                "SrjInfinity",
+                "fikrianwar",
+                "abdalrahmannida"
+            ],
+            "summary": "This article compiles various trading ideas and technical analyses for QUALCOMM Incorporated (QCI) from multiple contributors on TradingView. It covers diverse perspectives, including potential buy/sell points, gap fills, chart patterns like ascending triangles and cup and handles, and consideration of market factors like the global chip shortage and 5G rollout. Traders offer bullish and bearish outlooks, technical indicators, and price targets.",
+            "banner_image": null,
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.907197"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.800835"
+                }
+            ],
+            "overall_sentiment_score": 0.253537,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "QCOM",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.396068",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.646271",
+                    "ticker_sentiment_score": "0.119045",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.589295",
+                    "ticker_sentiment_score": "0.226587",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LRCX",
+                    "relevance_score": "0.528826",
+                    "ticker_sentiment_score": "0.239704",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMAT",
+                    "relevance_score": "0.533494",
+                    "ticker_sentiment_score": "0.230761",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "iShares MSCI World ETF Braces for a Dual Shock",
+            "url": "https://www.ad-hoc-news.de/boerse/news/ueberblick/ishares-msci-world-etf-braces-for-a-dual-shock/69124542",
+            "time_published": "20260411T142052",
+            "authors": [],
+            "summary": "The iShares MSCI World ETF is facing significant changes due to a brutal fee war and a looming index methodology overhaul in May 2026. While recent geopolitical calm led to investor inflows, aggressive fee reductions by competitors threaten its market position. The index revision and the potential IPO of SpaceX could dramatically reshape the fund's portfolio, including a significant reweighting of its tech holdings and increased exposure to US equities.",
+            "banner_image": "https://mdb.ad-hoc-news.de/bild/bild-2483044_480_300.webp",
+            "source": "AD HOC NEWS",
+            "category_within_source": "General",
+            "source_domain": "AD HOC NEWS",
+            "topics": [
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.832649"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.901353"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.704378"
+                }
+            ],
+            "overall_sentiment_score": -0.026067,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "URTH",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.277944",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "MSCI",
+                    "relevance_score": "0.710314",
+                    "ticker_sentiment_score": "0.123568",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IVZ",
+                    "relevance_score": "0.607125",
+                    "ticker_sentiment_score": "-0.144883",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.589574",
+                    "ticker_sentiment_score": "0.102633",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.575432",
+                    "ticker_sentiment_score": "0.126336",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Inflation ETF Posts Gains as March CPI Jumps to 3.3%",
+            "url": "https://etfdb.com/news/2026/04/10/as-cpi-hits-3-3-inflation-etf-posts-gains/",
+            "time_published": "20260411T141022",
+            "authors": [
+                "DJ Shaw"
+            ],
+            "summary": "An inflation-focused ETF, the Fidelity Stocks for Inflation ETF (FCPI), has shown significant gains with a 26.63% one-year return as consumer inflation surged to 3.3% in March, the highest in nearly two years. This spike was primarily driven by a 21.2% monthly increase in gasoline prices, exacerbated by the Iran war. The fund's strategy targets companies with pricing power and exposure to inflation-sensitive sectors like energy and materials, attracting increased advisor interest in inflation protection.",
+            "banner_image": null,
+            "source": "ETF Database",
+            "category_within_source": "General",
+            "source_domain": "ETF Database",
+            "topics": [
+                {
+                    "topic": "economy_monetary",
+                    "relevance_score": "0.916468"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.818131"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.749803"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.628767"
+                }
+            ],
+            "overall_sentiment_score": 0.367421,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FCPI",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.411411",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.730542",
+                    "ticker_sentiment_score": "0.325917",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.716019",
+                    "ticker_sentiment_score": "0.341220",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "APA",
+                    "relevance_score": "0.729924",
+                    "ticker_sentiment_score": "0.328763",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.639144",
+                    "ticker_sentiment_score": "0.346998",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "What's Going On With Advanced Micro Devices Stock Friday?",
+            "url": "https://www.sahmcapital.com/news/content/whats-going-on-with-advanced-micro-devices-stock-friday-2026-04-10",
+            "time_published": "20260411T123702",
+            "authors": [
+                "Benzinga News"
+            ],
+            "summary": "Advanced Micro Devices (AMD) shares are trading higher on Friday following impressive sales data from Taiwan Semiconductor Manufacturing Co. (TSMC), a key partner. TSMC reported a 35.1% year-over-year revenue increase for the first quarter, fueled by resilient global AI infrastructure spending, which is boosting the entire semiconductor sector. AMD's stock is showing strong technical indicators, trading significantly above its 20-day and 100-day simple moving averages, and exhibiting bullish momentum.",
+            "banner_image": null,
+            "source": "Sahm",
+            "category_within_source": "General",
+            "source_domain": "Sahm",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.912011"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.814522"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.726587"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.629743"
+                }
+            ],
+            "overall_sentiment_score": 0.381502,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.400007",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.640673",
+                    "ticker_sentiment_score": "0.311241",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "World Investment Advisors Grows Stock Position in Microsoft Corporation $MSFT",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-world-investment-advisors-grows-stock-position-in-microsoft-corporation-msft-2026-04-11/",
+            "time_published": "20260411T122605",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "World Investment Advisors significantly increased its stake in Microsoft Corporation (NASDAQ:MSFT) by 22.1% in Q4, making it their third-largest holding. The fund now owns 272,424 shares valued at $131.75 million. Analyst ratings are generally positive, with a \"Moderate Buy\" consensus and an average price target of $586.26, despite some recent target trims. Insider activity shows a director buying shares while an EVP sold some, and Microsoft announced a quarterly dividend of $0.91.",
+            "banner_image": "https://www.marketbeat.com/logos/microsoft-corporation-logo-1200x675.png",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.913141"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.805923"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.736023"
+                }
+            ],
+            "overall_sentiment_score": 0.060702,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.215928",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.530686",
+                    "ticker_sentiment_score": "-0.147606",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.517671",
+                    "ticker_sentiment_score": "-0.114835",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.518417",
+                    "ticker_sentiment_score": "0.254854",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Ritholtz Wealth Management Acquires 1,146 Shares of ASML Holding N.V. $ASML",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-ritholtz-wealth-management-acquires-1146-shares-of-asml-holding-nv-asml-2026-04-11/",
+            "time_published": "20260411T114008",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Ritholtz Wealth Management increased its stake in ASML Holding N.V. by 22.3% in Q4 2025, purchasing an additional 1,146 shares to hold a total of 6,280 shares valued at $6.719 million. Several other institutional investors also adjusted their positions in ASML. The company also announced an increase in its quarterly dividend to $3.1771 per share, leading to an annualized dividend of $12.71 and a yield of 0.9%.",
+            "banner_image": "https://www.marketbeat.com/logos/asml-holding-nv-logo-1200x675.png?v=20191022182407",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.947730"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.845962"
+                }
+            ],
+            "overall_sentiment_score": 0.501749,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ASML",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.518585",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.620047",
+                    "ticker_sentiment_score": "0.529450",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.634117",
+                    "ticker_sentiment_score": "0.510598",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Beamr Frozen on VISTA Launch",
+            "url": "https://www.baystreet.ca/amp/articles/techinsider.aspx?articleid=120000",
+            "time_published": "20260411T113936",
+            "authors": [],
+            "summary": "Beamr Imaging Ltd. (NASDAQ: BMR) launched VISTA, a managed platform designed for scalable subjective video quality testing. The company will demonstrate VISTA's application in validating NVIDIA RTX Video Super Resolution's perceptual quality at NAB Show 2026. This platform aims to bridge the gap between fast but unreliable objective metrics and complex, expensive subjective lab tests, providing faster, more reliable video quality validation.",
+            "banner_image": "https://www.baystreet.ca/images/trackingimage.gif?articleid=120000",
+            "source": "Baystreet.ca",
+            "category_within_source": "General",
+            "source_domain": "Baystreet.ca",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.934002"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.819281"
+                }
+            ],
+            "overall_sentiment_score": 0.261113,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BMR",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.271155",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.622318",
+                    "ticker_sentiment_score": "0.271954",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Ritholtz Wealth Management Purchases 8,358 Shares of Seagate Technology Holdings PLC $STX",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-ritholtz-wealth-management-purchases-8358-shares-of-seagate-technology-holdings-plc-stx-2026-04-11/",
+            "time_published": "20260411T112919",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Ritholtz Wealth Management increased its stake in Seagate Technology Holdings PLC by 64.5% in the fourth quarter, purchasing 8,358 additional shares and bringing their total holdings to 21,321 shares valued at $5.872 million. This comes as institutional investors now own 92.87% of the stock. Despite this, insiders have sold 113,635 shares totaling approximately $47.13 million over the past three months, including CEO William D. Mosley's $8.41 million sale in April. Seagate has seen positive analyst sentiment and price target increases following the sale of its Lyve Cloud business and an earnings beat in its most recent report.",
+            "banner_image": "https://www.marketbeat.com/logos/seagate-technology-holdings-plc-logo-1200x675.jpg?v=20221109121554",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.938627"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.832424"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.704760"
+                }
+            ],
+            "overall_sentiment_score": 0.416396,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "STX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.504118",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.624173",
+                    "ticker_sentiment_score": "0.309970",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Serve Robotics (SERV) Up Slightly Since Jim Cramer Advised Selling The Stock",
+            "url": "https://www.insidermonkey.com/blog/serve-robotics-serv-up-slightly-since-jim-cramer-advised-selling-the-stock-1735938/?amp=1",
+            "time_published": "20260411T110100",
+            "authors": [
+                "Ramish Cheema"
+            ],
+            "summary": "Serve Robotics Inc. (NASDAQ:SERV) has seen its shares increase slightly despite Jim Cramer's advice to sell the stock, which he reiterated in March 2025 and again earlier this year. Oppenheimer initiated coverage on SERV with an Outperform rating and a $20 price target, highlighting the company's pioneering role in physical AI. Cramer's bearish stance is due to the company losing money and operating in what he considers a \"complex time.\"",
+            "banner_image": null,
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.921931"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.800067"
+                }
+            ],
+            "overall_sentiment_score": 0.215765,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SERV",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.017393",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.634302",
+                    "ticker_sentiment_score": "0.342059",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.647304",
+                    "ticker_sentiment_score": "0.216894",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.625904",
+                    "ticker_sentiment_score": "0.239031",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.636591",
+                    "ticker_sentiment_score": "0.234672",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Parthenon LLC Takes Position in Seagate Technology Holdings PLC $STX",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-parthenon-llc-takes-position-in-seagate-technology-holdings-plc-stx-2026-04-11/",
+            "time_published": "20260411T105927",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Parthenon LLC has acquired a new position in Seagate Technology Holdings PLC, purchasing 2,000 shares valued at approximately $551,000 during the fourth quarter. This move comes as institutional investors collectively own 92.87% of the company's stock, and analysts maintain a \"Moderate Buy\" consensus rating with an average target price of $486.21. Recent insider selling has also been noted, while Seagate's stock performance shows a market cap of $109.72 billion.",
+            "banner_image": "https://www.marketbeat.com/logos/seagate-technology-holdings-plc-logo-1200x675.jpg?v=20221109121554",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.922944"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.819062"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.708425"
+                }
+            ],
+            "overall_sentiment_score": 0.41683,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "STX",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.474769",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.602568",
+                    "ticker_sentiment_score": "0.326487",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why Yext (YEXT) Could be a Top Performing Software Penny Stock",
+            "url": "https://www.insidermonkey.com/blog/why-yext-yext-could-be-a-top-performing-software-penny-stock-1736062/?amp=1",
+            "time_published": "20260411T100600",
+            "authors": [
+                "Muhammad Ali Khalid"
+            ],
+            "summary": "Yext Inc. (YEXT) is highlighted as a top performing software penny stock, with B. Riley reaffirming a Buy rating despite a reduced price target to $8. The company reported strong fourth-quarter results for 2026, showcasing operational success and increased free cash flows. Yext's new Scout launch and its cloud-based platform for agentic marketing are expected to drive future growth and define a new category in the industry.",
+            "banner_image": "https://www.insidermonkey.com/templates/dark/vector/resources-2.svg",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.843612"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.900332"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.724229"
+                }
+            ],
+            "overall_sentiment_score": 0.326073,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "YEXT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.386456",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.605176",
+                    "ticker_sentiment_score": "0.349590",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.603706",
+                    "ticker_sentiment_score": "0.326716",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.646378",
+                    "ticker_sentiment_score": "0.336286",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.644830",
+                    "ticker_sentiment_score": "0.329049",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        }
+    ]
+}

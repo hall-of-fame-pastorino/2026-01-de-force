@@ -1,0 +1,127 @@
+#Aurthor : Tim Force
+#| code-fold: true
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: storage
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: minio-secret
+  namespace: storage
+type: Opaque
+data:
+  # echo -n 'minioadmin' | base64
+  accesskey: bWluaW9hZG1pbg==
+  # echo -n 'miniopasswd' | base64
+  secretkey: bWluaW9wYXNzd2Q=
+---
+# Persistent Volume
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: minio-pv
+  labels:
+    type: local
+    app: minio
+spec:
+  storageClassName: manual
+  capacity:
+    storage: 2Gi
+  accessModes:
+    - ReadWriteMany
+  persistentVolumeReclaimPolicy: Retain
+  hostPath:
+    path: /var/data/minio
+  nodeAffinity:
+    required:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: node-role.kubernetes.io/storage
+              operator: Exists
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: minio-pvc
+  namespace: storage
+  labels:
+    app: minio
+spec:
+  storageClassName: manual
+  accessModes:
+    - ReadWriteMany
+  resources:
+    requests:
+      storage: 1Gi     # How much storage to claim adjust as needed
+
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: minio
+  namespace: storage
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: minio
+  template:
+    metadata:
+      labels:
+        app: minio
+    spec:
+#      nodeSelector:
+#        node-role.kubernetes.io/storage: ""
+      containers:
+      - name: minio
+        image: quay.io/minio/minio:RELEASE.2024-08-17T01-24-54Z
+        args:
+          - server
+          - /data
+          - --console-address
+          - ":9090"
+        env:
+          - name: TZ
+            value: "America/New_York"  
+          - name: MINIO_ROOT_USER
+            valueFrom:
+              secretKeyRef:
+                name: minio-secret
+                key: accesskey
+          - name: MINIO_ROOT_PASSWORD
+            valueFrom:
+              secretKeyRef:
+                name: minio-secret
+                key: secretkey
+        ports:
+          - containerPort: 9000
+          - containerPort: 9090
+        volumeMounts:
+          - name: data
+            mountPath: /data
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: minio-pvc
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: minio-service
+  namespace: storage
+spec:
+  type: NodePort
+  selector:
+    app: minio
+  ports:
+    - name: api
+      port: 9000
+      targetPort: 9000
+      nodePort: 30900   # external API port
+    - name: console
+      port: 9090
+      targetPort: 9090
+      nodePort: 30990   # external WebUI port

@@ -1,0 +1,32 @@
+{
+  "data": {
+    "payload": {
+      "RETURNS_CALCULATIONS": {
+        "MAX": {
+          "AAPL": 0.06306351684883893
+        },
+        "MIN": {
+          "AAPL": -0.04998185117967335
+        },
+        "MEAN": {
+          "AAPL": 0.001511517154854763
+        }
+      }
+    },
+    "meta_data": {
+      "ohlc": "Close",
+      "max_dt": "2026-04-20",
+      "min_dt": "2025-04-21",
+      "symbols": "AAPL",
+      "interval": "DAILY"
+    }
+  },
+  "tickers": [
+    "AAPL"
+  ],
+  "interval": "DAILY",
+  "batch_num": 1,
+  "range_end": null,
+  "fetched_at": "2026-04-21T03:30:18.908183+00:00",
+  "range_start": "1year"
+}

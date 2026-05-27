@@ -1,0 +1,2070 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Trump Media board member Eric Swider resigns",
+            "url": "https://news.az/news/trump-media-board-member-eric-swider-resigns",
+            "time_published": "20260411T054023",
+            "authors": [
+                "Aysel Mammadzada"
+            ],
+            "summary": "Eric Swider, a key figure behind Trump Media & Technology Group's public listing, has resigned from its board of directors. The company stated his departure was not due to any disagreement with management. Swider, as CEO of Digital World Acquisition Corp, oversaw the merger that took Trump Media public despite regulatory scrutiny and past fraud charges against Digital World.",
+            "banner_image": "https://news.az/photos/2026/04/1775884098.webp",
+            "source": "News.az",
+            "category_within_source": "General",
+            "source_domain": "News.az",
+            "topics": [
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.918358"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.825139"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.713807"
+                }
+            ],
+            "overall_sentiment_score": -0.206552,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.215919",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Eric Swider resigns from Trump Media board",
+            "url": "https://www.reuters.com/sustainability/boards-policy-regulation/eric-swider-resigns-trump-media-board-2026-04-10/",
+            "time_published": "20260410T223941",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Eric Swider, a key figure in Trump Media & Technology Group's public listing, has resigned from its board. Swider was the CEO of the blank-check acquisition company that facilitated Trump Media's public listing in 2024. Trump Media stated that Swider's resignation was not linked to any dispute with management or the board.",
+            "banner_image": "https://www.reuters.com/resizer/v2/27UJGUAEW5L2ZOOZNDL2JXZ6UM.jpg?auth=c8167c524c7446dec147f1caeebf9ac502b3bd2664c8ced84a24cbeaa75838cc&width=1920&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "ipo",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.801478"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.706638"
+                }
+            ],
+            "overall_sentiment_score": -0.224961,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.209920",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media & Technology - Eric Swider Resigns From Board Of Trump Media & Technology Group Corp Effective April 6, 2026 - SEC Filing",
+            "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN40T05H:0-trump-media-technology-eric-swider-resigns-from-board-of-trump-media-technology-group-corp-effective-april-6-2026-sec-filing/",
+            "time_published": "20260410T203941",
+            "authors": [
+                "Refinitiv"
+            ],
+            "summary": "Eric Swider has resigned from the Board of Trump Media & Technology Group Corp, with his resignation becoming effective on April 6, 2026. This information was disclosed in an SEC filing. The news was reported by Reuters and Thomson Reuters, with financial data provided by ICE Data Services and FactSet.",
+            "banner_image": "https://s3.tradingview.com/news/logo/reuters--theme-light.svg",
+            "source": "TradingView",
+            "category_within_source": "General",
+            "source_domain": "TradingView",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.812975"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.643219"
+                }
+            ],
+            "overall_sentiment_score": -0.116158,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.109542",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Director Eric Swider leaves Trump Media (DJT) board of directors",
+            "url": "https://www.stocktitan.net/sec-filings/DJT/8-k-trump-media-technology-group-corp-reports-material-event-a2517e4825e6.html",
+            "time_published": "20260410T203941",
+            "authors": [],
+            "summary": "Trump Media & Technology Group Corp. (DJT) announced that director Eric Swider resigned from its Board of Directors, effective April 6, 2026. The company stated that his resignation was not due to any disputes with management or the Board and expressed gratitude for his service. The announcement was made via an 8-K filing, signed by General Counsel and Secretary Scott Glabe on April 10, 2026.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.805333"
+                }
+            ],
+            "overall_sentiment_score": 0.048772,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.004285",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "DJT Stock Price, Quote & Chart | TRUMP MEDIA & TECHNOLOGY GRO (NASDAQ:DJT)",
+            "url": "https://www.chartmill.com/stock/quote/DJT/profile",
+            "time_published": "20260410T131028",
+            "authors": [],
+            "summary": "TRUMP MEDIA & TECHNOLOGY GRO (NASDAQ:DJT) is currently priced at $9.39, up 1.4% today but down significantly over longer periods, with a 50.29% decrease in the past year. The company, known for its Truth Social platform, has received low technical and fundamental ratings from ChartMill. DJT is scheduled to report its next earnings on May 7, 2026.",
+            "banner_image": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/DWAC.svg",
+            "source": "ChartMill",
+            "category_within_source": "General",
+            "source_domain": "ChartMill",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.939239"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.847037"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.741261"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.642638"
+                }
+            ],
+            "overall_sentiment_score": -0.335907,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.321743",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Donald Trump’s Billion-Dollar Bitcoin Blowout Exposed",
+            "url": "https://www.thedailybeast.com/donald-trumps-billion-dollar-bitcoin-blowout-exposed/",
+            "time_published": "20260408T154041",
+            "authors": [
+                "Ewan Palmer"
+            ],
+            "summary": "Donald Trump and his sons, Eric and Donald Trump Jr., reportedly suffered significant financial losses from heavily investing in Bitcoin. After selling off stock and convertible bonds from Trump Media & Technology Group (TMTG) to invest in the volatile cryptocurrency, their holdings, which were initially around $2.4 billion, have reportedly declined by approximately $1 billion. Despite a spokesperson's statement that they view Bitcoin as a long-term investment, the family's personal stake in Trump Media has also decreased by $1.6 billion.",
+            "banner_image": "https://www.thedailybeast.com/resizer/v2/6PKHLEZL2BFCTP4JIGRC5VR5NU.JPG?smart=true&auth=3c34d1bc479458f9b09312d7dbf9ca76164f7e3df7229114629b457edf474d24&width=1600&height=900",
+            "source": "The Daily Beast",
+            "category_within_source": "General",
+            "source_domain": "The Daily Beast",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.942998"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.931507"
+                },
+                {
+                    "topic": "economy_monetary",
+                    "relevance_score": "0.724494"
+                }
+            ],
+            "overall_sentiment_score": -0.639746,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.638556",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "TAE & Trump Media (NYSE: DJT) advance merger; $200M initial funding",
+            "url": "https://www.stocktitan.net/sec-filings/DJT/425-trump-media-technology-group-corp-business-combination-communicat-3468ede907f3.html",
+            "time_published": "20260408T010924",
+            "authors": [],
+            "summary": "TAE Technologies and Trump Media & Technology Group (TMTG) are moving forward with their all-stock merger, following TAE's completion of a multi-state site evaluation tour for its first fusion power plant. TMTG has provided $200 million in initial funding to TAE, with an additional $100 million contingent upon the filing of a Form S-4 registration statement. TAE aims to develop a 50 MWe fusion power plant by the early 2030s using hydrogen-boron technology.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.836234"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.717909"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.711320"
+                }
+            ],
+            "overall_sentiment_score": 0.230336,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.238606",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Analysts Favor Twilio Over Trump Media & Tech Group",
+            "url": "https://nationaltoday.com/us/fl/sarasota/news/2026/04/04/analysts-favor-twilio-over-trump-media-tech-group/",
+            "time_published": "20260404T140800",
+            "authors": [],
+            "summary": "An analysis comparing Trump Media & Technology Group (DJT) and Twilio (TWLO) indicates that Twilio demonstrates stronger institutional ownership, profitability, and receives more favorable analyst recommendations. This highlights the importance of financial fundamentals and established performance over the hype surrounding politically-charged tech startups. The article suggests that Twilio, an established customer engagement platform, is a more robust investment opportunity than Trump Media & Technology Group.",
+            "banner_image": "https://nationaltoday.com/wp-content/uploads/not-wordpress/2026/04/69d430dcacc67.jpg",
+            "source": "National Today",
+            "category_within_source": "General",
+            "source_domain": "National Today",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.945995"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.829953"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.708901"
+                }
+            ],
+            "overall_sentiment_score": -0.620164,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.626363",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "How Rising Hedge Fund Stakes and Possible Truth Social Spinoff Will Impact Trump Media (DJT) Investors",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/how-rising-hedge-fund-stakes-and-possible-truth-social-spino",
+            "time_published": "20260402T210048",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) has seen increased hedge fund interest and is considering spinning off businesses like Truth Social, sparking significant changes to its corporate structure. Despite management emphasizing a strong balance sheet, the company faces challenges including low revenue, substantial losses, and a stock decline of over 50% in the last year due to market concerns about execution risk and dilution. Investors are keenly watching how these developments, including a potential Truth Social spinoff, will affect the company's financial narrative and stock performance.",
+            "banner_image": "https://images.simplywall.st/company/b50a05ba-e4ce-4134-a122-23d6321323f8/chart/quote-price",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.929509"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.818952"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.722944"
+                }
+            ],
+            "overall_sentiment_score": 0.088116,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.055900",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media Enters Nuclear Fusion via $6B Merger with TAE Technologies - News and Statistics",
+            "url": "https://www.indexbox.io/blog/trump-media-merges-with-tae-technologies-in-6b-fusion-energy-deal/",
+            "time_published": "20260402T014025",
+            "authors": [],
+            "summary": "Trump Media & Technology Group Corp. is poised to merge with fusion energy startup TAE Technologies in an all-stock transaction valued at $6 billion, expected to finalize by mid-2026. Both companies' shareholders will likely own about half of the new entity, which will be led by co-chief executives. This move positions Trump Media in the competitive fusion energy market, where other firms are also going public and developing diverse reactor designs, including TAE's unique hydrogen and boron fuel approach.",
+            "banner_image": "https://www.indexbox.io/landing/img/blog/telegram-fallback/9d1d63561280095fdda02d14de819cfe.webp",
+            "source": "IndexBox",
+            "category_within_source": "General",
+            "source_domain": "IndexBox",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.818565"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.717325"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.606114"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.636153"
+                }
+            ],
+            "overall_sentiment_score": 0.25362,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.472588",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.837120",
+                    "ticker_sentiment_score": "0.294943",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.733718",
+                    "ticker_sentiment_score": "0.223816",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.629982",
+                    "ticker_sentiment_score": "0.225184",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.612066",
+                    "ticker_sentiment_score": "0.116016",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Institutional Interest Growing in Trump Media & Technology Group (DJT)",
+            "url": "https://www.insidermonkey.com/blog/institutional-interest-growing-in-trump-media-technology-group-djt-1729417/",
+            "time_published": "20260331T184600",
+            "authors": [
+                "Ashar Jawad"
+            ],
+            "summary": "Institutional interest in Trump Media & Technology Group (DJT) is increasing, with the number of hedge funds holding stakes rising to 21 in Q4 2025. The company reported a significant net loss and adjusted EBITDA loss for the full year 2025, but highlighted a strong balance sheet with $2.5 billion in financial assets. DJT is also exploring a potential spinoff of its businesses, including Truth Social, into a new publicly traded firm.",
+            "banner_image": "https://d2w7kw43nye0pi.cloudfront.net/vkFyZnC9hhs326ruKjJhnvwwXVa-xN4vVCG3OCoMZXM/resize:fit:480:309:0/plain/https://imonkeyblog.s3.us-east-1.amazonaws.com/blog/wp-content/uploads/2025/05/27102314/How_to_Trade_Trump_Stock_DJT_Trading_Guide.png",
+            "source": "Insider Monkey",
+            "category_within_source": "General",
+            "source_domain": "Insider Monkey",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.924023"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.804387"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.702732"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.734601"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.631761"
+                }
+            ],
+            "overall_sentiment_score": 0.134879,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.147195",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Vanguard (DJT) amends Schedule 13G, reports 0 shares after realignment",
+            "url": "https://www.stocktitan.net/sec-filings/DJT/schedule-13g-a-trump-media-technology-group-corp-amended-passive-inve-00325ef04ed4.html",
+            "time_published": "20260327T171005",
+            "authors": [],
+            "summary": "The Vanguard Group has amended its Schedule 13G filing for Trump Media & Technology Group Corp (DJT), reporting 0 shares beneficially owned and 0% of common stock. This change is due to an internal realignment effective January 12, 2026, which caused certain Vanguard subsidiaries to report their holdings separately, as per SEC Release No. 34-39538. The amendment clarifies that Vanguard no longer holds beneficial ownership of these securities, and the adjustment is procedural rather than a change in investment strategy or control.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.906619"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.843194"
+                }
+            ],
+            "overall_sentiment_score": 0.026738,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "0.328077",
+                    "ticker_sentiment_score": "0.018342",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Nuclear Power Equals Trump Profits",
+            "url": "https://www.counterpunch.org/2026/03/27/nuclear-power-equals-trump-profits/",
+            "time_published": "20260327T061005",
+            "authors": [
+                "Karl Grossman",
+                "Harvey Wasserman"
+            ],
+            "summary": "This article alleges that Donald Trump has significant financial interests in the nuclear industry, particularly fusion power, and stands to profit from its proliferation. It claims that his administration has simultaneously attacked renewable energy sources and weakened regulatory bodies like the Nuclear Regulatory Commission to benefit his investments. The authors raise concerns about conflicts of interest, public safety, and the potential for increased nuclear weapons proliferation due to fusion reactor byproducts.",
+            "banner_image": "https://www.counterpunch.org/wp-content/uploads/2026/03/planet-volumes-a-TyHCtWSKE-unsplash-680x427.jpg",
+            "source": "Counterpunch",
+            "category_within_source": "General",
+            "source_domain": "Counterpunch",
+            "topics": [
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.920548"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.830026"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.625916"
+                }
+            ],
+            "overall_sentiment_score": -0.643575,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.616050",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Is Trump Media & Technology Group (DJT) Pricing Reflecting Recent Share Slump And DCF Estimates?",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/is-trump-media-technology-group-djt-pricing-reflecting-recen",
+            "time_published": "20260324T100904",
+            "authors": [
+                "Simply Wall St",
+                "Bailey Pemberton"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) has experienced significant share price volatility, with recent declines. Simply Wall St's analysis, utilizing a Discounted Cash Flow (DCF) model and Price-to-Book (P/B) ratio, suggests the stock is currently overvalued. The DCF model estimates an intrinsic value of US$1.68 per share against a market price of US$9.05, while its P/B ratio is also higher than industry and fair ratio comparisons.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.940800"
+                }
+            ],
+            "overall_sentiment_score": -0.403749,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.447384",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "DJT Stock Today: March 24 Truth Social Posts Stoke Geopolitical Risk",
+            "url": "https://meyka.com/blog/djt-stock-today-march-24-truth-social-posts-stoke-geopolitical-risk-2403/",
+            "time_published": "20260324T050745",
+            "authors": [
+                "Danny Kontos"
+            ],
+            "summary": "Donald Trump's recent posts on Truth Social, including a threat against Iran and a reaction to Robert Mueller's death, are significantly impacting DJT stock by increasing geopolitical risk and platform engagement. While these events can cause volatility and short-term price swings, the stock's underlying fundamentals remain weak, characterized by deep losses and extreme revenue multiples. Australian investors are advised to focus on risk controls and technical levels rather than sentiment-driven rallies, as such bursts are likely to fade without operational improvements.",
+            "banner_image": null,
+            "source": "Meyka",
+            "category_within_source": "General",
+            "source_domain": "Meyka",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.940195"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.708844"
+                }
+            ],
+            "overall_sentiment_score": -0.346003,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.340001",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.636486",
+                    "ticker_sentiment_score": "-0.347916",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "LUV",
+                    "relevance_score": "0.640817",
+                    "ticker_sentiment_score": "-0.337025",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "UAL",
+                    "relevance_score": "0.617668",
+                    "ticker_sentiment_score": "-0.338507",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump's Truth Social burns $712 million to make $3.7 million",
+            "url": "https://boingboing.net/2026/03/19/trumps-truth-social-burns-712-million-to-make-3-7-million.html",
+            "time_published": "20260319T210936",
+            "authors": [
+                "Jason Weisberger"
+            ],
+            "summary": "Trump Media & Technology Group, the parent company of Truth Social, reported burning $712 million last year while generating only $3.7 million in revenue. The company has attempted various pivots, including prediction markets, Bitcoin investments, and a surprising merger with a nuclear fusion company, TAE. This indicates a struggle to establish a viable business model beyond serving as a platform for its founder, Donald Trump.",
+            "banner_image": "https://i0.wp.com/boingboing.net/wp-content/uploads/2025/12/A-sticker-of-the-Southpark-Trump-22Relax-Guy22-mem-2.jpg?fit=1&quality=60&ssl=1&resize=620%2C4000",
+            "source": "Boing Boing",
+            "category_within_source": "General",
+            "source_domain": "Boing Boing",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927963"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.848152"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.720257"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.608783"
+                }
+            ],
+            "overall_sentiment_score": -0.711881,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.701740",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Things Are Suddenly Looking Incredibly Bad for Trump’s Social Media Company",
+            "url": "https://futurism.com/future-society/trump-social-media-company-circling-drain",
+            "time_published": "20260319T150910",
+            "authors": [
+                "Victor Tangermann"
+            ],
+            "summary": "Trump Media & Technology Group (TMTG), trading as Truth Social, reported a staggering $712.1 million loss last year against only $3.7 million in earnings, causing its shares to plummet to an all-time low of under $9. This financial distress follows a pattern of desperate attempts to reinvent the company, including ventures into prediction markets, Bitcoin purchases, and a recent merger announcement with a nuclear fusion company. The continued stock decline is seen by some as a reflection of Donald Trump's waning popularity, rather than traditional business fundamentals, especially after recent political events.",
+            "banner_image": "https://futurism.com/wp-content/uploads/2026/03/trump-social-media-company-circling-drain.jpg?quality=85&w=1152",
+            "source": "Futurism",
+            "category_within_source": "General",
+            "source_domain": "Futurism",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.927512"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.802134"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.707768"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.610543"
+                }
+            ],
+            "overall_sentiment_score": -0.920758,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.905104",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump’s Disastrous Truth Social Company Hits Rock Bottom With Lowest Stock Price Ever",
+            "url": "https://finance.yahoo.com/news/trump-disastrous-truth-social-company-184823267.html",
+            "time_published": "20260315T080847",
+            "authors": [
+                "Victor Tangermann"
+            ],
+            "summary": "Donald Trump's social media company, Truth Social (TMTG), saw its stock price hit an all-time low of under $10, a significant drop from its nearly $80 peak in March 2024. The company reported a substantial loss of $712.1 million last year against meager earnings, highlighting its struggles as a viable business. TMTG has attempted various strategies, including a recent merger with a fusion power company and talks of spinning off its businesses, to stay afloat.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/.gyI6IOuEWu1DTxjB8hZxQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUwNA--/https://media.zenfs.com/en/futurism_981/b86dcbcd0f5071bfcab7c200940497b9",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.908291"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.819821"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.811022"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.746900"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.617074"
+                }
+            ],
+            "overall_sentiment_score": -0.835696,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.810285",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Why Trump Media & Technology Group (DJT) Is Down 7.4% After Pivoting From Media To Bitcoin Treasury Management",
+            "url": "https://www.sahmcapital.com/news/content/why-trump-media-technology-group-djt-is-down-74-after-pivoting-from-media-to-bitcoin-treasury-management-2026-03-13",
+            "time_published": "20260314T225129",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) has seen a 7.4% stock drop after shifting its business focus from traditional media to managing a multibillion-dollar Bitcoin treasury and related financial products. This pivot is now central to its investment narrative, as the company reported a net loss of US$712.06 million against US$3.68 million in sales for 2025. The article highlights the fragmented investor opinions and legal scrutiny facing the company, emphasizing that its future largely depends on the success of its Bitcoin-focused ventures.",
+            "banner_image": "https://images.simplywall.st/company/b50a05ba-e4ce-4134-a122-23d6321323f8/chart/quote-price",
+            "source": "Sahm",
+            "category_within_source": "General",
+            "source_domain": "Sahm",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.915470"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.848164"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.738794"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.600357"
+                }
+            ],
+            "overall_sentiment_score": -0.386049,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.406599",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media & Technology Group (DJT) Valuation In Focus As Securities Fraud Deposition Renews Legal Scrutiny",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/trump-media-technology-group-djt-valuation-in-focus-as-secur",
+            "time_published": "20260314T225128",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Recent legal developments involving Trump Media & Technology Group (DJT) have intensified investor focus on litigation and operational risks. The company's stock, currently trading at $9.80, has seen declines in various return metrics and is significantly overvalued according to Simply Wall St's discounted cash flow model, which estimates a fair value of $1.73 per share due to its unprofitability and limited revenue. Investors are cautioned to consider the ongoing securities litigation and substantial losses when evaluating DJT's risk-reward balance.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/1txW1Rnk3fUjh2FW939y6e/a1bb305c92d46eae2c7f925893392fdd/avatar-v2.png?w=64&h=64&q=90&fit=fill&f=top",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.949725"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.845731"
+                }
+            ],
+            "overall_sentiment_score": -0.742347,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.709770",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Why Trump Media & Technology Group (DJT) Is Down 7.4% After Pivoting From Media To Bitcoin Treasury Management",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/why-trump-media-technology-group-djt-is-down-74-after-pivoti",
+            "time_published": "20260313T215247",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "Trump Media & Technology Group reported significant losses for full-year 2025 and has shifted its business focus from traditional media to managing a multibillion-dollar Bitcoin treasury and related financial products. This pivot is central to its new investment narrative, which now depends on the success of its Bitcoin ventures rather than its media operations, amidst ongoing legal scrutiny and governance questions. The article highlights the fragmented investor opinions on the company's future due to this volatile shift.",
+            "banner_image": "https://images.simplywall.st/company/b50a05ba-e4ce-4134-a122-23d6321323f8/chart/quote-price",
+            "source": "Simply Wall St",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall St",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.906476"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.818347"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.848922"
+                }
+            ],
+            "overall_sentiment_score": -0.404152,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.445982",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Why Trump Media & Technology Group (DJT) Is Down 7.4% After Pivoting From Media To Bitcoin Treasury Management",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/why-trump-media-technology-group-djt-is-down-74-after-pivoti/amp",
+            "time_published": "20260313T195148",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) is down 7.4% after reporting significant losses in 2025 and shifting its focus from a media company to managing a multi-billion dollar Bitcoin treasury. This strategic pivot significantly redefines its investment narrative, moving away from Truth Social growth to asset values and product launches in the crypto space. The company faces ongoing legal scrutiny and governance questions, further complicating its financial outlook.",
+            "banner_image": null,
+            "source": "Simply Wall St",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall St",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.932565"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.836506"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.812081"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.725989"
+                }
+            ],
+            "overall_sentiment_score": -0.16218,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.439948",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.632640",
+                    "ticker_sentiment_score": "0.112509",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media Bitcoin Pivot Raises Questions On Valuation And Execution Risks",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/trump-media-bitcoin-pivot-raises-questions-on-valuation-and",
+            "time_published": "20260312T085309",
+            "authors": [
+                "Simply Wall St",
+                "Bailey Pemberton"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) is shifting its business focus towards Bitcoin treasury management, including expanding financial assets and exploring ventures in ETFs, prediction markets, AI search, and fusion energy. This pivot comes as DJT's stock has seen significant declines, raising questions about valuation and execution risks given a reported net loss of US$712.1 million and existing risks highlighted by Simply Wall St. Investors are urged to closely monitor how these diverse initiatives are executed and impact the company's financial performance.",
+            "banner_image": null,
+            "source": "Simply Wall St",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall St",
+            "topics": [
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.809682"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.936806"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.827373"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.718784"
+                }
+            ],
+            "overall_sentiment_score": -0.709716,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.718058",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "DJT Is No Longer a Media Company. It’s a Bitcoin Treasury With a Brand",
+            "url": "https://247wallst.com/investing/2026/03/10/djt-is-no-longer-a-media-company-its-a-bitcoin-treasury-with-a-brand/",
+            "time_published": "20260310T105127",
+            "authors": [
+                "William Temple"
+            ],
+            "summary": "Trump Media & Technology Group (DJT), initially classified as a media company, has primarily transformed into a Bitcoin treasury with its CEO Devin Nunes emphasizing its robust financial assets, which grew to $3.1 billion by Q3 2025. Despite minimal revenue from its Truth Social platform ($3.7 million in 2025), DJT's cash flow now stems from bitcoin-linked options and interest income, alongside investments in related ventures like Truth.Fi and a proposed merger with TAE Technologies. The company's valuation is heavily influenced by its Bitcoin holdings and its strong brand recognition, leading to its current trading status as a speculative vehicle rather than a traditional media stock.",
+            "banner_image": "https://247wallst.com/wp-content/uploads/2025/03/GettyImages-1265859895-scaled.jpg",
+            "source": "24/7 Wall St.",
+            "category_within_source": "General",
+            "source_domain": "24/7 Wall St.",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.828608"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.900757"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.817545"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.748009"
+                }
+            ],
+            "overall_sentiment_score": 0.124717,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "0.996556",
+                    "ticker_sentiment_score": "-0.312472",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.609859",
+                    "ticker_sentiment_score": "0.107843",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ENPH",
+                    "relevance_score": "0.558491",
+                    "ticker_sentiment_score": "0.264999",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MU",
+                    "relevance_score": "0.581756",
+                    "ticker_sentiment_score": "0.295378",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Former U.S. trade chief Lighthizer resigns from Trump Media board",
+            "url": "https://www.cnbc.com/2026/03/07/former-us-trade-chief-lighthizer-resigns-from-trump-media-board.html",
+            "time_published": "20260307T181300",
+            "authors": [],
+            "summary": "Former U.S. trade representative Robert Lighthizer has resigned from the board of directors of Trump Media & Technology, effective Friday. The Securities and Exchange Commission filing stated his departure was not due to disagreements with the company's management or board. Trump Media, known for its Truth Social platform, has recently shifted its strategy towards fusion energy through a merger with TAE Technologies.",
+            "banner_image": "https://cdntv.cnbc.com/cnbc-com/assets/img/elements/cnbc_logo.svg",
+            "source": "CNBC",
+            "category_within_source": "General",
+            "source_domain": "CNBC",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.945728"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.817943"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.700317"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.616047"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.621125"
+                }
+            ],
+            "overall_sentiment_score": 0.031973,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "0.310312",
+                    "ticker_sentiment_score": "0.047251",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Former US trade chief Lighthizer resigns from Trump Media board",
+            "url": "https://www.reuters.com/sustainability/boards-policy-regulation/former-us-trade-chief-lighthizer-resigns-trump-media-board-2026-03-06/",
+            "time_published": "20260306T224000",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Robert Lighthizer, former U.S. trade representative under Donald Trump, has resigned from the board of Trump Media & Technology Group (TMTG) effective last Friday. An SEC filing indicated that his departure was not due to disagreements with the company's management or board. TMTG, known for Truth Social, recently announced a strategic pivot to fusion energy through a merger with TAE Technologies.",
+            "banner_image": "https://www.reuters.com/resizer/v2/6ZP33H5MKRPLXBS24B3ZC3UQM4.jpg?auth=02c5326e0fc5e825acc2d29f38f6eaa86cdf4e86ff6f9c7a34e766a54866c0b3&width=1080&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.907235"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.738032"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.848876"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.641896"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.624281"
+                }
+            ],
+            "overall_sentiment_score": -0.136181,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.107934",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "A Look At Trump Media & Technology Group (DJT) Valuation After Deepening Losses And Planned TAE Merger And Truth Social Spin Off",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/a-look-at-trump-media-technology-group-djt-valuation-after-d",
+            "time_published": "20260306T195223",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) is under scrutiny after reporting significant losses of US$712.06 million on US$3.68 million in sales for 2025, alongside plans for a merger with TAE Technologies and a Truth Social spin-off. Despite these challenges and recent share price declines, DJT trades at a premium Price-to-Book ratio of 1.8x compared to peers. A discounted cash flow model suggests the stock may be overvalued, flagging potential risks related to the planned merger and spin-off.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.903093"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.835691"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.837752"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.736836"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.616904"
+                }
+            ],
+            "overall_sentiment_score": -0.147894,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.417838",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "WBD",
+                    "relevance_score": "0.602861",
+                    "ticker_sentiment_score": "0.149312",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "A Look At Trump Media & Technology Group (DJT) Valuation After Deepening Losses And Planned TAE Merger And Truth Social Spin Off",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/a-look-at-trump-media-technology-group-djt-valuation-after-d/amp",
+            "time_published": "20260306T185300",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) is under scrutiny after reporting significant losses of US$712.06 million on US$3.68 million in sales for 2025, alongside plans for a merger with TAE Technologies and a Truth Social spin-off. Despite these challenges and recent stock declines, its price-to-book ratio of 1.8x suggests it's overvalued compared to industry peers, which trade at 0.8x, implying that investors are still paying a premium. Discounted Cash Flow models further indicate an overvaluation, estimating a fair value of US$1.75 per share against a market price of US$10.74.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.945743"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.829339"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.726849"
+                }
+            ],
+            "overall_sentiment_score": -0.400803,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.410896",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "How Fusion Pivot and Truth Social Spin-Off Plans May Reshape Trump Media & Technology Group (DJT) Investors",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/how-fusion-pivot-and-truth-social-spin-off-plans-may-reshape",
+            "time_published": "20260304T175246",
+            "authors": [
+                "Simply Wall St",
+                "Sasha Jovanovic"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) reported significant losses for 2025 and is exploring a complex restructuring that involves a potential spin-off of its Truth Social platform after a merger with fusion firm TAE Technologies. This strategic pivot aims to shift the company's focus from a loss-making social media app to two more focused, albeit risky, entities with a significant venture into advanced energy. The article also highlights varying analyst perspectives on the company's valuation, underscoring the uncertainty surrounding its future.",
+            "banner_image": "https://images.ctfassets.net/n07nr2koi959/2zXqBK9eFqVJCGTQWhQWFX/c3400470ed0819d8056c9b1de6e897a0/Sasha_Jovanovic_-_Equity_Analyst.jpg",
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.909544"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.804465"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.808139"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.728478"
+                }
+            ],
+            "overall_sentiment_score": -0.169512,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.255882",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NFLX",
+                    "relevance_score": "0.582430",
+                    "ticker_sentiment_score": "-0.125055",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WBD",
+                    "relevance_score": "0.559242",
+                    "ticker_sentiment_score": "-0.108007",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media (DJT) Stock Is Sliding Tuesday: What's Driving The Action?",
+            "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51013562/trump-media-djt-stock-is-sliding-tuesday-whats-driving-the-action",
+            "time_published": "20260303T175211",
+            "authors": [
+                "Henry Khederian"
+            ],
+            "summary": "Trump Media & Technology Group Corp (DJT) shares were down on Tuesday, influenced by escalating Middle East geopolitical risks and the company's recent earnings report showing a significant net loss, despite positive operating cash flow and substantial financial assets. The stock has been in a downtrend over the past year, failing to recover previous levels, and the company is also considering a spin-off of its Truth Social platform.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2026/03/03/Donald-Trump--Former-President-Of-The-Un_0.jpeg?quality=85&auto=webp&width=850",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.903846"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.817673"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.727494"
+                }
+            ],
+            "overall_sentiment_score": -0.380285,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.427131",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media Explores Truth Social Spinoff in $6 Billion TAE Deal",
+            "url": "https://financefeeds.com/trump-media-explores-truth-social-spinoff-in-6-billion-tae-deal/",
+            "time_published": "20260302T145233",
+            "authors": [
+                "Abdelaziz Fathi"
+            ],
+            "summary": "Trump Media & Technology Group is considering spinning off its social media platform, Truth Social, into a separate public company after its merger with energy fusion startup TAE Technologies. This move aims to allow independent valuation of Truth Social, separating it from Trump Media's ventures in crypto and energy, which include a Bitcoin treasury and proposed crypto ETFs. The restructuring would potentially provide Trump Media with greater flexibility to pursue capital-intensive initiatives and isolate earnings volatility from its diverse business lines, following a significant net loss in 2025 largely due to crypto asset declines.",
+            "banner_image": "https://cdn-iledkkd.nitrocdn.com/JgVqWxjBXAxXZqxnJHbtcSOOAHYjFqOB/assets/images/optimized/rev-5d1006f/financefeeds.com/wp-content/uploads/2025/05/trump-truth-social.jpeg",
+            "source": "FinanceFeeds",
+            "category_within_source": "General",
+            "source_domain": "FinanceFeeds",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.921421"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.831377"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.735420"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.619128"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.615587"
+                }
+            ],
+            "overall_sentiment_score": 0.144863,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.106472",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media considers spinning off Truth Social into public company",
+            "url": "https://www.detroitnews.com/story/business/2026/02/27/trump-media-considers-spinning-off-truth-social/88904522007/",
+            "time_published": "20260228T165233",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Trump Media & Technology Group (TMTG) is exploring the possibility of spinning off its social media platform, Truth Social, into a separate publicly traded company. This move would distinguish its social media and digital assets from its recently announced fusion energy venture, creating two distinct public businesses. This comes as TMTG aims to broaden its focus beyond Truth Social and capitalize on investor interest in emerging energy technologies.",
+            "banner_image": "https://www.detroitnews.com/gciaf/prod/p?a=pageview&p=PDTN-TEALIUM-TANGENT&m=web&k=f14ebdd6-0569-4c64-af73-99937bc06379&s=noscript",
+            "source": "The Detroit News",
+            "category_within_source": "General",
+            "source_domain": "The Detroit News",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.922735"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.855876"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.794360"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.693707"
+                }
+            ],
+            "overall_sentiment_score": 0.127081,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.141272",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOGL",
+                    "relevance_score": "0.630564",
+                    "ticker_sentiment_score": "0.132452",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CVX",
+                    "relevance_score": "0.612976",
+                    "ticker_sentiment_score": "0.119030",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media & Technology Group in talks to spin off Truth Social",
+            "url": "https://www.axios.com/2026/02/27/truth-social-spin-off",
+            "time_published": "20260227T195243",
+            "authors": [
+                "Christine Wang"
+            ],
+            "summary": "Trump Media & Technology Group (TMTG) is reportedly in discussions to spin off Truth Social into a new publicly traded company. This move would occur after its merger with nuclear fusion startup TAE Technologies. The plan aims to create two distinct companies, separating TMTG's social media and other ventures from the combined TMTG-TAE entity, which would focus on nuclear technology.",
+            "banner_image": "https://images.axios.com/prO2mHzXDGnO2M0v3RWoY6YjXuo=/1920x1080/smart/2022/08/29/184630-1661798790485.jpg?w=3840",
+            "source": "Axios",
+            "category_within_source": "General",
+            "source_domain": "Axios",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.835549"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.714662"
+                }
+            ],
+            "overall_sentiment_score": 0.14047,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.145840",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media’s Stock Price Is Falling Even Faster Than His Poll Numbers",
+            "url": "https://www.motherjones.com/politics/2026/02/trump-medias-stock-price-truth-social-bitcoin/",
+            "time_published": "20260227T195243",
+            "authors": [
+                "Russ Choma"
+            ],
+            "summary": "Trump Media and Technology Group is reportedly considering spinning off its Truth Social platform into a separate company due to years of financial struggles. The company, founded by Donald Trump in 2021, has failed to achieve its initial ambitious goals and has shifted strategies, including stockpiling Bitcoin, leading to significant losses. Its stock price has plummeted, and the Truth Social platform itself has a very small active user base, largely relying on Trump's own posts.",
+            "banner_image": "https://www.motherjones.com/wp-content/uploads/2026/02/20260227_trump-stock-loss_2000.jpg?w=990",
+            "source": "Mother Jones",
+            "category_within_source": "General",
+            "source_domain": "Mother Jones",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.948484"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.807938"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.741432"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.608292"
+                }
+            ],
+            "overall_sentiment_score": -0.31096,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.604268",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "NFLX",
+                    "relevance_score": "0.642276",
+                    "ticker_sentiment_score": "-0.140744",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.647742",
+                    "ticker_sentiment_score": "-0.122482",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media Explores Spinning Off Truth Social",
+            "url": "https://www.nytimes.com/2026/02/27/business/trump-media-truth-social-spin-off.html",
+            "time_published": "20260227T185244",
+            "authors": [
+                "Stacy Cowley",
+                "Matthew Goldstein"
+            ],
+            "summary": "Trump Media & Technology Group is considering spinning off its money-losing social media platform, Truth Social, into a separate publicly traded shell company. This move would involve merging Truth Social with a special purpose acquisition company (SPAC), Texas Ventures Acquisition III, despite Trump Media's previous announcement of a merger with fusion power company TAE Technologies. The spinoff aims to create shareholder value by separating the distinct strategies of both entities.",
+            "banner_image": "https://static01.nyt.com/images/2026/02/27/multimedia/27Biz-TRUTHSOCIAL-SPINOFF-bwhc/27Biz-TRUTHSOCIAL-SPINOFF-bwhc-articleLarge.jpg?quality=75&auto=webp&disable=upscale",
+            "source": "The New York Times",
+            "category_within_source": "General",
+            "source_domain": "The New York Times",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.919516"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.849318"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.611788"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.604456"
+                }
+            ],
+            "overall_sentiment_score": -0.216629,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.248401",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media considers spinning off Truth Social into public company, reports wider annual loss",
+            "url": "https://www.reuters.com/business/truth-social-parent-explores-spinning-off-social-media-platform-2026-02-27/",
+            "time_published": "20260227T185243",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Trump Media & Technology Group (TMTG) is reportedly considering spinning off its social media platform, Truth Social, into a separate publicly traded company. This move would create two distinct publicly traded entities: one for social media and digital assets, and another focusing on fusion energy through its recent merger with TAE Technologies. The company reported a wider net loss of $712.3 million in 2025, up from $400.9 million in 2024, despite an increase in financial assets.",
+            "banner_image": "https://www.reuters.com/resizer/v2/ABOCI27PYBNANKTD46BZCGXVS4.jpg?auth=7ced0fcf739ef33afb502a69cd839744da3c58ac20cbf40aaced854900295230&width=1920&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928679"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.811662"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.716146"
+                },
+                {
+                    "topic": "energy_transportation",
+                    "relevance_score": "0.641867"
+                }
+            ],
+            "overall_sentiment_score": 0.01335,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "0.333689",
+                    "ticker_sentiment_score": "0.034130",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump's social media company weighs Truth Social spinoff",
+            "url": "https://www.politico.com/news/2026/02/27/trumps-social-media-company-weighs-truth-social-spin-off-00803861",
+            "time_published": "20260227T155244",
+            "authors": [
+                "Declan Harty"
+            ],
+            "summary": "Trump Media & Technology Group is considering spinning off Truth Social into a new publicly traded company. This potential move aims to transform the beleaguered business, which has struggled financially despite efforts to diversify. The spinoff would occur after Trump Media's $6 billion merger with nuclear fusion company TAE Technologies and would involve the new Truth Social entity combining with a blank-check company.",
+            "banner_image": "https://www.politico.com/dims4/default/resize/630/quality/90/format/webp?url=https%3A%2F%2Fstatic.politico.com%2Fc6%2Fab%2F6db25f0848fd806bad817633b9f8%2Ftrump-media-earnings-54821.jpg",
+            "source": "Politico",
+            "category_within_source": "General",
+            "source_domain": "Politico",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.907768"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.835639"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.717204"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.732252"
+                }
+            ],
+            "overall_sentiment_score": -0.247108,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.248384",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media in talks to spin off Truth Social from DJT into independent stock",
+            "url": "https://www.cnbc.com/2026/02/27/truth-social-spin-off-trump-media-djt.html",
+            "time_published": "20260227T151237",
+            "authors": [
+                "Alex Harring"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) announced it is exploring a spin-off of its Truth Social platform into a separate, publicly traded company. This move would occur after its merger with TAE Technologies closes and aims to bring more public market attention to Truth Social. Shares of Trump Media rose on the news, as the company seeks to counter what it views as an \"assault\" on free speech by large technology firms.",
+            "banner_image": "https://image.cnbcfm.com/api/v1/image/108173451-1752770193821-IMG_8083.jpg?v=1752770230&w=60&h=60&ffmt=webp",
+            "source": "CNBC",
+            "category_within_source": "General",
+            "source_domain": "CNBC",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.906593"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.721164"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.621487"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.636328"
+                }
+            ],
+            "overall_sentiment_score": 0.279295,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.287799",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media Explores Truth Social Spin-Off",
+            "url": "https://www.benzinga.com/markets/equities/26/02/50927621/trump-media-explores-truth-social-spin-off",
+            "time_published": "20260227T145237",
+            "authors": [
+                "Nabaparna Bhattacharya"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) is considering spinning off assets, including Truth Social, into a new publicly-traded entity to create distinct strategies for the resulting companies. This comes amidst ongoing discussions involving TAE Technologies and Texas Ventures Acquisition III Corp (TVA). The company is set to report earnings on March 10, 2026, with current technical analysis indicating short-term weakness for the stock.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2026/02/27/Konskie--Poland---February-27--2025-Trum.jpeg?quality=85&auto=webp&width=850",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "Benzinga",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.905477"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.934980"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.831256"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.616775"
+                }
+            ],
+            "overall_sentiment_score": 0.135833,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.130297",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media in Talks to Spin Off Truth Social",
+            "url": "https://www.wsj.com/business/media/trump-media-in-talks-to-spin-off-truth-social-bed15ab4?gaa_at=eafs&gaa_n=AWEtsqcN4XlLXR9DnalTmOj6uXHPi4y6yyG2a3AEBPeYnFlEj2rqdGKUw_CA&gaa_ts=69a1c148&gaa_sig=8YAW5bQ_rJr9cJTmKyJSXHKQ8pgyTz0LapsN94Ce88ytDBBLmfnE1h5f2csWJ0dtW8JKJmA_tBV78n-yTstXQg%3D%3D",
+            "time_published": "20260227T145237",
+            "authors": [
+                "Connor Hart"
+            ],
+            "summary": "Trump Media & Technology Group is reportedly in discussions to spin off Truth Social and other businesses into a new publicly traded company. This move comes after the close of its previously announced merger with TAE Technologies. If the transaction proceeds, shares of the new company would be distributed to Trump Media shareholders before the TAE merger is finalized.",
+            "banner_image": "https://images.wsj.net/im-83251300?width=700&height=466",
+            "source": "WSJ",
+            "category_within_source": "General",
+            "source_domain": "WSJ",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.925030"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.806897"
+                }
+            ],
+            "overall_sentiment_score": 0.124267,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.103912",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Media & Technology Group (DJT) Valuation Check As Algorithmic Misconduct Allegations Draw Regulatory Scrutiny",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/trump-media-technology-group-djt-valuation-check-as-algorith",
+            "time_published": "20260227T135237",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Trump Media & Technology Group (DJT) is under regulatory scrutiny following allegations of algorithmic misconduct by trading firms, impacting its stock and cryptocurrency markets. Despite recent share price fluctuations, the company has seen a significant decline over the past year, trading at a Price-to-Book ratio of 1.3x, which is above industry and peer averages, despite modest revenue and ongoing losses. The article suggests DJT's valuation reflects future potential rather than current earnings, but cautions investors to also consider legal and regulatory risks.",
+            "banner_image": null,
+            "source": "Simply Wall St",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall St",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.946246"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.849106"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.710868"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.634500"
+                }
+            ],
+            "overall_sentiment_score": -0.392425,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.402695",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Truth Social may be spun off into its own publicly traded company",
+            "url": "https://www.stocktitan.net/news/DJT/trump-media-technology-group-tae-technologies-and-texas-ventures-0glcuiqb9yo7.html",
+            "time_published": "20260227T135237",
+            "authors": [],
+            "summary": "Trump Media & Technology Group (DJT), TAE Technologies, and Texas Ventures Acquisition III are discussing a potential spin-off of Truth Social into a new publicly traded company, \"SpinCo\", after the pending TMTG-TAE merger. Under this plan, SpinCo shares would be distributed to TMTG shareholders before the merger closes, and SpinCo would then merge with Texas Ventures III. The remaining TMTG would retain TAE businesses and certain TMTG assets, aiming to create distinct pure-play companies designed to enhance shareholder value.",
+            "banner_image": "https://ml.globenewswire.com/media/MmUwNzQ0MTctOGI1Yy00NmQ1LTkyMDctNTkzOGY2NGJhM2VlLTEyMzY3NjEtMjAyNi0wMi0yNy1lbg==/tiny/Trump-Media-Technology-Group.png",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.814942"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.644825"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.639108"
+                }
+            ],
+            "overall_sentiment_score": 0.104008,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.123531",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Truth Social Spinoff — DJT Stock Rises As Trump Media Explores Public Listing Deal For The Platform",
+            "url": "https://stocktwits.com/news-articles/markets/equity/truth-social-spinoff-djt-stock-rises-after-trump-media-discloses-important-details/cZTclYxRITO",
+            "time_published": "20260227T135237",
+            "authors": [
+                "Rounak Jain"
+            ],
+            "summary": "Trump Media & Technology Group Corp. (DJT) is exploring spinning off its social media platform, Truth Social, into a new publicly-traded company. This move comes as Trump Media plans to merge with TAE Technology Inc. and Texas Ventures Acquisition III Corp. Shares of Truth Social would be distributed to existing Trump Media shareholders before the merger with TAE, and the social media platform would then merge with Texas Ventures III.",
+            "banner_image": "https://news.stocktwits-cdn.com/large_Truth_Social_logo_1200_Px_resized_jpg_86883cac04.webp",
+            "source": "Stocktwits",
+            "category_within_source": "General",
+            "source_domain": "Stocktwits",
+            "topics": [
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.920015"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.827695"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.738959"
+                }
+            ],
+            "overall_sentiment_score": 0.001153,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.173383",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "WBD",
+                    "relevance_score": "0.607404",
+                    "ticker_sentiment_score": "-0.177409",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "The Only Place You Won’t Find Trump’s Name – His Own Company’s Office",
+            "url": "https://www.inquisitr.com/the-only-place-you-wont-find-trumps-name-his-own-companys-office",
+            "time_published": "20260224T164200",
+            "authors": [
+                "Tracey Ashlee"
+            ],
+            "summary": "Donald Trump's name is conspicuously absent from the Florida headquarters of his own company, Trump Media & Technology Group, which owns Truth Social. Despite his name prominently displayed on other properties, the company's Sarasota office is an ordinary building with no outward indication of his involvement. This low-profile contrasts sharply with Trump's personal branding, which typically emphasizes his name in large, golden letters.",
+            "banner_image": "https://www.inquisitr.com/wp-content/uploads/2026/02/Donald-Trump-5-1024x576.jpg",
+            "source": "Inquisitr News",
+            "category_within_source": "General",
+            "source_domain": "Inquisitr News",
+            "topics": [
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "0.745244"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.816229"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.619863"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.641415"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.705052"
+                }
+            ],
+            "overall_sentiment_score": 0.04141,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "0.302240",
+                    "ticker_sentiment_score": "0.005561",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Why Trump Media (DJT) Is Down 9.3% After Bearish Trading Signals And Mixed Insider Activity - And What's Next",
+            "url": "https://simplywall.st/stocks/us/media/nasdaq-djt/trump-media-technology-group/news/why-trump-media-djt-is-down-93-after-bearish-trading-signals",
+            "time_published": "20260224T144341",
+            "authors": [
+                "Simply Wall St"
+            ],
+            "summary": "Trump Media & Technology Group's stock (DJT) is down 9.3% due to weakening post-merger momentum, bearish trading signals like fading short interest and increasingly negative option positioning, and mixed insider activity. The article suggests that sentiment is fragile, amplifying risks around execution, governance, and persistent losses, especially as the company is a small, loss-making platform aiming to pivot into broader digital and financial services. Investors are advised to consider various viewpoints and detailed analysis given the significant divergence in fair value estimates and ongoing merger complexities.",
+            "banner_image": null,
+            "source": "Simply Wall Street",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall Street",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.912502"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.724242"
+                }
+            ],
+            "overall_sentiment_score": -0.624583,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.641215",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump's name oddly missing from Truth Social office in Florida",
+            "url": "https://www.heraldtribune.com/story/news/local/2026/02/23/trumps-name-nowhere-to-be-found-at-truth-social-office-in-florida/88830624007/",
+            "time_published": "20260223T203854",
+            "authors": [
+                "Chris Anderson"
+            ],
+            "summary": "The article highlights the surprising absence of Donald Trump's name at the Sarasota office of Trump Media, the company that owns Truth Social. Despite his name being prominently displayed on numerous other ventures, it is conspicuously missing from the professional office building. This observation points out a peculiar discrepancy in branding efforts.",
+            "banner_image": null,
+            "source": "Sarasota Herald-Tribune",
+            "category_within_source": "General",
+            "source_domain": "Sarasota Herald-Tribune",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.716036"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.613443"
+                }
+            ],
+            "overall_sentiment_score": -0.176133,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.182440",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "DJT Stock Draws Bearish Retail Buzz On Tariff Turmoil And Supreme Court Ruling",
+            "url": "https://stocktwits.com/news-articles/markets/equity/djt-stock-draws-bearish-retail-buzz-on-tariff-turmoil-and-supreme-court-ruling/cZRtsOBR4yh",
+            "time_published": "20260223T132940",
+            "authors": [
+                "Shivani Kumaresan"
+            ],
+            "summary": "Trump Media & Technology Group Corp. (DJT) stock is experiencing bearish retail sentiment following a Supreme Court ruling that struck down President Trump's previous tariffs and new tariffs imposed by him. The stock traded down in Monday's premarket, with users on Stocktwits expressing frustration and predicting further decline. DJT has seen a decline of over 60% in the past year, amid these tariff disputes and the company's recent merger commitment with nuclear technology company TAE Technologies.",
+            "banner_image": "https://news.stocktwits-cdn.com/Getty_Images_2204154647_jpg_b295df5f6b.webp",
+            "source": "Stocktwits",
+            "category_within_source": "General",
+            "source_domain": "Stocktwits",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.936724"
+                },
+                {
+                    "topic": "economy_fiscal",
+                    "relevance_score": "0.819149"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.744279"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.633699"
+                }
+            ],
+            "overall_sentiment_score": -0.399305,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.426121",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Trump's name oddly missing from Truth Social office in Sarasota",
+            "url": "https://www.heraldtribune.com/story/news/politics/2026/02/23/trumps-name-nowhere-to-be-found-at-truth-social-office-in-sarasota/88287358007/",
+            "time_published": "20260223T090523",
+            "authors": [
+                "Chris Anderson"
+            ],
+            "summary": "An article highlights the peculiar absence of Donald Trump's name at the Sarasota office of Trump Media, the company behind Truth Social. While his name is ubiquitous on various products and properties, the office building itself offers no indication of its famous owner. This contrasts sharply with Trump's usual practice of branding his ventures.",
+            "banner_image": null,
+            "source": "Sarasota Herald-Tribune",
+            "category_within_source": "General",
+            "source_domain": "Sarasota Herald-Tribune",
+            "topics": [
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.811279"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.603762"
+                }
+            ],
+            "overall_sentiment_score": 0.046622,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.036080",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "How Trump Media collapsed",
+            "url": "https://popular.info/p/how-trump-media-collapsed",
+            "time_published": "20260219T115729",
+            "authors": [
+                "Judd Legum"
+            ],
+            "summary": "Trump Media & Technology Group's stock (DJT) has collapsed since its peak in March 2024, trading below $10 per share, despite President Trump's extensive promotion of its Truth Social platform. The company reported poor fundamentals with low revenue and significant losses. TMTG's attempts to diversify into Bitcoin, \"America First\" investment products, a Crypto.com partnership, and even a nuclear fusion company have largely resulted in financial setbacks and unrealized losses.",
+            "banner_image": "https://substackcdn.com/image/fetch/$s_!VPqD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55d177df-9e57-4953-90c5-18521829f33a_1024x683.jpeg",
+            "source": "Popular Information | Judd Legum",
+            "category_within_source": "General",
+            "source_domain": "Popular Information | Judd Legum",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.910887"
+                },
+                {
+                    "topic": "ipo",
+                    "relevance_score": "0.820991"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.922331"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.840006"
+                },
+                {
+                    "topic": "blockchain",
+                    "relevance_score": "0.702701"
+                }
+            ],
+            "overall_sentiment_score": -0.771732,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.793749",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "DJT Stock Is Trading Near Record Lows. Why Trump Media Has Cratered.",
+            "url": "https://www.barrons.com/articles/djt-stock-lows-trump-media-truth-social-48a6a355?gaa_at=eafs&gaa_n=AWEtsqcggqVl-t5y9MCm87NKSKtELy-hxRYlB6vy7_V1tcHN6ujRDsUHmtva&gaa_ts=69967128&gaa_sig=hAkCYgFhskyGpFhFH-ppWi2E_uVNUwlxo6Rew4JDx3R24bIVe51i1dE4eZ2Vv3rThbqk1JKMVrrg75crsVN1zQ%3D%3D",
+            "time_published": "20260218T215740",
+            "authors": [
+                "Alex Kozul-Wright"
+            ],
+            "summary": "Trump Media & Technology Group stock (DJT) experienced a slight rise on Wednesday after hitting a record low in the previous trading session. The article discusses the reasons behind the significant drop in the company's stock price.",
+            "banner_image": "https://images.barrons.com/im-55999649?width=700&height=466",
+            "source": "Barron's",
+            "category_within_source": "General",
+            "source_domain": "Barron's",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.925866"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.746769"
+                }
+            ],
+            "overall_sentiment_score": -0.437965,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DJT",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.402179",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        }
+    ]
+}

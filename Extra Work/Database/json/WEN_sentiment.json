@@ -1,0 +1,1820 @@
+{
+    "items": "50",
+    "sentiment_score_definition": "x <= -0.35: Bearish; -0.35 < x <= -0.15: Somewhat-Bearish; -0.15 < x < 0.15: Neutral; 0.15 <= x < 0.35: Somewhat_Bullish; x >= 0.35: Bullish",
+    "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
+    "feed": [
+        {
+            "title": "Wendy's is Giving Away Free Fries and Frosty on Tuesday, April 7 Thanks to One Iconic Slam Dunk",
+            "url": "https://www.irwendys.com/news/news-details/2026/Wendys-is-Giving-Away-Free-Fries-and-Frosty-on-Tuesday-April-7-Thanks-to-One-Iconic-Slam-Dunk/default.aspx",
+            "time_published": "20260407T031034",
+            "authors": [],
+            "summary": "Wendy's announced a \"Free Dunks for America\" promotion, offering a free Small Hot & Crispy Fry paired with a Small Chocolate or Vanilla Frosty Classic on Tuesday, April 7, 2026. This offer is available in-restaurant at participating U.S. locations, with no purchase necessary, to celebrate an iconic slam dunk during the NCAA Division I Men's Basketball National Championship Game. The promotion serves as part of Wendy's role as the Official Dunks partner of NCAA March Madness.",
+            "banner_image": "https://mma.prnewswire.com/media/2950918/Wendy_s_Dunks_for_America_Offer.jpg",
+            "source": "The Wendy's Company - Investor Relations",
+            "category_within_source": "General",
+            "source_domain": "The Wendy's Company - Investor Relations",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.930749"
+                }
+            ],
+            "overall_sentiment_score": 0.410336,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.406842",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Wendy’s Crosses Streams with Ghostbusters for Limited-Time Slimer Frosty",
+            "url": "https://ghostbustersnews.com/2026/04/01/wendys-crosses-streams-with-ghostbusters-for-limited-time-slimer-frosty/",
+            "time_published": "20260402T063959",
+            "authors": [
+                "Jason Fitzsimmons"
+            ],
+            "summary": "Wendy's announced a limited-time \"Slimer Frosty\" in collaboration with Ghostbusters, featuring an orange-tangerine flavored ectoplasmic green sauce in their vanilla Frosty base, served in Ghostbusters-themed cups. The promotion was initially presented as a real product to celebrate the 42nd anniversary of Ghostbusters. However, the article later reveals it to be an April Fools' Day gag, disappointing fans who would have liked to try the unique dessert.",
+            "banner_image": "https://ghostbustersnews.com/wp-content/uploads/2026/03/wendys_slimer_frozty_banner-1000x563.webp",
+            "source": "Ghostbusters News",
+            "category_within_source": "General",
+            "source_domain": "Ghostbusters News",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "1.000000"
+                }
+            ],
+            "overall_sentiment_score": 0.14704,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.918548",
+                    "ticker_sentiment_score": "0.119787",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Vanguard disaggregates holdings; The Wendy's Co (NASDAQ: WEN) shows 0% stake",
+            "url": "https://www.stocktitan.net/sec-filings/WEN/schedule-13g-a-wendy-s-co-amended-passive-investment-disclosure-6a2b777498a8.html",
+            "time_published": "20260327T181055",
+            "authors": [],
+            "summary": "Vanguard Group has filed an amended Schedule 13G/A for The Wendy's Co (NASDAQ: WEN), reporting 0% beneficial ownership of common stock. This change is due to an internal realignment on January 12, 2026, where Vanguard subsidiaries will now report their holdings separately, as per SEC Release No. 34-39538. Ashley Grim, Head of Global Fund Administration, signed the filing which indicates Vanguard itself no longer directly holds or is deemed to hold these securities.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.921301"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.722262"
+                }
+            ],
+            "overall_sentiment_score": 0.037044,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.025170",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's Takes the Court as the Official Dunks Partner of March Madness®, Introducing a New Tournament Ready Dunks Menu",
+            "url": "https://www.irwendys.com/news/news-details/2026/Wendys-Takes-the-Court-as-the-Official-Dunks-Partner-of-March-Madness-Introducing-a-New-Tournament-Ready-Dunks-Menu/default.aspx",
+            "time_published": "20260316T123930",
+            "authors": [],
+            "summary": "Wendy's is returning as the Official Dunks Partner of NCAA March Madness, introducing a new \"Dunks Menu\" featuring items perfect for dipping, like their iconic Frosty and Fries, Nuggets, and Tendys. Fans can enter the Wendy's Dunkstakes via the app for a chance to win $100,000 cash and other prizes. Additionally, Wendy's will offer a \"Free Dunk for America\" nationwide on April 7 if the first dunk occurs during either the 2026 NCAA Division I Men's or Women's Basketball National Championship Games.",
+            "banner_image": "https://mma.prnewswire.com/media/2934606/The_Wendy_s_Company__Logo.jpg",
+            "source": "The Wendy's Company - Investor Relations",
+            "category_within_source": "General",
+            "source_domain": "The Wendy's Company - Investor Relations",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.832272"
+                }
+            ],
+            "overall_sentiment_score": 0.451504,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.496034",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's (WEN) Chief People Officer exercises RSUs, withholds shares for taxes",
+            "url": "https://www.stocktitan.net/sec-filings/WEN/form-4-wendy-s-co-insider-trading-activity-a01e3efcee29.html",
+            "time_published": "20260305T070923",
+            "authors": [],
+            "summary": "Wendy's Chief People Officer, Matthew Coley O'Brien, reported exercising 18,598 restricted stock units (RSUs) into common shares on March 1, 2026. A total of 5,690 common shares were subsequently disposed of to cover tax obligations at $7.66 per share. After these transactions, O'Brien directly holds 112,277 common shares and 94,218 restricted stock units.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.909255"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.818356"
+                }
+            ],
+            "overall_sentiment_score": 0.047443,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.031635",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy’s Company (NASDAQ:WEN) Q4 2025 earnings call transcript",
+            "url": "https://www.msn.com/en-us/money/companies/the-wendy-s-company-nasdaq-wen-q4-2025-earnings-call-transcript/ar-AA1WlvJk?ocid=finance-verthp-feeds",
+            "time_published": "20260302T061028",
+            "authors": [],
+            "summary": "This article is a transcript of The Wendy's Company's Q4 2025 earnings call. It provides detailed financial discussions, operational updates, and strategic outlook for the company directly from management's statements during the call.",
+            "banner_image": null,
+            "source": "MSN",
+            "category_within_source": "General",
+            "source_domain": "MSN",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.932349"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.630713"
+                }
+            ],
+            "overall_sentiment_score": 0.010187,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.009000",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy’s Plots Major Expansion in Mexico",
+            "url": "https://www.qsrmagazine.com/news/wendys-plots-major-expansion-mexico/",
+            "time_published": "20260222T141140",
+            "authors": [],
+            "summary": "Wendy's is planning a significant expansion in Mexico, a market where the company believes it should have hundreds of restaurants, building on its 30 years of history and 28 existing locations. The expansion will be supported by a new national marketing campaign, a localized menu, and investments in digital and delivery services to meet consumer demand for high-quality, fresh-made food. Wendy's is actively seeking new franchise partners who share its values and commitment to growth, including initiatives to increase diversity among its franchisees.",
+            "banner_image": "https://www.qsrmagazine.com/wp-content/uploads/2018/04/wendys.jpg",
+            "source": "QSR Magazine",
+            "category_within_source": "General",
+            "source_domain": "QSR Magazine",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.925366"
+                }
+            ],
+            "overall_sentiment_score": 0.893845,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.854834",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "The Iconic Duo Returns: Wendy's Thin Mints Frosty Is Back with All-New Frosty Fusion",
+            "url": "https://www.irwendys.com/news/news-details/2026/The-Iconic-Duo-Returns-Wendys-Thin-Mints-Frosty-Is-Back-with-All-New-Frosty-Fusion/default.aspx",
+            "time_published": "20260220T085538",
+            "authors": [],
+            "summary": "Wendy's is bringing back its popular Thin Mints Frosty Swirl and introducing a new Thin Mints Frosty Fusion for a limited time during Girl Scout Cookie season. These treats combine Wendy's Frosty with Girl Scout Thin Mints cookies and a minty crumble sauce. Additionally, over 3,600 Wendy's locations will host Girl Scout Cookie booths to support troop sales and community engagement.",
+            "banner_image": "https://mma.prnewswire.com/media/2903430/Thin_Mints_Frosty_Fusion_Lifestyle.jpg",
+            "source": "The Wendy's Company - Investor Relations",
+            "category_within_source": "General",
+            "source_domain": "The Wendy's Company - Investor Relations",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.939213"
+                }
+            ],
+            "overall_sentiment_score": 0.505606,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.544005",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Nelson Peltz says he may sell his Wendy's stake, or buy the company",
+            "url": "https://restaurantbusinessonline.com/financing/nelson-peltz-says-he-may-sell-his-wendys-stake-or-buy-company",
+            "time_published": "20260218T173931",
+            "authors": [
+                "Jonathan Maze"
+            ],
+            "summary": "Nelson Peltz, Wendy's largest shareholder and former chairman, is reviewing his investment in the company and considering options including selling his stake, buying more shares, or attempting an outright acquisition of Wendy's. The fast-food chain's stock soared 9% on the news. This comes after Wendy's has experienced significant struggles, including a drop in its stock value, leadership changes, and declining same-store sales.",
+            "banner_image": "https://cdn.informaconnect.com/platform/files/public/2026-02/background/800x1000/Wendy%27s%20prototype%203.jpg?VersionId=TfNlWlqH3KD_KpX5l3HzuMD96Ufjnq48",
+            "source": "Restaurant Business Magazine",
+            "category_within_source": "General",
+            "source_domain": "Restaurant Business Magazine",
+            "topics": [
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.940654"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.805504"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.736824"
+                }
+            ],
+            "overall_sentiment_score": 0.278896,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.281892",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AQR Capital discloses 6.15% Wendy's Co (WEN) stake in Schedule 13G",
+            "url": "https://www.stocktitan.net/sec-filings/WEN/schedule-13g-wendy-s-co-passive-investment-disclosure-5-189acc5a0fde.html",
+            "time_published": "20260214T173605",
+            "authors": [],
+            "summary": "AQR Capital Management, LLC and AQR Capital Management Holdings, LLC have reported a passive 6.15% ownership stake in Wendy's Co (WEN) through a Schedule 13G filing. This represents beneficial ownership of 11,705,610 shares of Wendy's common stock as of December 31, 2025. The filing explicitly states that the shares were acquired and are held in the ordinary course of business and not for the purpose of changing or influencing the control of Wendy's Co, with shared voting and dispositive power over the entire holding.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.838436"
+                }
+            ],
+            "overall_sentiment_score": 0.009689,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.313778",
+                    "ticker_sentiment_score": "0.017163",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "WENDY'S CO Q4 2025 Earnings Preview: Recent $WEN Insider Trading, Hedge Fund Activity, and More",
+            "url": "https://www.quiverquant.com/news/WENDY%27S+CO+Q4+2025+Earnings+Preview%3A+Recent+%24WEN+Insider+Trading%2C+Hedge+Fund+Activity%2C+and+More",
+            "time_published": "20260213T090600",
+            "authors": [
+                "Quiver EarningsTracker"
+            ],
+            "summary": "This article provides a preview of Wendy's Co's (WEN) Q4 2025 earnings, expected on February 13th, with analysts projecting $541.2M in revenue and $0.15 EPS. It details recent insider stock purchases, significant movements in hedge fund holdings, and a summary of current analyst ratings and price targets, which present a mixed outlook for the stock.",
+            "banner_image": "https://www.quiverquant.com/images/wen_rect_new.png",
+            "source": "Quiver Quantitative",
+            "category_within_source": "General",
+            "source_domain": "Quiver Quantitative",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.901367"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.829152"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.717206"
+                }
+            ],
+            "overall_sentiment_score": -0.128695,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.116186",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy's Company to Report Fourth Quarter and Full Year 2025 Results on February 13",
+            "url": "https://www.easternprogress.com/the-wendys-company-to-report-fourth-quarter-and-full-year-2025-results-on-february-13/article_68fbfa38-5dd9-53d0-add3-633fa871e480.html",
+            "time_published": "20260204T192938",
+            "authors": [
+                "The Wendy’s Company"
+            ],
+            "summary": "The Wendy's Company (Nasdaq: WEN) announced it will release its fourth quarter and full year 2025 financial results and its 2026 financial outlook before the market opens on Friday, February 13, 2026. A conference call and simultaneous webcast will be held at 8:30 a.m. ET on the same day, accessible via the Company's Investor Relations website. The company will also provide related presentation materials on its investor relations website.",
+            "banner_image": "https://bloximages.newyork1.vip.townnews.com/easternprogress.com/content/tncms/assets/v3/editorial/8/58/858a484a-dc56-5ddb-b74b-30fcc1f6b038/687ffc6f6052c.image.jpg?resize=400%2C366",
+            "source": "Eastern Progress",
+            "category_within_source": "General",
+            "source_domain": "Eastern Progress",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.909393"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.715760"
+                }
+            ],
+            "overall_sentiment_score": 0.004606,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.339204",
+                    "ticker_sentiment_score": "0.030107",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy's Company is Recruiting Franchisees to Accelerate Growth in Tijuana, Mexico",
+            "url": "https://finance.yahoo.com/news/wendys-company-recruiting-franchisees-accelerate-142400696.html",
+            "time_published": "20260129T140153",
+            "authors": [],
+            "summary": "The Wendy's Company is actively seeking experienced franchise partners to expand its presence in Tijuana and the broader Baja California region of Mexico. With over 40 restaurants already in Mexico, the brand views the country as a high-potential growth market for its international expansion. Wendy's plans to host a franchise recruiting event in San Diego, CA, on February 10, to engage with prospective franchisees interested in developing new restaurants in the region.",
+            "banner_image": null,
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.826706"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.648712"
+                }
+            ],
+            "overall_sentiment_score": 0.489695,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.474187",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy's Company to Report Fourth Quarter and Full Year 2025 Results on February 13",
+            "url": "https://finance.yahoo.com/news/wendys-company-report-fourth-quarter-213000533.html",
+            "time_published": "20260116T220112",
+            "authors": [],
+            "summary": "The Wendy's Company will report its fourth quarter and full year 2025 financial results and provide its 2026 financial outlook on Friday, February 13, before the market opens. The company will host a conference call and webcast at 8:30 a.m. ET to discuss the results, with related presentation materials available on its Investor Relations website.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/ALYdKSOowvmuMEePMtaoBg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTExODtoPTQ4/https://s.yimg.com/os/creatr-uploaded-images/2021-02/fdc494d0-7160-11eb-bdff-bdf03c7194b2",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.809737"
+                }
+            ],
+            "overall_sentiment_score": 0.033644,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.004662",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy’s | History, Founder, & Facts | Britannica Money",
+            "url": "https://www.britannica.com/money/Wendys",
+            "time_published": "20260112T132723",
+            "authors": [
+                "Adam Augustyn"
+            ],
+            "summary": "This article provides a brief history of Wendy's, the third-largest hamburger chain in the United States. Founded by Dave Thomas in 1969, the company is known for its distinctive square patties, the Frosty, and its founder's popular advertising campaigns. The article also touches on Wendy's corporate structure and charitable efforts.",
+            "banner_image": null,
+            "source": "Encyclopedia Britannica",
+            "category_within_source": "General",
+            "source_domain": "Encyclopedia Britannica",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.800924"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.808976"
+                },
+                {
+                    "topic": "mergers_and_acquisitions",
+                    "relevance_score": "0.716505"
+                }
+            ],
+            "overall_sentiment_score": 0.115033,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.930268",
+                    "ticker_sentiment_score": "0.117948",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MCD",
+                    "relevance_score": "0.600452",
+                    "ticker_sentiment_score": "0.101141",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy’s subsidiaries plan $400 million securitized note offering for debt repayment",
+            "url": "https://www.investing.com/news/sec-filings/wendys-subsidiaries-plan-400-million-securitized-note-offering-for-debt-repayment-93CH-4351363",
+            "time_published": "20251112T084700",
+            "authors": [
+                "Investing.com"
+            ],
+            "summary": "Wendy's Co. subsidiaries announced a plan to issue $400 million in new fixed-rate senior secured notes to repay outstanding Series 2019-1 notes and 7.00% Debentures due December 15, 2025. The offering proceeds may also fund growth, return capital to shareholders, or for general corporate purposes. The completion of this transaction is subject to market conditions.",
+            "banner_image": "https://i-invdn-com.investing.com/news/news_headline_rolled_69x52._800x533_L_1419494221.jpg",
+            "source": "Investing.com",
+            "category_within_source": "General",
+            "source_domain": "Investing.com",
+            "topics": [
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.933478"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.807989"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.702775"
+                }
+            ],
+            "overall_sentiment_score": 0.140282,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.963001",
+                    "ticker_sentiment_score": "0.131493",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's looks to close hundreds of restaurants. Will San Antonio be impacted?",
+            "url": "https://www.mysanantonio.com/food/article/wendys-closures-san-antonio-21151852.php",
+            "time_published": "20251110T005831",
+            "authors": [
+                "Polly Anna Rocha"
+            ],
+            "summary": "Wendy's interim CEO Ken Cook announced that \"a mid-single digit percentage\" of the brand's U.S. restaurants, potentially 200 to 350 locations, could close in the coming months as part of an effort to optimize business and consolidate reach in certain markets. While specific stores marked for closure were not named, two San Antonio locations have already closed recently. The company is evaluating underperforming restaurants with its franchisees, and the closures are expected to take effect later this year and into early 2026.",
+            "banner_image": "https://cdn-channels-pixel.ex.co/events/0012000001fxZm9AAE?integrationType=DEFAULT&template=design%2Farticle%2Fplatypus_two_column.tpl",
+            "source": "MySA",
+            "category_within_source": "General",
+            "source_domain": "MySA",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.904791"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.810231"
+                }
+            ],
+            "overall_sentiment_score": -0.398196,
+            "overall_sentiment_label": "Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.376789",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's Seeking To Revitalize Brand, Keep Up With Competition: Here's How",
+            "url": "https://www.aol.com/news/wendys-seeking-revitalize-brand-keep-171647538.html",
+            "time_published": "20251019T091104",
+            "authors": [
+                "Chris Spiker"
+            ],
+            "summary": "Wendy's has launched \"Project Fresh,\" a comprehensive plan to revitalize its brand, improve operations, and boost profitability in the US. The initiative involves re-evaluating restaurant operations, updating schedules, and redirecting $20 million from developmental programs to technology, training, and marketing to enhance the customer experience and drive growth. The company is also bringing in former Taco Bell and Yum! Brands CEO Greg Creed to improve marketing and aims to hire a permanent CEO by the end of 2025.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/SiuvlwUihzpRSMV8ceQM_A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04MzA-/https://media.zenfs.com/en/aol_daily_voice_468/5ab0b44dae8855f0a5476a913fbd42711",
+            "source": "AOL.com",
+            "category_within_source": "General",
+            "source_domain": "AOL.com",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.918521"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.829319"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.633769"
+                }
+            ],
+            "overall_sentiment_score": 0.028795,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.315131",
+                    "ticker_sentiment_score": "0.002550",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Concurrent Investment Advisors LLC Boosts Stake in The Wendy's Company $WEN - MarketBeat",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-concurrent-investment-advisors-llc-boosts-stake-in-the-wendys-company-wen-2025-10-16/",
+            "time_published": "20251016T075515",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Concurrent Investment Advisors LLC significantly increased its stake in The Wendy's Company (NASDAQ:WEN) by 255.8% in the second quarter, bringing its total holdings to 96,916 shares valued at $1.107 million. Other institutional investors also adjusted their positions, and hedge funds collectively own 85.96% of the company's stock. Wall Street analysts have issued a range of ratings and price targets, with a consensus \"Hold\" rating and an average price target of $12.43.",
+            "banner_image": "https://www.marketbeat.com/logos/wendys-co-logo-1200x675.jpg",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.914117"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.829995"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.630724"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.424061"
+                }
+            ],
+            "overall_sentiment_score": 0.002839,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.327621",
+                    "ticker_sentiment_score": "0.015910",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy's Company $WEN Shares Purchased by Janney Montgomery Scott LLC",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-the-wendys-company-wen-shares-purchased-by-janney-montgomery-scott-llc-2025-10-15/",
+            "time_published": "20251015T071910",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Janney Montgomery Scott LLC increased its stake in The Wendy's Company (NASDAQ:WEN) by 82.3% in the second quarter. Other institutional investors also adjusted their holdings. The article further reviews analyst ratings, Wendy's financial performance including stock price, earnings, and dividend, and provides a company profile.",
+            "banner_image": "https://www.marketbeat.com/logos/wendys-co-logo-1200x675.jpg",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.928868"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.839663"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.620869"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.541011"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.446664"
+                }
+            ],
+            "overall_sentiment_score": 0.020095,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.324270",
+                    "ticker_sentiment_score": "0.015484",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy's Co. Stock Plummets to New 52-Week Low at $8.56 - Markets Mojo",
+            "url": "https://www.marketsmojo.com/news/stocks-in-action/the-wendys-co-stock-plummets-to-new-52-week-low-at-856-3620144",
+            "time_published": "20251014T205744",
+            "authors": [],
+            "summary": "The Wendy's Co. stock has fallen to a new 52-week low of $8.56, representing a significant 47.13% decline over the past year. The company, operating in the Leisure Services industry, has a market capitalization of $4,428 million, a P/E ratio of 26.00, and a high debt-to-equity ratio of 21.07. Despite a dividend yield of 3.69% and robust operating cash flow, its stock performance lags behind the S&P 500.",
+            "banner_image": "https://i.marketsmojo.com/newsimg/2025/10/TheWendysCo_priceRelatedfactors_3620144.png",
+            "source": "Markets Mojo",
+            "category_within_source": "General",
+            "source_domain": "Markets Mojo",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.926475"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.804900"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.448353"
+                }
+            ],
+            "overall_sentiment_score": 0.040753,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.313385",
+                    "ticker_sentiment_score": "0.032731",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's celebrating Goodyear Blimp's 100th birthday with free Frostys",
+            "url": "https://www.aol.com/wendys-celebrating-goodyear-blimps-100th-233906735.html",
+            "time_published": "20251014T014343",
+            "authors": [
+                "Amaris Encinas"
+            ],
+            "summary": "Wendy's is offering free Frostys to celebrate the Goodyear Blimp's 100th birthday on June 3. Customers can redeem the offer by purchasing any menu item through the Wendy's app before 12:01 a.m. local time on June 4. The fast-food chain also recently introduced new Frosty Swirls and Frosty Fusions with various flavors and mix-ins.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/ALxB9.Del6Uzd2qHkq6t1Q--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7hPTEwODA/https://media.zenfs.com/en/usa_today_money_325/f845199fc68128cd95958721fdf48b52",
+            "source": "AOL.com",
+            "category_within_source": "General",
+            "source_domain": "AOL.com",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.942627"
+                }
+            ],
+            "overall_sentiment_score": 0.039968,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.321447",
+                    "ticker_sentiment_score": "0.019908",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy’s Company is recruiting new franchisees in Mexico - Nation’s Restaurant News",
+            "url": "https://www.nrn.com/quick-service/the-wendy-s-company-is-recruiting-new-franchisees-in-mexico",
+            "time_published": "20251013T174130",
+            "authors": [],
+            "summary": "The Wendy's Company is actively recruiting new franchisees in Mexico as part of its plan to open over 125 new restaurants across Latin America by 2028. Mexico is a key growth market, with Wendy's planning investments in local marketing, supply chain, and technology to support expansion. The company will host a \"Wendy's Day\" franchise recruiting event in Monterrey on October 23, 2025, targeting experienced franchise partners for new restaurants in key Mexican states.",
+            "banner_image": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/blt8e8c9cac09c99776/68ed417b1876ab743a777c00/Obvio-es-Wendys.png?width=1280&auto=webp&quality=80&format=jpg&disable=upscale",
+            "source": "Nation’s Restaurant News",
+            "category_within_source": "General",
+            "source_domain": "Nation’s Restaurant News",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.948287"
+                }
+            ],
+            "overall_sentiment_score": 0.000377,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.327809",
+                    "ticker_sentiment_score": "0.021498",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy's Co. Stock Plummets to New 52-Week Low at $8.96 - Markets Mojo",
+            "url": "https://www.marketsmojo.com/news/stocks-in-action/the-wendys-co-stock-plummets-to-new-52-week-low-at-896-3608031",
+            "time_published": "20251012T201031",
+            "authors": [],
+            "summary": "The Wendy's Co. stock has fallen to a new 52-week low of $8.96, representing a 45.24% decline over the past year, significantly underperforming the S&P 500. Despite strong operating cash flow and return on equity, the company faces challenges including a high debt-to-equity ratio and modest long-term operating profit growth. The article highlights both the negative financial aspects and some positive recent results, while noting consistent underperformance against benchmarks.",
+            "banner_image": "https://i.marketsmojo.com/newsimg/2025/10/TheWendysCo_priceRelatedfactors_3608031.png",
+            "source": "Markets Mojo",
+            "category_within_source": "General",
+            "source_domain": "Markets Mojo",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.916523"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.620172"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.404069"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.330516"
+                }
+            ],
+            "overall_sentiment_score": 0.023177,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.303786",
+                    "ticker_sentiment_score": "0.039528",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy's Company to Report Third Quarter 2025 Results on November 7",
+            "url": "https://finance.yahoo.com/news/wendys-company-report-third-quarter-160000912.html",
+            "time_published": "20251008T213116",
+            "authors": [],
+            "summary": "The Wendy's Company (WEN) announced it will release its third-quarter 2025 financial results on Friday, November 7, before the market opens. Following the release, the company will host a conference call and simultaneous webcast at 8:30 a.m. ET to discuss the results, with related presentation materials available on its Investor Relations website.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/ALYdKSOowvmuMEePMtaoBg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTExODtoPTQ4/https://s.yimg.com/os/creatr-uploaded-images/2021-02/fdc494d0-7160-11eb-bdff-bdf03c7194b2",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.832309"
+                }
+            ],
+            "overall_sentiment_score": 0.040234,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.031138",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Q3 2025 Results: Wendy's to Report on Nov. 7 with Conference Call and Webcast",
+            "url": "https://www.stocktitan.net/news/WEN/the-wendy-s-company-to-report-third-quarter-2025-results-on-november-5juw5vey744r.html",
+            "time_published": "20251008T172419",
+            "authors": [],
+            "summary": "The Wendy's Company (Nasdaq: WEN) announced it will release its third quarter 2025 financial results before the market opens on Friday, November 7, 2025. Following the release, the company will host a conference call and simultaneous webcast at 8:30 a.m. ET to discuss the results. Investors can access presentation materials and the webcast replay on Wendy's Investor Relations website.",
+            "banner_image": "https://mma.prnewswire.com/media/330586/the_wendys_company_logo.jpg",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "1.000000"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.846856"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.701615"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.611365"
+                }
+            ],
+            "overall_sentiment_score": 0.016413,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.332904",
+                    "ticker_sentiment_score": "0.028783",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Gradient Investments LLC Increases Position in The Wendy's Company $WEN",
+            "url": "https://www.marketbeat.com/instant-alerts/filing-gradient-investments-llc-purchases-48736-shares-of-the-wendys-company-wen-2025-09-16/",
+            "time_published": "20250920T183401",
+            "authors": [
+                "MarketBeat"
+            ],
+            "summary": "Gradient Investments LLC has increased its stake in The Wendy's Company by 6.2%, bringing its total holding to 836,626 shares valued at $9.55 million. Despite a 1.7% year-over-year revenue drop to $560.93 million, Wendy's reported earnings of $0.29 per share, surpassing analyst estimates. The company declared a quarterly dividend of $0.14 per share, resulting in an annualized dividend of $0.56 and a 5.8% yield.",
+            "banner_image": "https://www.marketbeat.com/logos/wendys-co-logo-1200x675.jpg",
+            "source": "MarketBeat",
+            "category_within_source": "General",
+            "source_domain": "MarketBeat",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.940632"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.708815"
+                }
+            ],
+            "overall_sentiment_score": 0.2041,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.204952",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Monticello grants Wendy’s project one-year extension",
+            "url": "https://www.hometownsource.com/monticello_times/monticello-grants-wendy-s-project-one-year-extension/article_49da8416-04ff-4788-83fa-4c621b09f599.html",
+            "time_published": "20250918T183402",
+            "authors": [
+                "Lauren Flaum"
+            ],
+            "summary": "The Monticello City Council has approved a one-year extension for a planned Wendy's restaurant, pushing its groundbreaking to spring 2026. HAZA Foods, the franchisee, confirmed its commitment to the project, citing completed plans and ongoing contractor bids. This development will add to the growing retail and dining options in the Union Crossings area of Monticello near Interstate 94.",
+            "banner_image": "https://bloximages.chicago2.vip.townnews.com/hometownsource.com/content/tncms/assets/v3/editorial/5/19/51948fc2-7c23-11ef-9324-57f3136eb2de/66f589ec9735f.image.jpg?resize=1062%2C500",
+            "source": "hometownsource.com",
+            "category_within_source": "General",
+            "source_domain": "hometownsource.com",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.939013"
+                },
+                {
+                    "topic": "real_estate",
+                    "relevance_score": "0.810188"
+                }
+            ],
+            "overall_sentiment_score": 0.124202,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.146748",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TGT",
+                    "relevance_score": "0.603336",
+                    "ticker_sentiment_score": "0.130638",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "HD",
+                    "relevance_score": "0.612954",
+                    "ticker_sentiment_score": "0.145578",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Bear of the Day: The Wendy's Company (WEN)",
+            "url": "https://www.nasdaq.com/articles/bear-day-wendys-company-wen",
+            "time_published": "20250821T040000",
+            "authors": [
+                "Benjamin Rains for Zacks"
+            ],
+            "summary": "The Wendy's Company (WEN) has been designated as the \"Bear of the Day\" due to a significant decline in its stock price and a grim earnings outlook. The company faces challenges including changing consumer habits, increased competition from other restaurant chains, rising commodity prices, and labor costs. WEN's earnings estimates have dropped, and its stock has underperformed both its industry and competitors like McDonald's over the last five years.",
+            "banner_image": null,
+            "source": "Nasdaq",
+            "category_within_source": "General",
+            "source_domain": "Nasdaq",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.949557"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.846696"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.606746"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.735681"
+                }
+            ],
+            "overall_sentiment_score": -0.079218,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.846404",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "MCD",
+                    "relevance_score": "0.704636",
+                    "ticker_sentiment_score": "0.438710",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CMG",
+                    "relevance_score": "0.630501",
+                    "ticker_sentiment_score": "0.212677",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Industry veteran John Li departs The Wendy's Company for Chief Culinary Officer role at Wonder",
+            "url": "https://retailtechinnovationhub.com/home/2025/8/10/industry-veteran-john-li-departs-the-wendys-company-to-take-on-chief-culinary-officer-role-at-wonder",
+            "time_published": "20250811T201248",
+            "authors": [
+                "Staff Writer"
+            ],
+            "summary": "John Li, formerly Global Vice President of Research and Development at The Wendy's Company, has been appointed Chief Culinary Officer at Wonder, a food delivery and technology startup. Wonder's CEO, Tony Hoggett, emphasized Li's expertise in culinary innovation and strategic expansion as key to offering new meals to customers. Wonder, founded by former Walmart executive Marc Lore, aims to revolutionize the food and restaurant space with a \"super app\" and recently secured $600 million in funding, valuing the company at $7 billion.",
+            "banner_image": "https://images.squarespace-cdn.com/content/v1/590eeff5b8a79b2147a783be/242a41ce-1f7f-4082-ae0e-1a8ced32ccc7/Wonder.jpeg",
+            "source": "Retail Technology Innovation Hub",
+            "category_within_source": "General",
+            "source_domain": "Retail Technology Innovation Hub",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.836847"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.712134"
+                }
+            ],
+            "overall_sentiment_score": 0.007016,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.317242",
+                    "ticker_sentiment_score": "0.047230",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy’s Interim CEO Ken Cook Is ‘Not Happy’ With US Sales Performance, Retail Finds Him ‘Super Earnest’",
+            "url": "https://stocktwits.com/news-articles/markets/equity/wendy-s-interim-ceo-ken-cook-is-not-happy-with-us-sales-performance/chrn0SmRd44",
+            "time_published": "20250808T115300",
+            "authors": [
+                "Ananya Mariam Rajesh"
+            ],
+            "summary": "Wendy's interim CEO Ken Cook expressed dissatisfaction with the company's U.S. sales performance and outlook for the rest of 2025, attributing it to dynamic consumer behavior and a challenging competitive environment. He noted that numerous \"one hundred days of summer\" initiatives, while good on paper, overwhelmed restaurant teams and confused customers, leading to a simplified calendar for the latter half of the year. Despite the negative outlook, retail sentiment on Wendy's stock improved to \"extremely bullish,\" though the stock is down significantly year-to-date.",
+            "banner_image": "https://news.stocktwits-cdn.com/large_wendy_s_resized_jpg_9b298d0aee.webp",
+            "source": "Stocktwits",
+            "category_within_source": "General",
+            "source_domain": "Stocktwits",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.906705"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.817080"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.716398"
+                }
+            ],
+            "overall_sentiment_score": -0.343761,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.986958",
+                    "ticker_sentiment_score": "-0.346702",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's Co - Ken Cook's annual base salary as interim CEO set at $825,000 - SEC filing",
+            "url": "https://www.marketscreener.com/news/wendy-s-co-ken-cook-s-annual-base-salary-as-interim-ceo-set-at-825-000-sec-filing-ce7c5fdcd88cf62d",
+            "time_published": "20250730T172400",
+            "authors": [],
+            "summary": "Wendy's Co. has set Ken Cook's annual base salary as interim CEO at $825,000, according to an SEC filing. This information was reported on July 30, 2025, from a Reuters article. The company continues to operate and franchise quick-service restaurants globally.",
+            "banner_image": "https://www.marketscreener.com/images/reuters.jpg",
+            "source": "marketscreener.com",
+            "category_within_source": "General",
+            "source_domain": "marketscreener.com",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.937349"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.706588"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.646947"
+                }
+            ],
+            "overall_sentiment_score": 0.013045,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.017091",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy’s Announces New Development Agreements for 190 New Restaurants Across Italy and Armenia",
+            "url": "https://www.wendys.com/blog/wendys-announces-new-development-agreements-190-new-restaurants",
+            "time_published": "20250729T135819",
+            "authors": [],
+            "summary": "The Wendy’s Company has finalized two new franchise agreements to develop 190 new restaurants across Italy and Armenia, aiming to accelerate global net unit growth and reach 2,000 international restaurants by 2028. An agreement with Your Food S.R.L will bring 170 new Wendy's to Italy by 2035, with the first two opening in Milan in mid-2026. Separately, Wen Restaurant LLC will develop 20 new Wendy's in Armenia by 2030, starting with a location in Yerevan.",
+            "banner_image": "https://www.wendys.com/sites/default/files/styles/max_325x325/public/2025-07/Italy-Armenia%20LI%20v2%20071425.png?itok=9-Ar_ohV",
+            "source": "Wendy's",
+            "category_within_source": "General",
+            "source_domain": "Wendy's",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.801462"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.717773"
+                }
+            ],
+            "overall_sentiment_score": 0.824678,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.816476",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's names president, US",
+            "url": "https://www.provisioneronline.com/articles/119184-wendys-names-president-us",
+            "time_published": "20250728T150849",
+            "authors": [
+                "Industry News"
+            ],
+            "summary": "The Wendy's Co. has appointed Pete Suerken as president, US, reporting to interim CEO Ken Cook. Suerken, previously president and CEO of Wendy's Quality Supply Chain Co-op, will succeed Abigail Pringle. He brings over two decades of experience in the food, beverage, and restaurant industries to his new role.",
+            "banner_image": "https://www.provisioneronline.com/ext/resources/2024/01/22/The-Wendys-Co.-logo.webp?t=1732029110",
+            "source": "The National Provisioner",
+            "category_within_source": "General",
+            "source_domain": "The National Provisioner",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.831421"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.742138"
+                }
+            ],
+            "overall_sentiment_score": 0.249091,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.336570",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "YUM",
+                    "relevance_score": "0.602549",
+                    "ticker_sentiment_score": "0.120029",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's to expand across Italy, Armenia",
+            "url": "https://www.qsrweb.com/news/wendys-to-expand-across-italy-armenia/",
+            "time_published": "20250725T220142",
+            "authors": [],
+            "summary": "Wendy's has secured two franchise agreements to open up to 190 new restaurants in Italy and Armenia, supporting its goal to expand its international presence. The company plans to open 170 restaurants in Italy by 2035, with the first two in Milan by mid-2026, and 20 restaurants in Armenia by 2030, starting in Yerevan. This expansion aligns with Wendy's aim to have 2,000 international restaurants by 2028.",
+            "banner_image": "https://nmgprod.s3.amazonaws.com/media/file/f8/d7/cc3adbdb01d62314dc2ae14bb62f/cover_image__BVIbo5Zg__Wendys_Biggie_er_Summer.jpg.960x540_q85_crop_upscale.jpg",
+            "source": "QSR Web",
+            "category_within_source": "General",
+            "source_domain": "QSR Web",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.820572"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.747973"
+                }
+            ],
+            "overall_sentiment_score": 0.411398,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.406809",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy’s Company names president, U.S.",
+            "url": "https://www.bluebookservices.com/the-wendys-company-names-president-u-s/",
+            "time_published": "20250725T191033",
+            "authors": [],
+            "summary": "The Wendy's Company has appointed Pete Suerken as its new President, U.S., effective immediately. Suerken previously served as President and CEO of Wendy’s Quality Supply Chain Co-op and will report to interim CEO Ken Cook. He succeeds Abigail Pringle, who is departing the company.",
+            "banner_image": "https://www.bluebookservices.com/wp-content/uploads/2025/07/wendys-suerken.png",
+            "source": "www.bluebookservices.com",
+            "category_within_source": "General",
+            "source_domain": "www.bluebookservices.com",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.938381"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.725424"
+                }
+            ],
+            "overall_sentiment_score": 0.005239,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.318068",
+                    "ticker_sentiment_score": "0.029438",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's Announces New Development Agreements for 190 New Restaurants Across Italy and Armenia",
+            "url": "https://www.irwendys.com/news/news-details/2025/Wendys-Announces-New-Development-Agreements-for-190-New-Restaurants-Across-Italy-and-Armenia/default.aspx",
+            "time_published": "20250715T212907",
+            "authors": [],
+            "summary": "The Wendy's Company has finalized two new franchise agreements to open 190 new restaurants in Italy and Armenia, accelerating its global expansion strategy. The agreements aim to achieve 2,000 international restaurants by 2028, with 170 locations planned for Italy through Your Food S.R.L. and 20 for Armenia through Wen Restaurant LLC. These partnerships are a significant step towards Wendy's goal of having 70% of its unit growth outside the United States.",
+            "banner_image": "https://mma.prnewswire.com/media/330586/the_wendys_company_logo.jpg",
+            "source": "The Wendy's Company - Investor Relations",
+            "category_within_source": "General",
+            "source_domain": "The Wendy's Company - Investor Relations",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.841912"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.635362"
+                }
+            ],
+            "overall_sentiment_score": 0.845141,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.817413",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's Massive European Push: 170 Restaurants Coming to Italy, First Location Set for Milan",
+            "url": "https://www.stocktitan.net/news/WEN/wendy-s-announces-new-development-agreements-for-190-new-restaurants-hsobjtlh6juq.html",
+            "time_published": "20250715T125125",
+            "authors": [],
+            "summary": "Wendy's has announced a significant international expansion, planning to open 190 new restaurants across Italy and Armenia. The larger agreement with Your Food S.R.L will bring 170 restaurants to Italy by 2035, with the first two opening in Milan by mid-2026. This initiative supports Wendy's goal of reaching 2,000 international restaurants by 2028, with 70% of new units outside the U.S.",
+            "banner_image": "https://mma.prnewswire.com/media/330586/the_wendys_company_logo.jpg",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.906820"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.746857"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.635708"
+                }
+            ],
+            "overall_sentiment_score": 0.428333,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.417254",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Former Wendy's CEO Kirk Tanner Takes Helm at The Hershey Co.",
+            "url": "https://www.powderbulksolids.com/career-development/former-wendy-s-ceo-takes-helm-at-the-hershey-co-",
+            "time_published": "20250714T180912",
+            "authors": [
+                "Kristen Kazarian"
+            ],
+            "summary": "Kirk Tanner, formerly CEO of Wendy's and PepsiCo Beverages North America, will take over as the new President and CEO of The Hershey Co. on August 18, 2025. He succeeds Michele Buck, who is retiring after 20 years with Hershey. Tanner brings extensive experience in brand building, innovation, and portfolio transformation to his new role.",
+            "banner_image": "https://eu-images.contentstack.com/v3/assets/bltf2605c1a31475f8b/bltde907ac7d4432683/6874f5afe70ea1eb0250729f/Hershey_Hires_Kirk_Tanner_as_CEO.jpg?width=1280&auto=webp&quality=80&format=jpg&disable=upscale",
+            "source": "Powder & Bulk Solids",
+            "category_within_source": "General",
+            "source_domain": "Powder & Bulk Solids",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.843140"
+                }
+            ],
+            "overall_sentiment_score": 0.174794,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.349963",
+                    "ticker_sentiment_score": "0.002748",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "HSY",
+                    "relevance_score": "0.932574",
+                    "ticker_sentiment_score": "0.333830",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PEP",
+                    "relevance_score": "0.734943",
+                    "ticker_sentiment_score": "0.241254",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "The Wendy's Company to Report Second Quarter 2025 Results on August 8",
+            "url": "https://finance.yahoo.com/news/wendys-company-report-second-quarter-203000929.html",
+            "time_published": "20250711T220214",
+            "authors": [],
+            "summary": "The Wendy's Company (Nasdaq: WEN) announced it will release its second-quarter 2025 financial results before the market opens on Friday, August 8. The company will also host a conference call and webcast at 8:30 a.m. ET on the same day to discuss the results, with related presentation materials available on its Investor Relations website.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/ALYdKSOowvmuMEePMtaoBg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTExODtoPTQ4/https://s.yimg.com/os/creatr-uploaded-images/2021-02/fdc494d0-7160-11eb-bdff-bdf03c7194b2",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.926332"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.733690"
+                }
+            ],
+            "overall_sentiment_score": 0.046286,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.031986",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's Announces Q2 2025 Earnings Date: Key Financial Results Coming August 8",
+            "url": "https://www.stocktitan.net/news/WEN/the-wendy-s-company-to-report-second-quarter-2025-results-on-august-avh5z110tnzw.html",
+            "time_published": "20250710T200939",
+            "authors": [
+                "NULL"
+            ],
+            "summary": "The Wendy's Company (NASDAQ: WEN) is scheduled to release its second-quarter 2025 earnings on Friday, August 8, before market open. The company will host a conference call and webcast at 8:30 a.m. ET on the same day to discuss the results, with presentation materials and a replay available on its Investor Relations website. This announcement led to a 2.39% decline in WEN stock on the day it was published.",
+            "banner_image": "https://mma.prnewswire.com/media/330586/the_wendys_company_logo.jpg",
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.908257"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.817667"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.741744"
+                }
+            ],
+            "overall_sentiment_score": -0.167938,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.209594",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CZR",
+                    "relevance_score": "0.615088",
+                    "ticker_sentiment_score": "-0.179882",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "NFLX",
+                    "relevance_score": "0.579484",
+                    "ticker_sentiment_score": "-0.158591",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "WBD",
+                    "relevance_score": "0.553546",
+                    "ticker_sentiment_score": "-0.150066",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's CEO Kirk Tanner jumps ship to Hershey as top boss",
+            "url": "https://www.reuters.com/sustainability/boards-policy-regulation/hershey-names-wendys-kirk-tanner-ceo-2025-07-08/",
+            "time_published": "20250708T153900",
+            "authors": [
+                "Neil J Kanatt"
+            ],
+            "summary": "Kirk Tanner, CEO of Wendy's, is departing the burger chain after just over a year to become the chief executive of Hershey. This change comes at a challenging time for Wendy's, which has seen muted sales and a significant stock drop, while Hershey anticipates Tanner will help navigate its own challenges including higher costs and cocoa prices. Ken Cook, Wendy's CFO, has been appointed interim chief as the company searches for a permanent CEO.",
+            "banner_image": "https://www.reuters.com/resizer/v2/DGEMIFAJRRNL7NAVUJQTYW5IRQ.jpg?auth=abdb2573277a5b294e0ed67d03e9d5477f83b663682d4d9ea416e561158382f7&width=1920&quality=80",
+            "source": "Reuters",
+            "category_within_source": "General",
+            "source_domain": "Reuters",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.939631"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.811781"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.724301"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.604507"
+                }
+            ],
+            "overall_sentiment_score": 0.033509,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.225805",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "HSY",
+                    "relevance_score": "0.847123",
+                    "ticker_sentiment_score": "0.230700",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PEP",
+                    "relevance_score": "0.649818",
+                    "ticker_sentiment_score": "0.107810",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's CEO leaves company",
+            "url": "https://www.provisioneronline.com/articles/119082-wendys-ceo-leaves-company",
+            "time_published": "20250708T130855",
+            "authors": [
+                "Industry News"
+            ],
+            "summary": "Kirk Tanner, President and CEO of The Wendy's Co., is leaving to become President and CEO at The Hershey Co., effective July 18, 2025. Ken Cook, Wendy's CFO, has been appointed interim CEO while the Board searches for a permanent replacement. Additionally, Bradley G. Peltz has been elected to the board, replacing Matthew H. Peltz.",
+            "banner_image": "https://www.provisioneronline.com/ext/resources/2024/01/22/The-Wendys-Co.-logo.webp?t=1732029110",
+            "source": "The National Provisioner",
+            "category_within_source": "General",
+            "source_domain": "The National Provisioner",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.813496"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.714849"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.635921"
+                }
+            ],
+            "overall_sentiment_score": 0.004883,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.191024",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "HSY",
+                    "relevance_score": "0.725583",
+                    "ticker_sentiment_score": "0.122973",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UPS",
+                    "relevance_score": "0.607592",
+                    "ticker_sentiment_score": "0.116064",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wendy's: CFO Ken Cook to Lead in Interim as CEO Kirk Tanner Departs for Hershey",
+            "url": "https://www.morningstar.com/company-reports/1305680-wendys-cfo-ken-cook-to-lead-in-interim-as-ceo-kirk-tanner-departs-for-hershey",
+            "time_published": "20250708T115139",
+            "authors": [
+                "Kristoffer Inton"
+            ],
+            "summary": "Wendy's announced that its president and CEO, Kirk Tanner, will depart on July 18 to become the president and CEO of Hershey. CFO Ken Cook will assume the role of interim CEO while the board of directors searches for a permanent replacement. This report highlights the leadership transition at Wendy's.",
+            "banner_image": "https://morningstar-morningstar-prod.web.arc-cdn.net/resizer/bZnjWDjjwMTlh0UcyMTNy3DwjQg=/2000x2000/author-service-images-prod-us-east-1.publishing.aws.arc.pub/morningstar/220f0649-85f9-4004-a281-b91d9bc53139.jpg",
+            "source": "Morningstar",
+            "category_within_source": "General",
+            "source_domain": "Morningstar",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.932563"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.715359"
+                }
+            ],
+            "overall_sentiment_score": 0.003854,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.413206",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "HSY",
+                    "relevance_score": "0.729984",
+                    "ticker_sentiment_score": "0.442864",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "WEN SEC Filings - Wendys Co 10-K, 10-Q, 8-K Forms",
+            "url": "https://www.stocktitan.net/sec-filings/WEN/",
+            "time_published": "20250628T120920",
+            "authors": [],
+            "summary": "This page provides a comprehensive resource for Wendy's Co SEC filings, including 10-K, 10-Q, and 8-K forms, offering investors detailed insights into the company's financials, governance, and strategic plans. Stock Titan surfaces these filings in real-time with AI-powered summaries, highlighting key events like equity award activities for executives, tax withholdings, and annual reports detailing company operations and strategic initiatives like \"Project Fresh.\" Recent filings cover executive stock transactions and the company's response to Trian Fund Management's Schedule 13D filing.",
+            "banner_image": null,
+            "source": "Stock Titan",
+            "category_within_source": "General",
+            "source_domain": "Stock Titan",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.929219"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.809001"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.730989"
+                },
+                {
+                    "topic": "financial_markets",
+                    "relevance_score": "0.603950"
+                }
+            ],
+            "overall_sentiment_score": 0.12746,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.117930",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Q1 Earnings Roundup: Wendy's (NASDAQ:WEN) And The Rest Of The Traditional Fast Food Segment",
+            "url": "https://finance.yahoo.com/news/q1-earnings-roundup-wendys-nasdaq-033141006.html",
+            "time_published": "20250519T005725",
+            "authors": [
+                "Jabin Bastian"
+            ],
+            "summary": "This article reviews the Q1 earnings for several traditional fast-food companies, including Wendy's, Dutch Bros, Arcos Dorados, Yum China, and Jack in the Box. It highlights Wendy's in-line revenue but slower overall quarter, Dutch Bros' strong performance, and weaker results for Arcos Dorados, Yum China, and Jack in the Box, providing financial figures and market reactions. The piece also briefly touches on the current economic climate, including inflation and stock market performance.",
+            "banner_image": "https://s.yimg.com/ny/api/res/1.2/7D2NPaa0G5EQ4P9X1yLIpw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTQ4MDtjZj13ZWJw/https://media.zenfs.com/en/stockstory_922/570bd277c5b49798b636e3ebc5db088b",
+            "source": "Yahoo Finance",
+            "category_within_source": "General",
+            "source_domain": "Yahoo Finance",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.943029"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.700261"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.636935"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.613132"
+                }
+            ],
+            "overall_sentiment_score": -0.206041,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.960757",
+                    "ticker_sentiment_score": "-0.198491",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Whatever Happened To Wendy's Salad Bar?",
+            "url": "https://www.thetakeout.com/1845357/what-happened-wendys-salad-bar/",
+            "time_published": "20250502T005725",
+            "authors": [
+                "Erica Martinez"
+            ],
+            "summary": "This article discusses the history and eventual disappearance of Wendy's salad bar and SuperBar. Initially popular, the salad bars, introduced in 1979, were phased out by 2006 due to customer demand shifting towards pre-made salads for drive-thru convenience. The SuperBars, an all-you-can-eat buffet concept from 1987, also ended by 1998, reportedly because staff couldn't manage their upkeep along with regular service.",
+            "banner_image": "https://www.thetakeout.com/img/gallery/whatever-happened-to-wendys-salad-bar/intro-1745839204.jpg",
+            "source": "The Takeout",
+            "category_within_source": "General",
+            "source_domain": "The Takeout",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.802229"
+                }
+            ],
+            "overall_sentiment_score": 0.128378,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "0.132023",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MCD",
+                    "relevance_score": "0.746316",
+                    "ticker_sentiment_score": "0.133373",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "YUM",
+                    "relevance_score": "0.605159",
+                    "ticker_sentiment_score": "0.121506",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "We Think Wendy's (NASDAQ:WEN) Is Taking Some Risk With Its Debt",
+            "url": "https://simplywall.st/stocks/us/consumer-services/nasdaq-wen/wendys/news/we-think-wendys-nasdaqwen-is-taking-some-risk-with-its-debt-2",
+            "time_published": "20250404T022807",
+            "authors": [
+                "Simply Wall St",
+                "David Iben"
+            ],
+            "summary": "The article analyzes The Wendy's Company's (NASDAQ: WEN) debt levels, noting its net debt of US$2.29 billion. It highlights that Wendy's total liabilities exceed its market capitalization, suggesting potential risks for shareholders if the balance sheet needed to be quickly addressed. Despite concerns about significant debt, the article finds the ability to convert EBIT to free cash flow encouraging.",
+            "banner_image": "https://images.simplywall.st/asset/chart/23557-debt-equity-history-analysis-1-dark/1743760804412",
+            "source": "Simply Wall St",
+            "category_within_source": "General",
+            "source_domain": "Simply Wall St",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.944493"
+                },
+                {
+                    "topic": "finance",
+                    "relevance_score": "0.838227"
+                }
+            ],
+            "overall_sentiment_score": -0.340356,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.307649",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Wendy’s Is Making Big Changes to Its Drive-Thrus This Year — and Customers Are Divided",
+            "url": "https://people.com/wendy-s-is-adding-ai-to-more-drive-thrus-this-year-customers-are-divided-11681588",
+            "time_published": "20250218T135100",
+            "authors": [
+                "Bailey Richards"
+            ],
+            "summary": "Wendy's announced plans to expand its AI drive-thru ordering system, FreshAI, to 500-600 U.S. locations by the end of 2025, after initially testing it in about 100 restaurants. The move has garnered mixed reactions from customers; some express frustration with AI's accuracy and a preference for human interaction, while others praise its speed and order correctness compared to human employees. Wendy's CEO Kirk Tanner believes the AI has a \"bright future\" and its accuracy is improving.",
+            "banner_image": "https://people.com/thmb/hRXRh72S7I7MJvwCfhNk2Ir7k9I=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(716x465:718x467)/wendys-drive-thru-021825-1-87400f2979ac4c7880084f4867fad81d.jpg",
+            "source": "People.com",
+            "category_within_source": "General",
+            "source_domain": "People.com",
+            "topics": [
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.810721"
+                },
+                {
+                    "topic": "technology",
+                    "relevance_score": "0.701252"
+                },
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.604432"
+                }
+            ],
+            "overall_sentiment_score": -0.077486,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "1.000000",
+                    "ticker_sentiment_score": "-0.096852",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Menu innovation driving Wendy’s recent success",
+            "url": "https://www.foodbusinessnews.net/articles/27711-menu-innovation-driving-wendys-recent-success",
+            "time_published": "20250218T050209",
+            "authors": [
+                "Michael Costa"
+            ],
+            "summary": "Wendy's Co. saw significant success in its 2024 fourth-quarter and full fiscal year earnings, largely propelled by innovative limited-time promotions and seasonal menu items, including a SpongeBob SquarePants collaboration and various Frosty flavors. The company also benefited from continued growth in its breakfast daypart and digital sales, leading to strategic plans for further menu expansion and value offerings in 2025 despite expected market pressures.",
+            "banner_image": "https://www.foodbusinessnews.net/ext/resources/2025/02/18/Adobe-Express---file-(8).webp?height=667&t=1739885705&width=1080",
+            "source": "Food Business News",
+            "category_within_source": "General",
+            "source_domain": "Food Business News",
+            "topics": [
+                {
+                    "topic": "earnings",
+                    "relevance_score": "0.925077"
+                },
+                {
+                    "topic": "retail_wholesale",
+                    "relevance_score": "0.801280"
+                },
+                {
+                    "topic": "economy_macro",
+                    "relevance_score": "0.614023"
+                }
+            ],
+            "overall_sentiment_score": 0.347674,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WEN",
+                    "relevance_score": "0.969468",
+                    "ticker_sentiment_score": "0.410251",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "YUM",
+                    "relevance_score": "0.604564",
+                    "ticker_sentiment_score": "0.305604",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CMG",
+                    "relevance_score": "0.577092",
+                    "ticker_sentiment_score": "0.265246",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        }
+    ]
+}

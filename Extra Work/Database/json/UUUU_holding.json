@@ -1,0 +1,3206 @@
+{
+    "symbol": "UUUU",
+    "total_institutional_holders": "399",
+    "total_institutional_shares": "147375045",
+    "holders_with_increased_holdings": "202",
+    "shares_with_increased_holdings": "33919280",
+    "holders_with_decreased_holdings": "166",
+    "shares_with_decreased_holdings": "32955140",
+    "holders_with_unchanged_holdings": "31",
+    "shares_with_unchanged_holdings": "80500625",
+    "total_institutional_ownership_percentage": "61%",
+    "holdings": [
+        {
+            "holder_name": "VANGUARD GROUP INC",
+            "shares_held": "14978848",
+            "shares_changed": "3095806",
+            "shares_changed_percentage": "26.05%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BLACKROCK",
+            "shares_held": "14082305",
+            "shares_changed": "1330214",
+            "shares_changed_percentage": "10.43%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MIRAE ASSET GLOBAL ETFS HOLDINGS LTD.",
+            "shares_held": "13768894",
+            "shares_changed": "1522599",
+            "shares_changed_percentage": "12.43%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VAN ECK ASSOCIATES CORP",
+            "shares_held": "12108694",
+            "shares_changed": "1913952",
+            "shares_changed_percentage": "18.77%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ALPS ADVISORS INC",
+            "shares_held": "8381026",
+            "shares_changed": "-5084797",
+            "shares_changed_percentage": "-37.76%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PRICE T ROWE ASSOCIATES INC",
+            "shares_held": "6604349",
+            "shares_changed": "-2370744",
+            "shares_changed_percentage": "-26.41%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AMERIPRISE FINANCIAL INC",
+            "shares_held": "4297432",
+            "shares_changed": "1845390",
+            "shares_changed_percentage": "75.26%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BANK OF AMERICA CORP",
+            "shares_held": "4177624",
+            "shares_changed": "1097522",
+            "shares_changed_percentage": "35.63%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MORGAN STANLEY",
+            "shares_held": "3952694",
+            "shares_changed": "2058920",
+            "shares_changed_percentage": "108.72%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STATE STREET CORP",
+            "shares_held": "3688397",
+            "shares_changed": "193530",
+            "shares_changed_percentage": "5.54%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "JANE STREET GROUP",
+            "shares_held": "3573063",
+            "shares_changed": "1213423",
+            "shares_changed_percentage": "51.42%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GEODE CAPITAL MANAGEMENT",
+            "shares_held": "2998801",
+            "shares_changed": "278100",
+            "shares_changed_percentage": "10.22%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WELLS FARGO & COMPANY",
+            "shares_held": "2782543",
+            "shares_changed": "2167504",
+            "shares_changed_percentage": "352.42%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "D. E. SHAW & CO.",
+            "shares_held": "2430927",
+            "shares_changed": "2309843",
+            "shares_changed_percentage": "1907.64%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CONNOR",
+            "shares_held": "2090124",
+            "shares_changed": "646892",
+            "shares_changed_percentage": "44.82%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TD ASSET MANAGEMENT INC",
+            "shares_held": "1733338",
+            "shares_changed": "122086",
+            "shares_changed_percentage": "7.58%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ROBERTSON STEPHENS WEALTH MANAGEMENT",
+            "shares_held": "1678236",
+            "shares_changed": "-191806",
+            "shares_changed_percentage": "-10.26%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BNP PARIBAS FINANCIAL MARKETS",
+            "shares_held": "1617873",
+            "shares_changed": "-1109101",
+            "shares_changed_percentage": "-40.67%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BARCLAYS PLC",
+            "shares_held": "1613520",
+            "shares_changed": "894166",
+            "shares_changed_percentage": "124.30%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "UBS GROUP AG",
+            "shares_held": "1447379",
+            "shares_changed": "-40181",
+            "shares_changed_percentage": "-2.70%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VOLORIDGE INVESTMENT MANAGEMENT",
+            "shares_held": "1363923",
+            "shares_changed": "1363923",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FOCUS PARTNERS WEALTH",
+            "shares_held": "1327928",
+            "shares_changed": "46572",
+            "shares_changed_percentage": "3.63%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "DRIEHAUS CAPITAL MANAGEMENT LLC",
+            "shares_held": "1316473",
+            "shares_changed": "-31636",
+            "shares_changed_percentage": "-2.35%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VIDENT ADVISORY",
+            "shares_held": "1306288",
+            "shares_changed": "-160931",
+            "shares_changed_percentage": "-10.97%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SUSQUEHANNA INTERNATIONAL GROUP",
+            "shares_held": "1260737",
+            "shares_changed": "-5409501",
+            "shares_changed_percentage": "-81.10%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GOEHRING & ROZENCWAJG ASSOCIATES",
+            "shares_held": "1229408",
+            "shares_changed": "62067",
+            "shares_changed_percentage": "5.32%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GOLDMAN SACHS GROUP INC",
+            "shares_held": "1216817",
+            "shares_changed": "-610760",
+            "shares_changed_percentage": "-33.42%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SUMMIT FINANCIAL",
+            "shares_held": "1024428",
+            "shares_changed": "1644",
+            "shares_changed_percentage": "0.16%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MAN GROUP PLC",
+            "shares_held": "938799",
+            "shares_changed": "938799",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FRANKLIN RESOURCES INC",
+            "shares_held": "895306",
+            "shares_changed": "876047",
+            "shares_changed_percentage": "4548.77%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TWO SIGMA INVESTMENTS",
+            "shares_held": "878075",
+            "shares_changed": "866975",
+            "shares_changed_percentage": "7810.59%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MANUFACTURERS LIFE INSURANCE COMPANY",
+            "shares_held": "785906",
+            "shares_changed": "-104447",
+            "shares_changed_percentage": "-11.73%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BANK OF MONTREAL",
+            "shares_held": "774803",
+            "shares_changed": "33658",
+            "shares_changed_percentage": "4.54%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TUDOR INVESTMENT CORP ET AL",
+            "shares_held": "764523",
+            "shares_changed": "494583",
+            "shares_changed_percentage": "183.22%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SG AMERICAS SECURITIES",
+            "shares_held": "739355",
+            "shares_changed": "73939",
+            "shares_changed_percentage": "11.11%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "JPMORGAN CHASE & CO",
+            "shares_held": "723307",
+            "shares_changed": "-188813",
+            "shares_changed_percentage": "-20.70%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CENTERBOOK PARTNERS LP",
+            "shares_held": "705108",
+            "shares_changed": "705108",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CITADEL ADVISORS LLC",
+            "shares_held": "701966",
+            "shares_changed": "-1699324",
+            "shares_changed_percentage": "-70.77%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NORTHERN TRUST CORP",
+            "shares_held": "693051",
+            "shares_changed": "-559231",
+            "shares_changed_percentage": "-44.66%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NUVEEN",
+            "shares_held": "690010",
+            "shares_changed": "100571",
+            "shares_changed_percentage": "17.06%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CITIGROUP INC",
+            "shares_held": "652909",
+            "shares_changed": "544115",
+            "shares_changed_percentage": "500.13%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BANK OF NEW YORK MELLON CORP",
+            "shares_held": "613080",
+            "shares_changed": "39837",
+            "shares_changed_percentage": "6.95%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CHARLES SCHWAB INVESTMENT MANAGEMENT INC",
+            "shares_held": "568212",
+            "shares_changed": "35004",
+            "shares_changed_percentage": "6.57%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "JUMP FINANCIAL",
+            "shares_held": "566685",
+            "shares_changed": "78003",
+            "shares_changed_percentage": "15.96%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BAIRD FINANCIAL GROUP",
+            "shares_held": "549401",
+            "shares_changed": "-100610",
+            "shares_changed_percentage": "-15.48%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ROYAL BANK OF CANADA",
+            "shares_held": "544368",
+            "shares_changed": "-1451547",
+            "shares_changed_percentage": "-72.73%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PINEBRIDGE INVESTMENTS",
+            "shares_held": "480123",
+            "shares_changed": "480123",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-09-30"
+        },
+        {
+            "holder_name": "SWISS NATIONAL BANK",
+            "shares_held": "456900",
+            "shares_changed": "15300",
+            "shares_changed_percentage": "3.46%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WELLINGTON MANAGEMENT GROUP LLP",
+            "shares_held": "437447",
+            "shares_changed": "418238",
+            "shares_changed_percentage": "2177.30%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AZARIAS CAPITAL MANAGEMENT",
+            "shares_held": "419028",
+            "shares_changed": "-176955",
+            "shares_changed_percentage": "-29.69%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PINEBRIDGE INVESTMENTS LLC",
+            "shares_held": "391898",
+            "shares_changed": "391898",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MMCAP INTERNATIONAL INC. SPC",
+            "shares_held": "357225",
+            "shares_changed": "-7700",
+            "shares_changed_percentage": "-2.11%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SAPIENT CAPITAL LLC",
+            "shares_held": "355694",
+            "shares_changed": "355694",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "BRIDGEWATER ASSOCIATES",
+            "shares_held": "341533",
+            "shares_changed": "53154",
+            "shares_changed_percentage": "18.43%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STANLEY-LAMAN GROUP",
+            "shares_held": "327265",
+            "shares_changed": "-117855",
+            "shares_changed_percentage": "-26.48%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BALYASNY ASSET MANAGEMENT L.P.",
+            "shares_held": "324478",
+            "shares_changed": "297932",
+            "shares_changed_percentage": "1122.32%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WCM INVESTMENT MANAGEMENT",
+            "shares_held": "323002",
+            "shares_changed": "323002",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KEYNOTE FINANCIAL SERVICES LLC",
+            "shares_held": "314080",
+            "shares_changed": "8012",
+            "shares_changed_percentage": "2.62%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "RHUMBLINE ADVISERS",
+            "shares_held": "308535",
+            "shares_changed": "-28818",
+            "shares_changed_percentage": "-8.54%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "DELTROIT ASSET MANAGEMENT",
+            "shares_held": "308000",
+            "shares_changed": "308000",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LOUISBOURG INVESTMENTS INC.",
+            "shares_held": "304200",
+            "shares_changed": "304200",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LEGAL & GENERAL GROUP PLC",
+            "shares_held": "276145",
+            "shares_changed": "90",
+            "shares_changed_percentage": "0.03%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LIGHTHOUSE INVESTMENT PARTNERS",
+            "shares_held": "275000",
+            "shares_changed": "275000",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GHP INVESTMENT ADVISORS",
+            "shares_held": "272819",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AQR CAPITAL MANAGEMENT LLC",
+            "shares_held": "270525",
+            "shares_changed": "4993",
+            "shares_changed_percentage": "1.88%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NATIONAL BANK OF CANADA",
+            "shares_held": "264207",
+            "shares_changed": "99368",
+            "shares_changed_percentage": "60.28%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ALLIANCEBERNSTEIN L.P.",
+            "shares_held": "252192",
+            "shares_changed": "22000",
+            "shares_changed_percentage": "9.56%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "Y-INTERCEPT",
+            "shares_held": "243111",
+            "shares_changed": "243111",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "RAYMOND JAMES FINANCIAL INC",
+            "shares_held": "227684",
+            "shares_changed": "121685",
+            "shares_changed_percentage": "114.80%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MILLENNIUM MANAGEMENT LLC",
+            "shares_held": "223256",
+            "shares_changed": "-204314",
+            "shares_changed_percentage": "-47.78%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FMR LLC",
+            "shares_held": "221966",
+            "shares_changed": "84496",
+            "shares_changed_percentage": "61.47%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LPL FINANCIAL LLC",
+            "shares_held": "221640",
+            "shares_changed": "90001",
+            "shares_changed_percentage": "68.37%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CIBC ASSET MANAGEMENT INC",
+            "shares_held": "220395",
+            "shares_changed": "25273",
+            "shares_changed_percentage": "12.95%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MASSAR CAPITAL MANAGEMENT",
+            "shares_held": "192020",
+            "shares_changed": "163020",
+            "shares_changed_percentage": "562.14%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "DEUTSCHE BANK AG\\",
+            "shares_held": "180623",
+            "shares_changed": "8300",
+            "shares_changed_percentage": "4.82%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CIBC PRIVATE WEALTH GROUP LLC",
+            "shares_held": "180331",
+            "shares_changed": "129",
+            "shares_changed_percentage": "0.07%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HIGHTOWER ADVISORS",
+            "shares_held": "175646",
+            "shares_changed": "-29916",
+            "shares_changed_percentage": "-14.55%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FEDERATION DES CAISSES DESJARDINS DU QUEBEC",
+            "shares_held": "167889",
+            "shares_changed": "-113441",
+            "shares_changed_percentage": "-40.32%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "INVESCO LTD.",
+            "shares_held": "163968",
+            "shares_changed": "53074",
+            "shares_changed_percentage": "47.86%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WALLEYE TRADING LLC",
+            "shares_held": "162339",
+            "shares_changed": "128616",
+            "shares_changed_percentage": "381.39%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WOLVERINE TRADING",
+            "shares_held": "160902",
+            "shares_changed": "57232",
+            "shares_changed_percentage": "55.21%",
+            "change_type": "increased",
+            "last_reported": "2025-09-30"
+        },
+        {
+            "holder_name": "WINTON GROUP LTD",
+            "shares_held": "158503",
+            "shares_changed": "-11297",
+            "shares_changed_percentage": "-6.65%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MATAURO",
+            "shares_held": "153658",
+            "shares_changed": "-60135",
+            "shares_changed_percentage": "-28.13%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "INTACT INVESTMENT MANAGEMENT INC.",
+            "shares_held": "147400",
+            "shares_changed": "70200",
+            "shares_changed_percentage": "90.93%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "UNIVERSAL- BETEILIGUNGS- UND SERVICEGESELLSCHAFT MBH",
+            "shares_held": "140004",
+            "shares_changed": "-176521",
+            "shares_changed_percentage": "-55.77%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "JEFFERIES FINANCIAL GROUP INC.",
+            "shares_held": "138944",
+            "shares_changed": "138944",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CETERA INVESTMENT ADVISERS",
+            "shares_held": "132425",
+            "shares_changed": "-36440",
+            "shares_changed_percentage": "-21.58%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BRITISH COLUMBIA INVESTMENT MANAGEMENT CORP",
+            "shares_held": "125996",
+            "shares_changed": "-8439",
+            "shares_changed_percentage": "-6.28%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FIELDER CAPITAL GROUP LLC",
+            "shares_held": "115847",
+            "shares_changed": "-115072",
+            "shares_changed_percentage": "-49.83%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "QUADRATURE CAPITAL LTD",
+            "shares_held": "114768",
+            "shares_changed": "114768",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BOUNDLESS PLAIN HOLDINGS LTD",
+            "shares_held": "109769",
+            "shares_changed": "109769",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HEALTHCARE OF ONTARIO PENSION PLAN TRUST FUND",
+            "shares_held": "103920",
+            "shares_changed": "103920",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SUSQUEHANNA ADVISORS GROUP",
+            "shares_held": "101900",
+            "shares_changed": "101900",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FORA CAPITAL",
+            "shares_held": "100348",
+            "shares_changed": "100348",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CAMBRIDGE INVESTMENT RESEARCH ADVISORS",
+            "shares_held": "99444",
+            "shares_changed": "-56891",
+            "shares_changed_percentage": "-36.39%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SIMPLEX TRADING",
+            "shares_held": "98095",
+            "shares_changed": "-349830",
+            "shares_changed_percentage": "-78.10%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LINGOTTO INVESTMENT MANAGEMENT LLP",
+            "shares_held": "96900",
+            "shares_changed": "96900",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "INTECH INVESTMENT MANAGEMENT LLC",
+            "shares_held": "96804",
+            "shares_changed": "21747",
+            "shares_changed_percentage": "28.97%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BANQUE CANTONALE VAUDOISE",
+            "shares_held": "93940",
+            "shares_changed": "35622",
+            "shares_changed_percentage": "61.08%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SIG NORTH TRADING",
+            "shares_held": "92209",
+            "shares_changed": "-111384",
+            "shares_changed_percentage": "-54.71%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "OLD MISSION CAPITAL",
+            "shares_held": "89043",
+            "shares_changed": "89043",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VERITION FUND MANAGEMENT LLC",
+            "shares_held": "85326",
+            "shares_changed": "-9120",
+            "shares_changed_percentage": "-9.66%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SPROTT INC.",
+            "shares_held": "78331",
+            "shares_changed": "-16763",
+            "shares_changed_percentage": "-17.63%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WHITE PINE CAPITAL LLC",
+            "shares_held": "77460",
+            "shares_changed": "-30006",
+            "shares_changed_percentage": "-27.92%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MIRABELLA FINANCIAL SERVICES LLP",
+            "shares_held": "75000",
+            "shares_changed": "75000",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PCJ INVESTMENT COUNSEL LTD.",
+            "shares_held": "72980",
+            "shares_changed": "72980",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "INTEGRITY WEALTH ADVISORS",
+            "shares_held": "72675",
+            "shares_changed": "-306607",
+            "shares_changed_percentage": "-80.84%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NEW YORK STATE COMMON RETIREMENT FUND",
+            "shares_held": "72052",
+            "shares_changed": "6200",
+            "shares_changed_percentage": "9.41%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WALLEYE CAPITAL LLC",
+            "shares_held": "71865",
+            "shares_changed": "67220",
+            "shares_changed_percentage": "1447.15%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CREATIVE PLANNING",
+            "shares_held": "68897",
+            "shares_changed": "-2514",
+            "shares_changed_percentage": "-3.52%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ARP GLOBAL CAPITAL LTD",
+            "shares_held": "68722",
+            "shares_changed": "68722",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PRIME CAPITAL INVESTMENT ADVISORS",
+            "shares_held": "68105",
+            "shares_changed": "68105",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TWO SIGMA ADVISERS",
+            "shares_held": "67699",
+            "shares_changed": "67699",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PRELUDE CAPITAL MANAGEMENT",
+            "shares_held": "65900",
+            "shares_changed": "38102",
+            "shares_changed_percentage": "137.07%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PRIVATE ADVISOR GROUP",
+            "shares_held": "65813",
+            "shares_changed": "19966",
+            "shares_changed_percentage": "43.55%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TORONTO DOMINION BANK",
+            "shares_held": "64897",
+            "shares_changed": "64897",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "RUSSELL INVESTMENTS GROUP",
+            "shares_held": "63996",
+            "shares_changed": "18743",
+            "shares_changed_percentage": "41.42%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VIRTU FINANCIAL LLC",
+            "shares_held": "63965",
+            "shares_changed": "-115285",
+            "shares_changed_percentage": "-64.31%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "RATHBONES GROUP PLC",
+            "shares_held": "63645",
+            "shares_changed": "-4950",
+            "shares_changed_percentage": "-7.22%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "POLICE & FIREMEN'S RETIREMENT SYSTEM OF NEW JERSEY",
+            "shares_held": "61852",
+            "shares_changed": "-78620",
+            "shares_changed_percentage": "-55.97%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ONCE CAPITAL MANAGEMENT",
+            "shares_held": "60000",
+            "shares_changed": "53400",
+            "shares_changed_percentage": "809.09%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "EISLER CAPITAL MANAGEMENT LTD.",
+            "shares_held": "59898",
+            "shares_changed": "59898",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-09-30"
+        },
+        {
+            "holder_name": "MACKENZIE FINANCIAL CORP",
+            "shares_held": "59806",
+            "shares_changed": "18750",
+            "shares_changed_percentage": "45.67%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CRESSET ASSET MANAGEMENT",
+            "shares_held": "57645",
+            "shares_changed": "-11606",
+            "shares_changed_percentage": "-16.76%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FOUNDATIONS INVESTMENT ADVISORS",
+            "shares_held": "56464",
+            "shares_changed": "-44157",
+            "shares_changed_percentage": "-43.88%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HOOD RIVER CAPITAL MANAGEMENT LLC",
+            "shares_held": "56000",
+            "shares_changed": "56000",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CAPTION MANAGEMENT",
+            "shares_held": "53550",
+            "shares_changed": "-198650",
+            "shares_changed_percentage": "-78.77%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CW ADVISORS",
+            "shares_held": "53300",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-06-30"
+        },
+        {
+            "holder_name": "PUBLIC EMPLOYEES RETIREMENT SYSTEM OF OHIO",
+            "shares_held": "51720",
+            "shares_changed": "-2522",
+            "shares_changed_percentage": "-4.65%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LEONTEQ SECURITIES AG",
+            "shares_held": "49460",
+            "shares_changed": "32491",
+            "shares_changed_percentage": "191.47%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CORIENT PRIVATE WEALTH LLC",
+            "shares_held": "48122",
+            "shares_changed": "-17253",
+            "shares_changed_percentage": "-26.39%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "JANNEY MONTGOMERY SCOTT LLC",
+            "shares_held": "47555",
+            "shares_changed": "-49023",
+            "shares_changed_percentage": "-50.76%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ADVISORY SERVICES NETWORK",
+            "shares_held": "45544",
+            "shares_changed": "19405",
+            "shares_changed_percentage": "74.24%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STATE BOARD OF ADMINISTRATION OF FLORIDA RETIREMENT SYSTEM",
+            "shares_held": "44958",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PICTET ASSET MANAGEMENT HOLDING SA",
+            "shares_held": "44420",
+            "shares_changed": "4858",
+            "shares_changed_percentage": "12.28%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PROSHARE ADVISORS LLC",
+            "shares_held": "41768",
+            "shares_changed": "5062",
+            "shares_changed_percentage": "13.79%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "OSAIC HOLDINGS",
+            "shares_held": "41361",
+            "shares_changed": "-47908",
+            "shares_changed_percentage": "-53.67%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "QUANTINNO CAPITAL MANAGEMENT LP",
+            "shares_held": "41294",
+            "shares_changed": "26457",
+            "shares_changed_percentage": "178.32%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "DIMENSIONAL FUND ADVISORS LP",
+            "shares_held": "40913",
+            "shares_changed": "-596282",
+            "shares_changed_percentage": "-93.58%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VOYA INVESTMENT MANAGEMENT LLC",
+            "shares_held": "40334",
+            "shares_changed": "2057",
+            "shares_changed_percentage": "5.37%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SYNOVUS FINANCIAL CORP",
+            "shares_held": "39711",
+            "shares_changed": "9147",
+            "shares_changed_percentage": "29.93%",
+            "change_type": "increased",
+            "last_reported": "2025-09-30"
+        },
+        {
+            "holder_name": "JAIN GLOBAL LLC",
+            "shares_held": "37306",
+            "shares_changed": "14212",
+            "shares_changed_percentage": "61.54%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ENGINEERS GATE MANAGER LP",
+            "shares_held": "36901",
+            "shares_changed": "36901",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "QUANTBOT TECHNOLOGIES LP",
+            "shares_held": "36835",
+            "shares_changed": "28081",
+            "shares_changed_percentage": "320.78%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TEACHERS RETIREMENT SYSTEM OF THE STATE OF KENTUCKY",
+            "shares_held": "36456",
+            "shares_changed": "36456",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LOMBARD ODIER ASSET MANAGEMENT",
+            "shares_held": "34764",
+            "shares_changed": "34764",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "IMC-CHICAGO",
+            "shares_held": "34689",
+            "shares_changed": "-121698",
+            "shares_changed_percentage": "-77.82%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ACCEL WEALTH MANAGEMENT",
+            "shares_held": "33953",
+            "shares_changed": "4431",
+            "shares_changed_percentage": "15.01%",
+            "change_type": "increased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "VONTOBEL HOLDING LTD.",
+            "shares_held": "33866",
+            "shares_changed": "-7877",
+            "shares_changed_percentage": "-18.87%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PINNACLE FINANCIAL PARTNERS",
+            "shares_held": "33646",
+            "shares_changed": "33646",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MARSHALL WACE",
+            "shares_held": "32969",
+            "shares_changed": "-14231",
+            "shares_changed_percentage": "-30.15%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SEELAUS ASSET MANAGEMENT LLC",
+            "shares_held": "30790",
+            "shares_changed": "1140",
+            "shares_changed_percentage": "3.85%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "D.A. DAVIDSON & CO.",
+            "shares_held": "30698",
+            "shares_changed": "1464",
+            "shares_changed_percentage": "5.01%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TD WATERHOUSE CANADA INC.",
+            "shares_held": "30574",
+            "shares_changed": "500",
+            "shares_changed_percentage": "1.66%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MARINER",
+            "shares_held": "29877",
+            "shares_changed": "15910",
+            "shares_changed_percentage": "113.91%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KOSHINSKI ASSET MANAGEMENT",
+            "shares_held": "29408",
+            "shares_changed": "-4884",
+            "shares_changed_percentage": "-14.24%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PARALLAX VOLATILITY ADVISERS",
+            "shares_held": "29327",
+            "shares_changed": "-134257",
+            "shares_changed_percentage": "-82.07%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HAVEMEYER PLACE LP",
+            "shares_held": "29145",
+            "shares_changed": "29145",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "INVESTMENT MANAGEMENT CORP OF ONTARIO",
+            "shares_held": "29078",
+            "shares_changed": "29078",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BAYSHORE CAPITAL ADVISORS",
+            "shares_held": "28900",
+            "shares_changed": "28900",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NEWEDGE ADVISORS",
+            "shares_held": "28898",
+            "shares_changed": "-11056",
+            "shares_changed_percentage": "-27.67%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SCIENTECH RESEARCH LLC",
+            "shares_held": "28415",
+            "shares_changed": "-17802",
+            "shares_changed_percentage": "-38.52%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ASSET ONE WEALTH MANAGEMENT LLC",
+            "shares_held": "27083",
+            "shares_changed": "27083",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WEALTH ENHANCEMENT ADVISORY SERVICES",
+            "shares_held": "26283",
+            "shares_changed": "-2732",
+            "shares_changed_percentage": "-9.42%",
+            "change_type": "decreased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "TOWER RESEARCH CAPITAL LLC",
+            "shares_held": "25852",
+            "shares_changed": "-22872",
+            "shares_changed_percentage": "-46.94%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AVANTAX ADVISORY SERVICES",
+            "shares_held": "25119",
+            "shares_changed": "25119",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-06-30"
+        },
+        {
+            "holder_name": "SEI INVESTMENTS CO",
+            "shares_held": "24129",
+            "shares_changed": "-36615",
+            "shares_changed_percentage": "-60.28%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VERSOR INVESTMENTS LP",
+            "shares_held": "24100",
+            "shares_changed": "24100",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NEUBERGER BERMAN GROUP LLC",
+            "shares_held": "23831",
+            "shares_changed": "23831",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STIFEL FINANCIAL CORP",
+            "shares_held": "23649",
+            "shares_changed": "11548",
+            "shares_changed_percentage": "95.43%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "G&S CAPITAL LLC",
+            "shares_held": "23278",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "CIBC WORLD MARKET INC.",
+            "shares_held": "23011",
+            "shares_changed": "-1024",
+            "shares_changed_percentage": "-4.26%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CIBC BANCORP USA INC.",
+            "shares_held": "22882",
+            "shares_changed": "22882",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-09-30"
+        },
+        {
+            "holder_name": "LOS ANGELES CAPITAL MANAGEMENT LLC",
+            "shares_held": "22790",
+            "shares_changed": "22790",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AGF MANAGEMENT LTD",
+            "shares_held": "22750",
+            "shares_changed": "22750",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GLENMEDE INVESTMENT MANAGEMENT",
+            "shares_held": "22613",
+            "shares_changed": "22613",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-09-30"
+        },
+        {
+            "holder_name": "NEBULA RESEARCH & DEVELOPMENT LLC",
+            "shares_held": "22583",
+            "shares_changed": "-21",
+            "shares_changed_percentage": "-0.09%",
+            "change_type": "decreased",
+            "last_reported": "2025-06-30"
+        },
+        {
+            "holder_name": "SEQUOIA FINANCIAL ADVISORS",
+            "shares_held": "22262",
+            "shares_changed": "409",
+            "shares_changed_percentage": "1.87%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CWM",
+            "shares_held": "21979",
+            "shares_changed": "1137",
+            "shares_changed_percentage": "5.46%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VANGUARD PERSONALIZED INDEXING MANAGEMENT",
+            "shares_held": "21569",
+            "shares_changed": "5719",
+            "shares_changed_percentage": "36.08%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "J.W. COLE ADVISORS",
+            "shares_held": "21515",
+            "shares_changed": "8393",
+            "shares_changed_percentage": "63.96%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "DYNAMIC ADVISOR SOLUTIONS LLC",
+            "shares_held": "21029",
+            "shares_changed": "447",
+            "shares_changed_percentage": "2.17%",
+            "change_type": "increased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "ROCKEFELLER CAPITAL MANAGEMENT L.P.",
+            "shares_held": "20916",
+            "shares_changed": "-49500",
+            "shares_changed_percentage": "-70.30%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "COUNTERPOINT MUTUAL FUNDS LLC",
+            "shares_held": "20666",
+            "shares_changed": "-16096",
+            "shares_changed_percentage": "-43.78%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "THEMES MANAGEMENT CO LLC",
+            "shares_held": "19829",
+            "shares_changed": "19829",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PARK AVENUE SECURITIES LLC",
+            "shares_held": "19683",
+            "shares_changed": "19683",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "AUSDAL FINANCIAL PARTNERS",
+            "shares_held": "19623",
+            "shares_changed": "3256",
+            "shares_changed_percentage": "19.89%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WEALTHFRONT ADVISERS LLC",
+            "shares_held": "19020",
+            "shares_changed": "1114",
+            "shares_changed_percentage": "6.22%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AMERITAS INVESTMENT PARTNERS",
+            "shares_held": "18870",
+            "shares_changed": "936",
+            "shares_changed_percentage": "5.22%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BROOKWOOD INVESTMENT GROUP LLC",
+            "shares_held": "17825",
+            "shares_changed": "-200",
+            "shares_changed_percentage": "-1.11%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "XPONANCE LLC",
+            "shares_held": "17752",
+            "shares_changed": "798",
+            "shares_changed_percentage": "4.71%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MARATHON TRADING INVESTMENT MANAGEMENT LLC",
+            "shares_held": "17500",
+            "shares_changed": "17500",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SILVERLAKE WEALTH MANAGEMENT LLC",
+            "shares_held": "17196",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "COMMONWEALTH EQUITY SERVICES",
+            "shares_held": "17076",
+            "shares_changed": "1499",
+            "shares_changed_percentage": "9.62%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BREVAN HOWARD CAPITAL MANAGEMENT LP",
+            "shares_held": "16528",
+            "shares_changed": "-820240",
+            "shares_changed_percentage": "-98.03%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STEWARD PARTNERS INVESTMENT ADVISORY",
+            "shares_held": "16478",
+            "shares_changed": "9701",
+            "shares_changed_percentage": "143.15%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MERCER GLOBAL ADVISORS INC",
+            "shares_held": "15980",
+            "shares_changed": "-1875",
+            "shares_changed_percentage": "-10.50%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KESTRA ADVISORY SERVICES",
+            "shares_held": "15941",
+            "shares_changed": "-11707",
+            "shares_changed_percentage": "-42.34%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SBI SECURITIES CO.",
+            "shares_held": "15896",
+            "shares_changed": "9812",
+            "shares_changed_percentage": "161.28%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "JONES FINANCIAL COMPANIES LLLP",
+            "shares_held": "15872",
+            "shares_changed": "6972",
+            "shares_changed_percentage": "78.34%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SLT HOLDINGS LLC",
+            "shares_held": "15800",
+            "shares_changed": "-10500",
+            "shares_changed_percentage": "-39.92%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KESTRA PRIVATE WEALTH SERVICES",
+            "shares_held": "15700",
+            "shares_changed": "-150",
+            "shares_changed_percentage": "-0.95%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CIBC WORLD MARKETS CORP",
+            "shares_held": "15119",
+            "shares_changed": "-10546",
+            "shares_changed_percentage": "-41.09%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MAXI INVESTMENTS CY LTD",
+            "shares_held": "15000",
+            "shares_changed": "15000",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TIDAL INVESTMENTS LLC",
+            "shares_held": "14633",
+            "shares_changed": "14633",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BAILARD",
+            "shares_held": "14309",
+            "shares_changed": "-28467",
+            "shares_changed_percentage": "-66.55%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PRUDENTIAL FINANCIAL INC",
+            "shares_held": "14090",
+            "shares_changed": "-13555",
+            "shares_changed_percentage": "-49.03%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CALIFORNIA STATE TEACHERS RETIREMENT SYSTEM",
+            "shares_held": "14069",
+            "shares_changed": "1030",
+            "shares_changed_percentage": "7.90%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ROSSBY FINANCIAL",
+            "shares_held": "13800",
+            "shares_changed": "-5500",
+            "shares_changed_percentage": "-28.50%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "EAGLE GLOBAL ADVISORS LLC",
+            "shares_held": "13600",
+            "shares_changed": "100",
+            "shares_changed_percentage": "0.74%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "REGISTER FINANCIAL ADVISORS LLC",
+            "shares_held": "13500",
+            "shares_changed": "13500",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WEALTHSPIRE RETIREMENT",
+            "shares_held": "13500",
+            "shares_changed": "1500",
+            "shares_changed_percentage": "12.50%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GTS SECURITIES LLC",
+            "shares_held": "13479",
+            "shares_changed": "-43616",
+            "shares_changed_percentage": "-76.39%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WORTH VENTURE PARTNERS",
+            "shares_held": "13020",
+            "shares_changed": "13020",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ABEL HALL",
+            "shares_held": "12881",
+            "shares_changed": "12881",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GUARDIAN PARTNERS INC.",
+            "shares_held": "12750",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "INDEPENDENT ADVISOR ALLIANCE",
+            "shares_held": "12480",
+            "shares_changed": "-6615",
+            "shares_changed_percentage": "-34.64%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SHELTER ROCK MANAGEMENT",
+            "shares_held": "12100",
+            "shares_changed": "-1675",
+            "shares_changed_percentage": "-12.16%",
+            "change_type": "decreased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "PATRIOT FINANCIAL GROUP INSURANCE AGENCY",
+            "shares_held": "11350",
+            "shares_changed": "11350",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SIGNATUREFD",
+            "shares_held": "11334",
+            "shares_changed": "222",
+            "shares_changed_percentage": "2.00%",
+            "change_type": "increased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "JOEL ISAACSON & CO.",
+            "shares_held": "11321",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FORTEM FINANCIAL GROUP",
+            "shares_held": "11220",
+            "shares_changed": "11220",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GRAHAM CAPITAL MANAGEMENT",
+            "shares_held": "11080",
+            "shares_changed": "11080",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SWISS LIFE ASSET MANAGEMENT LTD",
+            "shares_held": "11067",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SCHONFELD STRATEGIC ADVISORS LLC",
+            "shares_held": "11066",
+            "shares_changed": "-29737",
+            "shares_changed_percentage": "-72.88%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PRINCIPAL FINANCIAL GROUP INC",
+            "shares_held": "10813",
+            "shares_changed": "-4561",
+            "shares_changed_percentage": "-29.67%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BALLENTINE PARTNERS",
+            "shares_held": "10793",
+            "shares_changed": "-999",
+            "shares_changed_percentage": "-8.47%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ALLWORTH FINANCIAL LP",
+            "shares_held": "10690",
+            "shares_changed": "-482",
+            "shares_changed_percentage": "-4.31%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ONYX BRIDGE WEALTH GROUP LLC",
+            "shares_held": "10674",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SNOWDEN CAPITAL ADVISORS LLC",
+            "shares_held": "10546",
+            "shares_changed": "10546",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FIRST TRUST ADVISORS LP",
+            "shares_held": "10415",
+            "shares_changed": "10415",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FULCRUM ASSET MANAGEMENT LLP",
+            "shares_held": "10131",
+            "shares_changed": "-2071",
+            "shares_changed_percentage": "-16.97%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MINDSET WEALTH MANAGEMENT",
+            "shares_held": "10100",
+            "shares_changed": "10100",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STERLING CAPITAL MANAGEMENT LLC",
+            "shares_held": "10037",
+            "shares_changed": "-997",
+            "shares_changed_percentage": "-9.04%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SMART PORTFOLIOS",
+            "shares_held": "10000",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STRS OHIO",
+            "shares_held": "9200",
+            "shares_changed": "5000",
+            "shares_changed_percentage": "119.05%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HOLLENCREST CAPITAL MANAGEMENT",
+            "shares_held": "8680",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SIGNATURE EQUITY PARTNERS",
+            "shares_held": "7467",
+            "shares_changed": "7467",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AMALGAMATED BANK",
+            "shares_held": "7180",
+            "shares_changed": "686",
+            "shares_changed_percentage": "10.56%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "IFP ADVISORS",
+            "shares_held": "7173",
+            "shares_changed": "511",
+            "shares_changed_percentage": "7.67%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LIONSTONE CAPITAL MANAGEMENT LLC",
+            "shares_held": "6760",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PILGRIM PARTNERS ASIA PTE LTD",
+            "shares_held": "6600",
+            "shares_changed": "6600",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TOBAM",
+            "shares_held": "6168",
+            "shares_changed": "6168",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WEXFORD CAPITAL LP",
+            "shares_held": "5766",
+            "shares_changed": "613",
+            "shares_changed_percentage": "11.90%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PNC FINANCIAL SERVICES GROUP",
+            "shares_held": "5338",
+            "shares_changed": "-4200",
+            "shares_changed_percentage": "-44.03%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NISA INVESTMENT ADVISORS",
+            "shares_held": "4693",
+            "shares_changed": "1960",
+            "shares_changed_percentage": "71.72%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KNUFF & CO LLC",
+            "shares_held": "3750",
+            "shares_changed": "3750",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BESSEMER GROUP INC",
+            "shares_held": "3654",
+            "shares_changed": "-7451",
+            "shares_changed_percentage": "-67.10%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PARALLEL ADVISORS",
+            "shares_held": "3518",
+            "shares_changed": "-57",
+            "shares_changed_percentage": "-1.59%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ARAX ADVISORY PARTNERS",
+            "shares_held": "3511",
+            "shares_changed": "-2437",
+            "shares_changed_percentage": "-40.97%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SOUND INCOME STRATEGIES",
+            "shares_held": "3500",
+            "shares_changed": "-11430",
+            "shares_changed_percentage": "-76.56%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BOGART WEALTH",
+            "shares_held": "3485",
+            "shares_changed": "-5365",
+            "shares_changed_percentage": "-60.62%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SHELL ASSET MANAGEMENT CO",
+            "shares_held": "3400",
+            "shares_changed": "-750303",
+            "shares_changed_percentage": "-99.55%",
+            "change_type": "decreased",
+            "last_reported": "2025-09-30"
+        },
+        {
+            "holder_name": "HILLTOP NATIONAL BANK",
+            "shares_held": "3080",
+            "shares_changed": "-400",
+            "shares_changed_percentage": "-11.49%",
+            "change_type": "decreased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "ORG PARTNERS LLC",
+            "shares_held": "2865",
+            "shares_changed": "455",
+            "shares_changed_percentage": "18.88%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CAITLIN JOHN",
+            "shares_held": "2701",
+            "shares_changed": "-99",
+            "shares_changed_percentage": "-3.54%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PINPOINT ASSET MANAGEMENT",
+            "shares_held": "2599",
+            "shares_changed": "-3376",
+            "shares_changed_percentage": "-56.50%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FARTHER FINANCE ADVISORS",
+            "shares_held": "2526",
+            "shares_changed": "1539",
+            "shares_changed_percentage": "155.93%",
+            "change_type": "increased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "EFG INTERNATIONAL AG",
+            "shares_held": "2500",
+            "shares_changed": "2500",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "QUADRANT CAPITAL GROUP LLC",
+            "shares_held": "2485",
+            "shares_changed": "18",
+            "shares_changed_percentage": "0.73%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GENEOS WEALTH MANAGEMENT INC.",
+            "shares_held": "2459",
+            "shares_changed": "-840",
+            "shares_changed_percentage": "-25.46%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STATE OF WYOMING",
+            "shares_held": "2361",
+            "shares_changed": "2361",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VERSANT CAPITAL MANAGEMENT",
+            "shares_held": "2346",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "NATIXIS",
+            "shares_held": "2147",
+            "shares_changed": "-232",
+            "shares_changed_percentage": "-9.75%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WOLFF WIESE MAGANA LLC",
+            "shares_held": "2000",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MCGUIRE CAPITAL ADVISORS INC",
+            "shares_held": "1858",
+            "shares_changed": "1858",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SMARTLEAF ASSET MANAGEMENT LLC",
+            "shares_held": "1757",
+            "shares_changed": "758",
+            "shares_changed_percentage": "75.88%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HARBOUR INVESTMENTS",
+            "shares_held": "1736",
+            "shares_changed": "741",
+            "shares_changed_percentage": "74.47%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AVION WEALTH",
+            "shares_held": "1600",
+            "shares_changed": "1600",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NEMES RUSH GROUP LLC",
+            "shares_held": "1600",
+            "shares_changed": "-12500",
+            "shares_changed_percentage": "-88.65%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GAMMA INVESTING LLC",
+            "shares_held": "1522",
+            "shares_changed": "408",
+            "shares_changed_percentage": "36.62%",
+            "change_type": "increased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "FINANCIAL CONSULATE",
+            "shares_held": "1375",
+            "shares_changed": "1275",
+            "shares_changed_percentage": "1275.00%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TUCKER ASSET MANAGEMENT LLC",
+            "shares_held": "1240",
+            "shares_changed": "1240",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STONE HOUSE INVESTMENT MANAGEMENT",
+            "shares_held": "1181",
+            "shares_changed": "123",
+            "shares_changed_percentage": "11.63%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CONCORD WEALTH PARTNERS",
+            "shares_held": "1150",
+            "shares_changed": "450",
+            "shares_changed_percentage": "64.29%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GLOBAL RETIREMENT PARTNERS",
+            "shares_held": "1082",
+            "shares_changed": "758",
+            "shares_changed_percentage": "233.95%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FIFTH THIRD BANCORP",
+            "shares_held": "1000",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SOUTHSTATE BANK CORP",
+            "shares_held": "990",
+            "shares_changed": "990",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "UBS AM",
+            "shares_held": "921",
+            "shares_changed": "921",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ANCORA ADVISORS LLC",
+            "shares_held": "800",
+            "shares_changed": "-200",
+            "shares_changed_percentage": "-20.00%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "EVERSOURCE WEALTH ADVISORS",
+            "shares_held": "783",
+            "shares_changed": "46",
+            "shares_changed_percentage": "6.24%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ATLANTIC UNION BANKSHARES CORP",
+            "shares_held": "780",
+            "shares_changed": "780",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WINCH ADVISORY SERVICES",
+            "shares_held": "735",
+            "shares_changed": "380",
+            "shares_changed_percentage": "107.04%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ELEQUIN CAPITAL",
+            "shares_held": "678",
+            "shares_changed": "678",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TRUE WEALTH DESIGN",
+            "shares_held": "662",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MAI CAPITAL MANAGEMENT",
+            "shares_held": "626",
+            "shares_changed": "50",
+            "shares_changed_percentage": "8.68%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CORECAP ADVISORS",
+            "shares_held": "600",
+            "shares_changed": "100",
+            "shares_changed_percentage": "20.00%",
+            "change_type": "increased",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "ADVISORNET FINANCIAL",
+            "shares_held": "500",
+            "shares_changed": "500",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CEDAR MOUNTAIN ADVISORS",
+            "shares_held": "500",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LARSON FINANCIAL GROUP LLC",
+            "shares_held": "500",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PRIVATE TRUST CO NA",
+            "shares_held": "500",
+            "shares_changed": "250",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WEALTH ENHANCEMENT TRUST SERVICES",
+            "shares_held": "500",
+            "shares_changed": "500",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "CAPE INVESTMENT ADVISORY",
+            "shares_held": "470",
+            "shares_changed": "470",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ABOUND WEALTH MANAGEMENT",
+            "shares_held": "450",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "KEMNAY ADVISORY SERVICES INC.",
+            "shares_held": "449",
+            "shares_changed": "449",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ROTHSCHILD INVESTMENT LLC",
+            "shares_held": "338",
+            "shares_changed": "3",
+            "shares_changed_percentage": "0.90%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FINANCIALLY SPEAKING INC",
+            "shares_held": "300",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "MASSMUTUAL PRIVATE WEALTH & TRUST",
+            "shares_held": "294",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "RHL GROUP",
+            "shares_held": "263",
+            "shares_changed": "263",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BARE FINANCIAL SERVICES",
+            "shares_held": "260",
+            "shares_changed": "179",
+            "shares_changed_percentage": "220.99%",
+            "change_type": "increased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HUNTINGTON NATIONAL BANK",
+            "shares_held": "251",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "US BANCORP \\DE\\",
+            "shares_held": "236",
+            "shares_changed": "-3417",
+            "shares_changed_percentage": "-93.54%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LUMINIST CAPITAL LLC",
+            "shares_held": "202",
+            "shares_changed": "202",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NOBLE WEALTH MANAGEMENT PBC",
+            "shares_held": "200",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "OPTIVER HOLDING B.V.",
+            "shares_held": "200",
+            "shares_changed": "200",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TSFG",
+            "shares_held": "200",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NOVA WEALTH MANAGEMENT",
+            "shares_held": "185",
+            "shares_changed": "185",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STRIVE FINANCIAL GROUP",
+            "shares_held": "184",
+            "shares_changed": "184",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SPIRE WEALTH MANAGEMENT",
+            "shares_held": "150",
+            "shares_changed": "150",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KEATING FINANCIAL ADVISORY SERVICES",
+            "shares_held": "149",
+            "shares_changed": "149",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TRADEWINDS CAPITAL MANAGEMENT",
+            "shares_held": "130",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PARKSIDE FINANCIAL BANK & TRUST",
+            "shares_held": "125",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MCF ADVISORS LLC",
+            "shares_held": "122",
+            "shares_changed": "122",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MEEDER ASSET MANAGEMENT INC",
+            "shares_held": "112",
+            "shares_changed": "-7",
+            "shares_changed_percentage": "-5.88%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ASSETMARK",
+            "shares_held": "108",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AVENTURA PRIVATE WEALTH",
+            "shares_held": "100",
+            "shares_changed": "100",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FEDERATED HERMES",
+            "shares_held": "96",
+            "shares_changed": "-556",
+            "shares_changed_percentage": "-85.28%",
+            "change_type": "decreased",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SUNBELT SECURITIES",
+            "shares_held": "75",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FORTITUDE FAMILY OFFICE",
+            "shares_held": "72",
+            "shares_changed": "72",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PARKWORTH WEALTH MANAGEMENT",
+            "shares_held": "72",
+            "shares_changed": "72",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-06-30"
+        },
+        {
+            "holder_name": "OPTIMA CAPITAL LLC",
+            "shares_held": "59",
+            "shares_changed": "59",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "N.E.W. ADVISORY SERVICES LLC",
+            "shares_held": "53",
+            "shares_changed": "53",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HAGER INVESTMENT MANAGEMENT SERVICES",
+            "shares_held": "50",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HILTON HEAD CAPITAL PARTNERS",
+            "shares_held": "45",
+            "shares_changed": "45",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "UNIVERSITY OF TEXAS",
+            "shares_held": "45",
+            "shares_changed": "45",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LRI INVESTMENTS",
+            "shares_held": "42",
+            "shares_changed": "42",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "COVESTOR LTD",
+            "shares_held": "18",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "DARWIN WEALTH MANAGEMENT",
+            "shares_held": "10",
+            "shares_changed": "0",
+            "shares_changed_percentage": "0.00%",
+            "change_type": "unchanged",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LEGACY WEALTH MANAGMENT",
+            "shares_held": "2",
+            "shares_changed": "2",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "NORTHWESTERN MUTUAL WEALTH MANAGEMENT CO",
+            "shares_held": "1",
+            "shares_changed": "1",
+            "shares_changed_percentage": "n/a",
+            "change_type": "initiated",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ABICH FINANCIAL WEALTH MANAGEMENT LLC",
+            "shares_held": "0",
+            "shares_changed": "-22",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-09-30"
+        },
+        {
+            "holder_name": "AMERITAS ADVISORY SERVICES",
+            "shares_held": "0",
+            "shares_changed": "-4750",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AMUNDI",
+            "shares_held": "0",
+            "shares_changed": "-40660",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "AXQ CAPITAL",
+            "shares_held": "0",
+            "shares_changed": "-24875",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BAADER BANK AKTIENGESELLSCHAFT",
+            "shares_held": "0",
+            "shares_changed": "-14719",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "BELL INVESTMENT ADVISORS",
+            "shares_held": "0",
+            "shares_changed": "-45",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CAITONG INTERNATIONAL ASSET MANAGEMENT CO.",
+            "shares_held": "0",
+            "shares_changed": "-19873",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CAPITAL RESEARCH GLOBAL INVESTORS",
+            "shares_held": "0",
+            "shares_changed": "-1485310",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CAPSTONE INVESTMENT ADVISORS",
+            "shares_held": "0",
+            "shares_changed": "-52618",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CATALYST FUNDS MANAGEMENT PTY LTD",
+            "shares_held": "0",
+            "shares_changed": "-342997",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CLEARSTEAD ADVISORS",
+            "shares_held": "0",
+            "shares_changed": "-132",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CLOUGH CAPITAL PARTNERS L P",
+            "shares_held": "0",
+            "shares_changed": "-54074",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CONCENTRIC CAPITAL STRATEGIES",
+            "shares_held": "0",
+            "shares_changed": "-34956",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CREWE ADVISORS LLC",
+            "shares_held": "0",
+            "shares_changed": "-155",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "CX INSTITUTIONAL",
+            "shares_held": "0",
+            "shares_changed": "-61",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2026-03-31"
+        },
+        {
+            "holder_name": "DIAMETRIC CAPITAL",
+            "shares_held": "0",
+            "shares_changed": "-25000",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "DZ BANK AG DEUTSCHE ZENTRAL GENOSSENSCHAFTS BANK",
+            "shares_held": "0",
+            "shares_changed": "-1220",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ENTROPY TECHNOLOGIES",
+            "shares_held": "0",
+            "shares_changed": "-22047",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ENVESTNET ASSET MANAGEMENT INC",
+            "shares_held": "0",
+            "shares_changed": "-24376",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "EXODUSPOINT CAPITAL MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-272132",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FARRINGDON CAPITAL",
+            "shares_held": "0",
+            "shares_changed": "-12809",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FNY INVESTMENT ADVISERS",
+            "shares_held": "0",
+            "shares_changed": "-40431",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FOGUTH WEALTH MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-10700",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "FOURTHOUGHT FINANCIAL PARTNERS",
+            "shares_held": "0",
+            "shares_changed": "-15229",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GPS WEALTH STRATEGIES GROUP",
+            "shares_held": "0",
+            "shares_changed": "-1128",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "GROUP ONE TRADING LLC",
+            "shares_held": "0",
+            "shares_changed": "-282328",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HEADLANDS TECHNOLOGIES LLC",
+            "shares_held": "0",
+            "shares_changed": "-76536",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "HRT FINANCIAL LP",
+            "shares_held": "0",
+            "shares_changed": "-1117705",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "INFORMED MOMENTUM CO LLC",
+            "shares_held": "0",
+            "shares_changed": "-198986",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KERR FINANCIAL PLANNING CORP",
+            "shares_held": "0",
+            "shares_changed": "-221",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KINGSVIEW WEALTH MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-15720",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "KOESTEN",
+            "shares_held": "0",
+            "shares_changed": "-250",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LANDSCAPE CAPITAL MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-236024",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "LAZARD ASSET MANAGEMENT LLC",
+            "shares_held": "0",
+            "shares_changed": "-50882",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MAGNETAR FINANCIAL LLC",
+            "shares_held": "0",
+            "shares_changed": "-34698",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MAREX GROUP PLC",
+            "shares_held": "0",
+            "shares_changed": "-33462",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MATISSE CAPITAL",
+            "shares_held": "0",
+            "shares_changed": "-16368",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MONASHEE INVESTMENT MANAGEMENT LLC",
+            "shares_held": "0",
+            "shares_changed": "-150000",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MONTAG A & ASSOCIATES INC",
+            "shares_held": "0",
+            "shares_changed": "-29",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MOODY ALDRICH PARTNERS LLC",
+            "shares_held": "0",
+            "shares_changed": "-154336",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MOTLEY FOOL WEALTH MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-10000",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "MYDA ADVISORS LLC",
+            "shares_held": "0",
+            "shares_changed": "-50000",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "OLYMPIAD RESEARCH LP",
+            "shares_held": "0",
+            "shares_changed": "-10259",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "OMERS ADMINISTRATION CORP",
+            "shares_held": "0",
+            "shares_changed": "-21900",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ORION RESOURCE PARTNERS LP",
+            "shares_held": "0",
+            "shares_changed": "-72974",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PATHSTONE HOLDINGS",
+            "shares_held": "0",
+            "shares_changed": "-12037",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PEAK ASSET MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-10000",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "POLYMER CAPITAL MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-59563",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "POLYMER CAPITAL MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-200000",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "PRINCIPAL SECURITIES",
+            "shares_held": "0",
+            "shares_changed": "-1032",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "QUARRY LP",
+            "shares_held": "0",
+            "shares_changed": "-345",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "RENAISSANCE TECHNOLOGIES LLC",
+            "shares_held": "0",
+            "shares_changed": "-2154804",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SCULPTOR CAPITAL LP",
+            "shares_held": "0",
+            "shares_changed": "-34499",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SIR CAPITAL MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-161600",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SKANDINAVISKA ENSKILDA BANKEN AB",
+            "shares_held": "0",
+            "shares_changed": "-14092",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "SPX GESTAO DE RECURSOS LTDA",
+            "shares_held": "0",
+            "shares_changed": "-196000",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STATE OF WISCONSIN INVESTMENT BOARD",
+            "shares_held": "0",
+            "shares_changed": "-10885",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STRATEGIC INVESTMENT SOLUTIONS",
+            "shares_held": "0",
+            "shares_changed": "-500",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "STRENGTHENING FAMILIES & COMMUNITIES",
+            "shares_held": "0",
+            "shares_changed": "-54245",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "THOMPSON DAVIS & CO.",
+            "shares_held": "0",
+            "shares_changed": "-19200",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TORTOISE INVESTMENT MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-35",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "TRUIST FINANCIAL CORP",
+            "shares_held": "0",
+            "shares_changed": "-22834",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VENNLIGHT CAPITAL MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-240500",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "VERDE SERVICOS INTERNACIONAIS S.A.",
+            "shares_held": "0",
+            "shares_changed": "-15000",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WEALTHSPIRE ADVISORS",
+            "shares_held": "0",
+            "shares_changed": "-250",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WEISS ASSET MANAGEMENT LP",
+            "shares_held": "0",
+            "shares_changed": "-32127",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "WESTERN WEALTH MANAGEMENT",
+            "shares_held": "0",
+            "shares_changed": "-10160",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "XTX TOPCO LTD",
+            "shares_held": "0",
+            "shares_changed": "-68626",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        },
+        {
+            "holder_name": "ZURCHER KANTONALBANK",
+            "shares_held": "0",
+            "shares_changed": "-117078",
+            "shares_changed_percentage": "-100.00%",
+            "change_type": "sold out",
+            "last_reported": "2025-12-31"
+        }
+    ]
+}
